@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko-KR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="watermark-remover.how-it-works.m001">Watermark Remover의 작동 방식 — 여러 사진 학습 및 사진 한 장 AI</title>
+  <meta name="description" content="Watermark Remover가 여러 사진에 걸친 반복 워터마크(찾기, 학습, 들어내기, 채우기)와 기기 내 신경망 모델을 이용한 사진 한 장 워터마크를 제거하는 방식입니다." data-i18n-content="watermark-remover.how-it-works.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ko-KR/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/watermark-remover/how-it-works/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/watermark-remover/how-it-works/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Watermark Remover의 작동 방식 — 여러 사진 학습 및 사진 한 장 AI" data-i18n-content="watermark-remover.how-it-works.a002">
+  <meta property="og:description" content="Watermark Remover가 여러 사진에 걸친 반복 워터마크(찾기, 학습, 들어내기, 채우기)와 기기 내 신경망 모델을 이용한 사진 한 장 워터마크를 제거하는 방식입니다." data-i18n-content="watermark-remover.how-it-works.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ko-KR/watermark-remover/how-it-works/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/wmr/og-wmr.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Watermark Remover: 스탬프가 아닌 사진을 보세요 — 오프라인으로 반복 및 단일 사진 워터마크 제거." data-i18n-content="watermark-remover.how-it-works.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="watermark-remover.how-it-works.j001,watermark-remover.how-it-works.j002,watermark-remover.how-it-works.j003,watermark-remover.how-it-works.j004,watermark-remover.how-it-works.j005,watermark-remover.how-it-works.j006">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Watermark Remover",
+          "item": "https://scintech-dev.github.io/watermark-remover/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How it works",
+          "item": "https://scintech-dev.github.io/watermark-remover/how-it-works/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How Watermark Remover lifts repeating and single-photo watermarks offline",
+      "description": "여러 사진 단계 네 가지(반복 찾기, 여러 복사본으로 마크 학습하기, 들어내기, 잃은 부분 채우기)와 기기 내 사진 한 장 신경망 모델입니다.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Find the repeat",
+          "text": "스탬프의 반복을 찾고 복사본 사이의 간격을 측정합니다.",
+          "url": "https://scintech-dev.github.io/watermark-remover/how-it-works/#ideas-title"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Learn the mark from many copies",
+          "text": "사진의 서로 다른 부분 위에 있는 복사본들을 비교해 공유 마크와 그 아래 사진을 분리합니다.",
+          "url": "https://scintech-dev.github.io/watermark-remover/how-it-works/#ideas-title"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Lift it off",
+          "text": "반투명 블렌드를 역으로 계산해 마크 아래 각 픽셀의 원래 값을 복원합니다.",
+          "url": "https://scintech-dev.github.io/watermark-remover/how-it-works/#ideas-title"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Fill what was lost",
+          "text": "마크가 완전히 불투명했던 부분에서는 작은 단색 영역은 기기 내 MI-GAN 모델이 주변을 이용해 채우며, 주로 단색인 마크는 복원되지 않습니다.",
+          "url": "https://scintech-dev.github.io/watermark-remover/how-it-works/#ideas-title"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Single-photo neural path",
+          "text": "사진 한 장(또는 공유 마크를 찾지 못했을 때 최대 6장)에 대해 기기 내 모델이 좌우 반전 자체 검사를 이용해 불투명도와 색상을 예측합니다.",
+          "url": "https://scintech-dev.github.io/watermark-remover/how-it-works/#one-photo"
+        }
+      ],
+      "author": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="wmr">
+  <a class="skip-link" href="#main" data-i18n="shared.m269">콘텐츠로 건너뛰기</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주 메뉴" data-i18n-aria-label="watermark-remover.how-it-works.a005">
+      <a class="brand" href="/ko-KR/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m270">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m271"><a class="nav-app" data-app-link="wmr" href="/ko-KR/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ko-KR/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ko-KR/about/">소개</a> <a href="/ko-KR/changelog/">변경 내역</a> <a href="/ko-KR/compatibility/">호환성</a> <a href="/ko-KR/privacy/">개인정보</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m272">다크 테마</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ko-KR" dir="ltr">한국어</span></summary><ul><li><a href="/watermark-remover/how-it-works/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/watermark-remover/how-it-works/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/watermark-remover/how-it-works/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/watermark-remover/how-it-works/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/watermark-remover/how-it-works/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/watermark-remover/how-it-works/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/watermark-remover/how-it-works/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/watermark-remover/how-it-works/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/watermark-remover/how-it-works/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/watermark-remover/how-it-works/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/watermark-remover/how-it-works/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/watermark-remover/how-it-works/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/watermark-remover/how-it-works/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/watermark-remover/how-it-works/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR" aria-current="true">한국어</a></li><li><a href="/ms/watermark-remover/how-it-works/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/watermark-remover/how-it-works/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/watermark-remover/how-it-works/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/watermark-remover/how-it-works/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/watermark-remover/how-it-works/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/watermark-remover/how-it-works/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/watermark-remover/how-it-works/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/watermark-remover/how-it-works/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/watermark-remover/how-it-works/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/watermark-remover/how-it-works/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/watermark-remover/how-it-works/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/watermark-remover/how-it-works/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Watermark Remover" data-i18n-aria-label="watermark-remover.how-it-works.a006">
+    <div class="wrap" data-i18n="shared.m273"><a href="/ko-KR/watermark-remover/">홈</a> <a href="/ko-KR/watermark-remover/how-it-works/" aria-current="page">작동 방식</a> <a href="/ko-KR/watermark-remover/examples/">예시</a> <a href="/ko-KR/watermark-remover/compatibility/">호환성</a> <a href="/ko-KR/watermark-remover/privacy/">개인정보</a> <a class="button primary" data-cta="wmr" href="https://play.google.com/store/apps/details?id=com.watermarkremover.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="탐색 경로" data-i18n-aria-label="watermark-remover.how-it-works.a007"><ol><li data-i18n="shared.m274"><a href="/ko-KR/">SciNTech</a></li><li data-i18n="shared.m275"><a href="/ko-KR/watermark-remover/">Watermark Remover</a></li><li aria-current="page" data-i18n="shared.m276">작동 방식</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m277">작동 방식</span>
+        <h1 data-i18n="watermark-remover.how-it-works.m002">여러 개의 복사본이 마크를 드러냅니다.</h1>
+        <p class="lede" data-i18n="watermark-remover.how-it-works.m003">여러 사진에 걸쳐 반복되는 스탬프는 결코 완전히 숨겨지지 않습니다. 모든 복사본은 사진의 서로 다른 부분 위에 있고, 그 차이가 사진을 다시 볼 수 있게 합니다. 아래에 여러 사진 아이디어 네 가지와 사진 한 장을 위한 기기 내 신경망 모델이 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 id="ideas-title" class="sr-only" data-i18n="watermark-remover.how-it-works.m004">네 단계</h2>
+        <ol class="steps">
+          <li>
+            <div class="card"><span class="step-num">1</span><h3 data-i18n="watermark-remover.how-it-works.m005">반복 찾기</h3><p data-i18n="watermark-remover.how-it-works.m006">같은 스탬프가 사진에 여러 번 찍힙니다.</p><p data-i18n="watermark-remover.how-it-works.m007">앱은 그 반복을 찾고 복사본 사이의 간격을 파악합니다.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg1-t dg1-d"><title id="dg1-t">Finding the repeat</title><desc id="dg1-d">A landscape photo with the same ring-shaped stamp printed twelve times in a grid. A dashed outline steps from one copy to the next, and arrows mark the horizontal and vertical spacing between copies.</desc><defs><linearGradient id="dg1-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb3d9"/><stop offset="1" stop-color="#d3e0ea"/></linearGradient><clipPath id="dg1-clip"><rect x="10" y="10" width="300" height="180" rx="8"/></clipPath></defs><g class="dg-anim"><g clip-path="url(#dg1-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg1-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><g class="dg-mark" transform="translate(50 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/><g class="dg-hop"><rect class="dg-dash" x="26" y="16" width="48" height="48" rx="6"/></g><g class="dg-late"><path class="dg-line" d="M58 76 H122 M114 70 L122 76 L114 82 M66 70 L58 76 L66 82"/><path class="dg-line" d="M86 48 V92 M80 84 L86 92 L92 84 M80 56 L86 48 L92 56"/></g></g><g class="dg-static"><g clip-path="url(#dg1-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg1-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><g class="dg-mark" transform="translate(50 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/><rect class="dg-dash" x="26" y="16" width="48" height="48" rx="6"/><rect class="dg-dash" x="106" y="16" width="48" height="48" rx="6"/><rect class="dg-dash" x="26" y="76" width="48" height="48" rx="6"/><path class="dg-line" d="M58 76 H122 M114 70 L122 76 L114 82 M66 70 L58 76 L66 82"/><path class="dg-line" d="M86 48 V92 M80 84 L86 92 L92 84 M80 56 L86 48 L92 56"/></g></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">2</span><h3 data-i18n="watermark-remover.how-it-works.m008">여러 복사본으로 마크 학습하기</h3><p data-i18n="watermark-remover.how-it-works.m009">각 복사본 아래에는 사진의 서로 다른 조각이 있습니다.</p><p data-i18n="watermark-remover.how-it-works.m010">모든 복사본이 공유하는 것은 마크이며, 복사본마다 다른 것은 사진입니다. 여러 복사본을 비교하면 둘이 분리됩니다.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg2-t dg2-d"><title id="dg2-t">Learning the mark from many copies</title><desc id="dg2-d">Four small squares cut from different parts of the photo, sky, mountain, grass and sun, each with the same ring stamp. They are combined into one square where only the stamp remains, drawn on a checkerboard that stands for transparency.</desc><g class="dg-anim"><g class="dg-slide" style="--dx:200px;--dy:66px;animation-delay:0.00s"><rect x="22" y="16" width="36" height="36" rx="5" fill="#9dbcdc"/><g class="dg-mark" transform="translate(40 34) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g></g><g class="dg-slide" style="--dx:200px;--dy:22px;animation-delay:0.12s"><rect x="22" y="60" width="36" height="36" rx="5" fill="#5d6f86"/><g class="dg-mark" transform="translate(40 78) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g></g><g class="dg-slide" style="--dx:200px;--dy:-22px;animation-delay:0.24s"><rect x="22" y="104" width="36" height="36" rx="5" fill="#5f7d58"/><g class="dg-mark" transform="translate(40 122) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g></g><g class="dg-slide" style="--dx:200px;--dy:-66px;animation-delay:0.36s"><rect x="22" y="148" width="36" height="36" rx="5" fill="#e4c878"/><g class="dg-mark" transform="translate(40 166) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g></g><path class="dg-line" d="M70 18 Q80 18 80 30 V88 Q80 100 88 100 Q80 100 80 112 V170 Q80 182 70 182"/><path class="dg-line" d="M92 100 H186 M176 92 L186 100 L176 108"/><g class="dg-reveal"><rect class="dg-edge" x="212" y="72" width="56" height="56" rx="6"/><rect class="dg-soft" x="212" y="72" width="14" height="14"/><rect class="dg-soft" x="240" y="72" width="14" height="14"/><rect class="dg-soft" x="226" y="86" width="14" height="14"/><rect class="dg-soft" x="254" y="86" width="14" height="14"/><rect class="dg-soft" x="212" y="100" width="14" height="14"/><rect class="dg-soft" x="240" y="100" width="14" height="14"/><rect class="dg-soft" x="226" y="114" width="14" height="14"/><rect class="dg-soft" x="254" y="114" width="14" height="14"/><g class="dg-mark-ink" transform="translate(240 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g></g></g><g class="dg-static"><rect x="22" y="16" width="36" height="36" rx="5" fill="#9dbcdc"/><g class="dg-mark" transform="translate(40 34) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g><rect x="22" y="60" width="36" height="36" rx="5" fill="#5d6f86"/><g class="dg-mark" transform="translate(40 78) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g><rect x="22" y="104" width="36" height="36" rx="5" fill="#5f7d58"/><g class="dg-mark" transform="translate(40 122) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g><rect x="22" y="148" width="36" height="36" rx="5" fill="#e4c878"/><g class="dg-mark" transform="translate(40 166) rotate(-20) scale(.8)"><circle r="13"/><path d="M-6 0h12"/></g><path class="dg-line" d="M70 18 Q80 18 80 30 V88 Q80 100 88 100 Q80 100 80 112 V170 Q80 182 70 182"/><path class="dg-line" d="M92 100 H186 M176 92 L186 100 L176 108"/><rect class="dg-edge" x="212" y="72" width="56" height="56" rx="6"/><rect class="dg-soft" x="212" y="72" width="14" height="14"/><rect class="dg-soft" x="240" y="72" width="14" height="14"/><rect class="dg-soft" x="226" y="86" width="14" height="14"/><rect class="dg-soft" x="254" y="86" width="14" height="14"/><rect class="dg-soft" x="212" y="100" width="14" height="14"/><rect class="dg-soft" x="240" y="100" width="14" height="14"/><rect class="dg-soft" x="226" y="114" width="14" height="14"/><rect class="dg-soft" x="254" y="114" width="14" height="14"/><g class="dg-mark-ink" transform="translate(240 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g></g></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">3</span><h3 data-i18n="watermark-remover.how-it-works.m011">들어내기</h3><p data-i18n="watermark-remover.how-it-works.m012">마크의 모양과 강도를 알게 되면 각 픽셀의 원래 값을 되계산합니다.</p><p data-i18n="watermark-remover.how-it-works.m013">마크가 투명했던 부분에서는 그 아래 사진이 돌아옵니다.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg3-t dg3-d"><title id="dg3-t">Lifting the mark off</title><desc id="dg3-d">The stamped landscape with a line sweeping across it. Behind the line the ring stamps are gone and the sky, mountains and grass show through unchanged; ahead of it the stamps remain.</desc><defs><linearGradient id="dg3-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb3d9"/><stop offset="1" stop-color="#d3e0ea"/></linearGradient><clipPath id="dg3-clip"><rect x="10" y="10" width="300" height="180" rx="8"/></clipPath></defs><defs><clipPath id="dg3-wipe"><rect class="dg-wipe" x="-290" y="10" width="300" height="180"/></clipPath></defs><g class="dg-anim"><g clip-path="url(#dg3-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg3-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><g class="dg-mark" transform="translate(50 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(50 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(130 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g clip-path="url(#dg3-wipe)"><g clip-path="url(#dg3-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg3-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g></g><g class="dg-wipe"><path class="dg-line" d="M10 14 V186"/></g><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/></g><g class="dg-static"><g clip-path="url(#dg3-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg3-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><g class="dg-mark" transform="translate(210 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 40) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 100) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(210 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><g class="dg-mark" transform="translate(290 160) rotate(-20)"><circle r="13"/><path d="M-6 0h12"/></g><path class="dg-line" d="M170 14 V186"/><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/></g></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">4</span><h3 data-i18n="watermark-remover.how-it-works.m014">잃은 부분 채우기</h3><p data-i18n="watermark-remover.how-it-works.m015">마크가 너무 진해서 들여다볼 수 없었던 부분에서는 복원할 사진이 아무것도 남아 있지 않습니다.</p><p data-i18n="watermark-remover.how-it-works.m016">스마트폰의 작은 모델(MI-GAN, Google Play Full 빌드에 포함)이 주변을 이용해 그 영역을 그려 넣습니다. 그 부분은 원본이 아니라 재구성입니다.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg4-t dg4-d"><title id="dg4-t">Filling what was lost</title><desc id="dg4-d">The landscape after the stamps are lifted, with one patch where the mark hid the picture completely, shown as an empty checkerboard. The patch is then painted in to continue the mountain and sky around it, and a dashed outline stays to mark it as reconstructed.</desc><defs><linearGradient id="dg4-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb3d9"/><stop offset="1" stop-color="#d3e0ea"/></linearGradient><clipPath id="dg4-clip"><rect x="10" y="10" width="300" height="180" rx="8"/></clipPath></defs><defs><linearGradient id="dg4b-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb3d9"/><stop offset="1" stop-color="#d3e0ea"/></linearGradient><clipPath id="dg4b-clip"><rect x="10" y="10" width="300" height="180" rx="8"/></clipPath></defs><defs><clipPath id="dg4-hole"><rect x="140" y="58" width="76" height="52" rx="4"/></clipPath></defs><g class="dg-anim"><g clip-path="url(#dg4-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg4-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><rect x="140" y="58" width="76" height="52" style="fill:var(--c-surface)"/><rect class="dg-soft" x="140" y="58" width="13" height="13"/><rect class="dg-soft" x="166" y="58" width="13" height="13"/><rect class="dg-soft" x="192" y="58" width="13" height="13"/><rect class="dg-soft" x="153" y="71" width="13" height="13"/><rect class="dg-soft" x="179" y="71" width="13" height="13"/><rect class="dg-soft" x="205" y="71" width="13" height="13"/><rect class="dg-soft" x="140" y="84" width="13" height="13"/><rect class="dg-soft" x="166" y="84" width="13" height="13"/><rect class="dg-soft" x="192" y="84" width="13" height="13"/><rect class="dg-soft" x="153" y="97" width="13" height="13"/><rect class="dg-soft" x="179" y="97" width="13" height="13"/><rect class="dg-soft" x="205" y="97" width="13" height="13"/><g class="dg-fill"><g clip-path="url(#dg4-hole)"><g clip-path="url(#dg4b-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg4b-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g></g></g><rect class="dg-dash" x="140" y="58" width="76" height="52" rx="4"/><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/></g><g class="dg-static"><g clip-path="url(#dg4-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg4-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g><rect x="140" y="58" width="76" height="52" style="fill:var(--c-surface)"/><rect class="dg-soft" x="140" y="58" width="13" height="13"/><rect class="dg-soft" x="166" y="58" width="13" height="13"/><rect class="dg-soft" x="192" y="58" width="13" height="13"/><rect class="dg-soft" x="153" y="71" width="13" height="13"/><rect class="dg-soft" x="179" y="71" width="13" height="13"/><rect class="dg-soft" x="205" y="71" width="13" height="13"/><rect class="dg-soft" x="140" y="84" width="13" height="13"/><rect class="dg-soft" x="166" y="84" width="13" height="13"/><rect class="dg-soft" x="192" y="84" width="13" height="13"/><rect class="dg-soft" x="153" y="97" width="13" height="13"/><rect class="dg-soft" x="179" y="97" width="13" height="13"/><rect class="dg-soft" x="205" y="97" width="13" height="13"/><g clip-path="url(#dg4-hole)"><g clip-path="url(#dg4b-clip)"><rect x="10" y="10" width="300" height="180" fill="url(#dg4b-sky)"/><circle cx="224" cy="56" r="22" fill="#f3d27a"/><path d="M0 142 L98 62 L180 142 Z" fill="#5d6f86"/><path d="M120 142 L224 80 L330 142 Z" fill="#71849a"/><rect x="10" y="138" width="300" height="52" fill="#5f7d58"/><path d="M10 160 Q90 148 170 162 T310 156 V190 H10 Z" fill="#4d6b48"/></g></g><rect class="dg-dash" x="140" y="58" width="76" height="52" rx="4"/><rect class="dg-edge" x="10" y="10" width="300" height="180" rx="8"/></g></svg></figure>
+          </li>
+        </ol>
+        <p class="section-intro mt-40" data-i18n="watermark-remover.how-it-works.m017">제거한 뒤에는 저장하기 전에 전후 와이프를 이용해 각 결과를 검사하고, 완벽하지 않음을 눌러 학습한 마크를 다듬거나 앱이 놓친 부분을 붓으로 칠하세요.</p>
+      </div>
+    </section>
+
+    <section class="section tight" id="one-photo">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="watermark-remover.how-it-works.m018">사진 한 장</span>
+          <h2 data-i18n="watermark-remover.how-it-works.m019">사진 한 장을 위한, 스마트폰에서 실행되는 학습된 모델입니다.</h2>
+          <p data-i18n="watermark-remover.how-it-works.m020">사진 한 장에서는 비교할 두 번째 복사본이 없으므로, 앱은 워터마크가 어떻게 생겼는지 학습한 작은 신경망 모델을 사용합니다. 전적으로 스마트폰에서 실행되며, 아무것도 업로드되지 않습니다. 모든 픽셀에서 마크의 불투명도와 색상을 예측한 뒤 블렌드를 역으로 계산합니다. 그 불투명도와 색상의 마크가 픽셀에 어떤 영향을 주는지 알면 원래 값을 되계산할 수 있습니다.</p>
+          <p data-i18n="watermark-remover.how-it-works.m021">사진은 두 번 처리됩니다. 한 번은 그대로, 한 번은 좌우를 반전해서입니다. 두 번째 처리는 자체 검사입니다. 두 처리가 마크 아래에 무엇이 있는지에 대해 서로 일치하지 않는 부분에서는 앱이 추측하지 않고 원래 픽셀을 그대로 둡니다. 마크가 없는 깨끗한 사진에서는 아무것도 변경하지 않습니다. 당사 테스트 세트에서 이 방식은 눈에 띄게 손상된 패치를 마크가 있는 사진 300장 중 9장에서 2장으로 줄였습니다(<a href="/ko-KR/watermark-remover/examples/#one-photo">수치와 예시</a>). 같은 경로는 위의 여러 사진 학습기가 공유 마크를 찾지 못할 때 최대 6장의 사진 배치에 대한 대체 경로로도 사용됩니다. 약 1.2 GB의 여유 메모리가 필요하며 Full 빌드가 필요합니다(Google Play는 Full 빌드만 배포합니다).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="watermark-remover.how-it-works.m022">여러 사진이 여전히 더 나은 이유</span>
+          <h2 data-i18n="watermark-remover.how-it-works.m023">복사본이 많을수록 비교할 것이 많아집니다.</h2>
+          <p data-i18n="watermark-remover.how-it-works.m024">위의 네 단계는 마크를 사진의 서로 다른 조각 위에서 한 번보다 많이 보는 데 의존하며, 같은 마크가 있는 사진이 5장 이상 있을 때 여전히 가장 신뢰할 수 있는 경로입니다. 사진 한 장 모델은 사진 한 장에서 나온 예측입니다. 희미한 윤곽을 남기거나 마크의 정확한 강도를 놓칠 수 있으므로, 저장하기 전에 미리보기를 확인하세요. 간편 모드에서는 사진 한 장이 곧바로 이 모델로 이동해 결과를 보여 줍니다. 남은 부분이 있으면 완벽하지 않음을 누르고 손으로 수정하세요.</p>
+          <div class="hero-actions" data-i18n="watermark-remover.how-it-works.m025"><a class="button secondary" href="/ko-KR/watermark-remover/examples/">측정된 예시 보기</a> <a class="button secondary" href="/ko-KR/watermark-remover/compatibility/#faq">질문과 답변</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m278">SciNTech</p>
+          <p class="fine" data-i18n="shared.m279">과학을 바탕으로 만들어져 오프라인으로 작동하고, 부족한 부분을 솔직하게 말하는 유용한 Android 도구입니다.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m280">Watermark Remover</p>
+          <a href="/ko-KR/watermark-remover/how-it-works/" data-i18n="shared.m281">작동 방식</a>
+          <a href="/ko-KR/watermark-remover/examples/" data-i18n="shared.m282">예시</a>
+          <a href="/ko-KR/watermark-remover/compatibility/" data-i18n="shared.m283">호환성 및 FAQ</a>
+          <a href="/ko-KR/watermark-remover/privacy/" data-i18n="shared.m284">개인정보</a>
+          <a data-cta="wmr" href="https://play.google.com/store/apps/details?id=com.watermarkremover.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m285">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m286">SciNTech</p>
+          <a href="/ko-KR/about/" data-i18n="shared.m287">소개 및 가치</a>
+          <a href="/ko-KR/changelog/#watermark-remover" data-i18n="shared.m288">변경 내역</a>
+          <a href="/ko-KR/compatibility/" data-i18n="shared.m289">호환성</a>
+          <a href="/ko-KR/privacy/" data-i18n="shared.m290">개인정보</a>
+          <a href="/ko-KR/seamless-video-looper/" data-i18n="shared.m291">Seamless Video Looper</a>
+          <a href="/ko-KR/pic2ink/" data-i18n="shared.m292">Pic2Ink</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m293">Google Play의 모든 SciNTech 앱 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="footer-rights" data-i18n="shared.m294">복원할 권리가 있는 사진을 복원하세요 — 사진작가와 다른 소유자의 권리를 존중하세요.</p>
+        <p class="fine" data-i18n="shared.m295">질문과 보고서는 앱의 피드백 버튼(⋮ 메뉴 → 피드백 보내기에도 있음)을 통해 전달됩니다. 이 사이트는 쿠키를 설정하지 않으며 분석 도구를 불러오지 않습니다.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "구분선 위치: 왼쪽은 입력, 오른쪽은 복원된 결과", "shared.cmp.zoom": "100%로 확대", "shared.ex.clean": "깨끗한 이미지", "shared.ex.clean_picture": "깨끗한 {which} 사진", "shared.ex.closer": "실제 사진에 더 가까움", "shared.ex.declined_badge": "거부됨 — 두 사진 모두 변경되지 않았습니다.", "shared.ex.further": "실제 사진에서 더 멀어짐", "shared.ex.heat_map": "히트맵", "shared.ex.heat_picture": "히트맵, {which} 사진", "shared.ex.input": "입력", "shared.ex.marked_picture": "표시된 {which} 사진", "shared.ex.output": "출력", "shared.ex.picture": "사진", "shared.ex.repeating_mark": "반복 마크", "shared.ex.restored": "복원됨", "shared.ex.restored_picture": "복원된 {which} 사진", "shared.ex.route.file": "워터마크 파일", "shared.ex.route.saved": "저장된 마크(사진 8장에서 학습)", "shared.ex.route.two": "사진 두 장", "shared.ex.show": "표시", "shared.ex.single_mark": "단일 마크", "shared.ex.synthetic_method": "합성. 방법: {method}.", "shared.ex.watermark_file_alt": "체커보드 위에 표시된 워터마크 파일"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

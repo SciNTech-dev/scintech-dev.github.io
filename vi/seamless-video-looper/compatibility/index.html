@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.compatibility.m001">Seamless Video Looper — Tương thích và FAQ</title>
+  <meta name="description" content="Các yêu cầu Android 8.0+ và câu trả lời cho Seamless Video Looper: định dạng, năm phương pháp ghép nối, âm thanh, lưu vào thư viện, và quyền riêng tư." data-i18n-content="seamless-video-looper.compatibility.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/vi/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/compatibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Seamless Video Looper — Tương thích và FAQ" data-i18n-content="seamless-video-looper.compatibility.a002">
+  <meta property="og:description" content="Các yêu cầu Android 8.0+ và câu trả lời cho Seamless Video Looper: định dạng, năm phương pháp ghép nối, âm thanh, lưu vào thư viện, và quyền riêng tư." data-i18n-content="seamless-video-looper.compatibility.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/vi/seamless-video-looper/compatibility/">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: Biến một đoạn clip thành một vòng lặp tiến liền mạch, ngoại tuyến trên Android." data-i18n-content="seamless-video-looper.compatibility.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.compatibility.j001,seamless-video-looper.compatibility.j002,seamless-video-looper.compatibility.j003,seamless-video-looper.compatibility.j004,seamless-video-looper.compatibility.j005,seamless-video-looper.compatibility.j006,seamless-video-looper.compatibility.j007,seamless-video-looper.compatibility.j008,seamless-video-looper.compatibility.j009,seamless-video-looper.compatibility.j010,seamless-video-looper.compatibility.j011,seamless-video-looper.compatibility.j012,seamless-video-looper.compatibility.j013,seamless-video-looper.compatibility.j014">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it work without an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Phân tích video, tìm vòng lặp, hòa trộn và xuất video chạy ngoại tuyến trên điện thoại của bạn. Quyền truy cập mạng được dùng cho Firebase (với App Check), Google Play In-App Review, phản hồi bạn gửi (ảnh chụp màn hình của nó được đánh dấu mặc định — xem Quyền riêng tư), và các báo cáo chẩn đoán hoặc đánh giá tự động được kiểm soát bằng các công tắc theo nhóm chung trong Cài đặt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it add a watermark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Các bản xuất không chứa hình mờ của ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Seamless Video Looper miễn phí — không quảng cáo, không cần tài khoản, và không có gì để mua — và mọi xử lý video đều chạy ngoại tuyến."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it make boomerang videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Một hiệu ứng boomerang đảo ngược cảnh quay. Seamless Video Looper giữ kết quả di chuyển tiến về phía trước từ điểm cuối đã chọn trở lại điểm đầu đã chọn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it find loop points automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Chế độ Dễ tự động tìm kiếm và xuất tối đa bốn phương án lặp (mặc định ba; đối với clip có 30 giây trở xuống để tìm kiếm, một trong số chúng có thể là ‘Vòng lặp dài nhất’ bao phủ ít nhất một nửa khoảng đó). Chế độ Nâng cao cho phép bạn xem trước các ứng viên hoặc xác định một đường cắt tùy chỉnh trước khi xuất video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it compensate for camera movement or zoom?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Căn chỉnh mối nối có thể sửa độ lệch ngang và dọc, thu phóng, hoặc cả hai. Độ trôi của máy quay có thể được giữ lại với Dance hoặc giảm với Lock."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it preserve audio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chọn Tắt tiếng, Chuyển mờ chéo, hoặc Cắt sạch (điểm giao 0). Âm thanh được giữ lại được xử lý và mã hóa dưới dạng AAC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it preserve the original quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kết quả được mã hóa lại dưới dạng video H.264, nên việc nén được áp dụng lại. Độ phân giải cũng có thể được thu nhỏ theo cài đặt hoặc hồ sơ thiết bị của bạn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the seam still visible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hãy thử một ứng viên khác hoặc một đoạn hòa trộn ngắn hơn. Các vật thể cắt ngang nhanh, sự che khuất, thay đổi ánh sáng, và chuyển động máy quay lớn có thể khiến mọi điểm chuyển giao có thể đều lộ rõ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do moving objects look doubled or distorted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chuyển mờ chéo có thể tạo bóng ma cho các vật thể đang di chuyển. Uốn dòng chuyển động, Hòa trộn chuyển động, và Nội suy bằng AI có thể làm cong chi tiết khi các vật thể chồng lên nhau, để lộ nền, hoặc di chuyển không đoán trước được."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much storage does rendering need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Điều đó phụ thuộc vào độ dài clip, độ phân giải, tốc độ khung hình, và cài đặt. Ứng dụng tạo các khung hình tạm thời đã trích xuất và tổng hợp cùng với tệp đã mã hóa cuối cùng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the rendered file saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chạm Lưu vào thư viện để lưu MP4 đã hoàn thành trực tiếp vào Movies/Seamless Video Looper/, hoặc dùng bảng chia sẻ của Android để gửi nó tới một ứng dụng hoặc nhà cung cấp lưu trữ khác."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I leave the app during rendering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Việc xuất video tiếp tục dưới dạng công việc ở tiền cảnh kèm thông báo tiến độ. Bạn có thể hủy nó từ ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I report a bad result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chạm nút Gửi phản hồi ở góc dưới bên phải của màn hình. Dưới mục Include app data, các tệp đính kèm bao gồm Ảnh chụp màn hình được đánh dấu theo mặc định và có thể hiện ảnh/video của bạn nếu đang trên màn hình — mở rộng và bỏ đánh dấu bất kỳ mục nào bạn muốn loại ra trước khi gửi. Một người thật đọc mọi báo cáo và hành động dựa trên đó."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compatibility",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/compatibility/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m163">Chuyển đến nội dung chính</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Chính" data-i18n-aria-label="seamless-video-looper.compatibility.a005">
+      <a class="brand" href="/vi/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m164">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m165"><a class="nav-app" data-app-link="wmr" href="/vi/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/vi/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/vi/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/vi/about/">Giới thiệu</a> <a href="/vi/changelog/">Nhật ký thay đổi</a> <a href="/vi/compatibility/">Tương thích</a> <a href="/vi/privacy/">Quyền riêng tư</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m166">Giao diện tối</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="vi" dir="ltr">Tiếng Việt</span></summary><ul><li><a href="/seamless-video-looper/compatibility/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/compatibility/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/compatibility/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/compatibility/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/compatibility/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/compatibility/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/compatibility/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/compatibility/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/compatibility/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/compatibility/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/compatibility/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/compatibility/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/compatibility/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/compatibility/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/compatibility/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/compatibility/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/compatibility/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/compatibility/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/compatibility/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/compatibility/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/compatibility/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/compatibility/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/compatibility/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/compatibility/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/compatibility/" lang="vi" hreflang="vi" data-lang-link="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/compatibility/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.compatibility.a006">
+    <div class="wrap" data-i18n="shared.m167"><a href="/vi/seamless-video-looper/">Trang chủ</a> <a href="/vi/seamless-video-looper/how-it-works/">Cách hoạt động</a> <a href="/vi/seamless-video-looper/examples/">Ví dụ</a> <a href="/vi/seamless-video-looper/compatibility/" aria-current="page">Tương thích</a> <a href="/vi/seamless-video-looper/privacy/">Quyền riêng tư</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Tải trên Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Đường dẫn điều hướng" data-i18n-aria-label="seamless-video-looper.compatibility.a007"><ol><li data-i18n="shared.m168"><a href="/vi/">SciNTech</a></li><li data-i18n="shared.m169"><a href="/vi/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m170">Tương thích</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m171">Trước khi bắt đầu</span>
+        <h1 data-i18n="shared.m172">Được xây dựng cho Android 8.0 trở lên.</h1>
+        <p class="lede" data-i18n="shared.m173">Việc giải mã phương tiện và xử lý chuyển động nâng cao cũng phụ thuộc vào các codec và phần cứng có trên điện thoại của bạn.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section" id="quick-facts">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m002">Thông tin nhanh</span><h2 data-i18n="seamless-video-looper.compatibility.m003">Ứng dụng là gì, nói rõ ràng.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m004">Những khẳng định có căn cứ, kiểm chứng được về những gì ứng dụng làm và cách ứng dụng hoạt động — không có gì được ngụ ý, không có gì bịa ra.</p>
+        </div>
+        <dl class="grid-3 fact-grid">
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m005">Ứng dụng làm gì.</dt><dd data-i18n="seamless-video-looper.compatibility.m006">Seamless Video Looper là một ứng dụng Android tìm trong một video một điểm lặp — khung hình nơi một đoạn kết có thể trông như một đoạn đầu — rồi xuất vòng lặp đó để phát tiến về phía trước từ điểm cuối đã chọn trở lại điểm đầu đã chọn.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m007">Chạy trên thiết bị.</dt><dd data-i18n="seamless-video-looper.compatibility.m008">Tìm vòng lặp, phân tích chuyển động, hòa trộn mối nối, xử lý âm thanh, và xuất video đều diễn ra trên điện thoại; không có tệp video nào được tải lên để xử lý.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m009">Chế độ Dễ và Chế độ Nâng cao.</dt><dd data-i18n="seamless-video-looper.compatibility.m010">Chế độ Dễ tìm trong clip và xuất tối đa bốn phương án lặp (mặc định ba; đối với clip có 30 giây trở xuống để tìm kiếm, một trong số chúng có thể là ‘Vòng lặp dài nhất’ bao phủ ít nhất một nửa khoảng đó) để xem trước và chọn. Chế độ Nâng cao cho phép bạn xem trước các ứng viên hoặc xác định một đường cắt tùy chỉnh trước khi xuất video.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m011">Năm cách xây dựng mối nối.</dt><dd data-i18n="seamless-video-looper.compatibility.m012">Chế độ Nâng cao cung cấp năm phương pháp ghép nối: Cắt cứng, Chuyển mờ chéo, Uốn dòng chuyển động, Hòa trộn chuyển động, và Nội suy bằng AI trên các điện thoại được hỗ trợ.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m013">Xử lý chuyển động máy quay.</dt><dd data-i18n="seamless-video-looper.compatibility.m014">Căn chỉnh mối nối có thể sửa độ lệch ngang và dọc và thu phóng, với Dance để giữ độ trôi tự nhiên của máy quay hoặc Lock để giữ ổn định.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m015">Thích ứng với điện thoại đang chạy.</dt><dd data-i18n="seamless-video-looper.compatibility.m016">Một Kiểm tra Phần cứng kiểm tra bộ nhớ, khả năng giải mã, và khả năng xử lý chuyển động tùy chọn của từng điện thoại và đặt các mặc định từ kết quả đó, nên một tùy chọn mà điện thoại không chạy được sẽ hiển thị là không khả dụng.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m017">Miễn phí, và ngoại tuyến.</dt><dd data-i18n="seamless-video-looper.compatibility.m018">Miễn phí, không quảng cáo, không cần tài khoản, và không có gì để mua — tìm vòng lặp, hòa trộn, và xuất video chạy ngoại tuyến trên điện thoại của bạn.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m019">Không hình mờ.</dt><dd data-i18n="seamless-video-looper.compatibility.m020">Các video đã xuất không chứa hình mờ của ứng dụng.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m021">Không SDK phân tích.</dt><dd data-i18n="seamless-video-looper.compatibility.m022">Seamless Video Looper không chứa SDK quảng cáo hay SDK phân tích mức sử dụng chung nào; các mã định danh và dịch vụ Firebase/Play mà ứng dụng dùng được nêu tên trên trang quyền riêng tư của ứng dụng.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m023">Hỗ trợ Android rộng rãi.</dt><dd data-i18n="seamless-video-looper.compatibility.m024">Ứng dụng yêu cầu Android 8.0 (API level 26) trở lên, và được phát hành với 26 ngôn ngữ.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m025">Đầu ra và lưu trữ.</dt><dd data-i18n="seamless-video-looper.compatibility.m026">Các vòng lặp đã xuất là tệp MP4 với video H.264/AVC và âm thanh AAC-LC khi giữ âm thanh, được lưu trực tiếp vào Movies/Seamless Video Looper/ bằng Lưu vào thư viện hoặc được chia sẻ qua bảng chia sẻ của Android.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m027">Trung thực về giới hạn.</dt><dd data-i18n="seamless-video-looper.compatibility.m028">Ứng dụng nói rõ khi một clip không thể lặp gọn gàng — các vật thể cắt ngang nhanh, sự che khuất, và chuyển động máy quay lớn có thể để lại một mối nối lộ rõ dù chọn ứng viên nào.</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m029">Nghiên cứu có tên, không phải hộp đen.</dt><dd data-i18n="seamless-video-looper.compatibility.m030">Công việc về mối nối của Seamless Video Looper được xây dựng trên các kỹ thuật thị giác máy tính có tên, đã được công bố: mô hình NeuFlow v2 cho luồng quang học, mô hình RIFE cho nội suy khung hình, và tính năng khớp đặc trưng ORB của OpenCV để xác nhận một điểm lặp thực sự khép kín.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m031">Phương tiện và đầu ra</span><h2 data-i18n="seamless-video-looper.compatibility.m032">Ứng dụng hoạt động với những gì.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m033">Chọn video qua trình chọn tệp của Android, hành động chia sẻ của một ứng dụng khác, hoặc một hành động mở tệp.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption data-i18n="seamless-video-looper.compatibility.m034">Hành vi phương tiện — hiện hành cho phiên bản <!--app-version:looper-->1.10.0<!--/app-version-->.</caption>
+            <thead><tr><th data-i18n="seamless-video-looper.compatibility.m035">Khu vực</th><th data-i18n="seamless-video-looper.compatibility.m036">Điều có thể mong đợi</th></tr></thead>
+            <tbody>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m037">Phiên bản Android</td><td data-i18n="seamless-video-looper.compatibility.m038">Android 8.0 / API 26 trở lên.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m039">Video đầu vào</td><td data-i18n="seamless-video-looper.compatibility.m040">Các định dạng video mà ngăn xếp phương tiện Android của điện thoại có thể giải mã. Hỗ trợ codec chính xác khác nhau tùy thiết bị.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m041">Video đầu ra</td><td data-i18n="seamless-video-looper.compatibility.m042">Bộ chứa MP4 với video H.264/AVC, lưu vào thư viện (<code>Movies/Seamless Video Looper/</code>) hoặc chia sẻ.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m043">Âm thanh</td><td data-i18n="seamless-video-looper.compatibility.m044">Tắt tiếng, Chuyển mờ đẳng công suất, hoặc Cắt sạch (điểm giao 0). Âm thanh được giữ lại được mã hóa dạng AAC-LC.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m045">Hướng</td><td data-i18n="seamless-video-looper.compatibility.m046">Video dọc và ngang đều được hỗ trợ; phép xoay được áp dụng vào kích thước đầu ra.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m047">Tốc độ khung hình</td><td data-i18n="seamless-video-looper.compatibility.m048">Tốc độ khung hình của nguồn được quy về một tốc độ khung hình đầu ra nguyên.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m049">Độ phân giải</td><td data-i18n="seamless-video-looper.compatibility.m050">Đầu ra tuân theo thang độ phân giải đã chọn và dùng kích thước chẵn để mã hóa video.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m051">HDR và dải màu rộng</td><td data-i18n="seamless-video-looper.compatibility.m052">Hiện chưa đảm bảo giữ được HDR.</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m053">Độ dài và kích thước clip</td><td data-i18n="seamless-video-looper.compatibility.m054">Không có một giới hạn tối đa duy nhất nào được công bố. Clip dài hơn, lớn hơn và có tốc độ khung hình cao hơn cần nhiều thời gian và bộ nhớ tạm hơn (một cảnh báo trên các clip dài hơn 60 giây có tùy chọn Cắt ngắn ngay).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m055">Hiệu năng</span><h2 data-i18n="seamless-video-looper.compatibility.m056">Ứng dụng thích ứng với điện thoại.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m057">Kiểm tra Phần cứng kiểm tra các backend xử lý có sẵn trên thiết bị và chọn các mặc định thực tế.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m058">BỘ NHỚ</span><h3 data-i18n="seamless-video-looper.compatibility.m059">Xử lý dựa trên ổ đĩa</h3><p data-i18n="seamless-video-looper.compatibility.m060">Các khung hình trung gian lớn được ghi vào bộ nhớ tạm thay vì giữ tất cả cùng lúc trong bộ nhớ.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m061">PHƯƠNG PHÁP ML</span><h3 data-i18n="seamless-video-looper.compatibility.m062">Được kiểm tra trước khi dùng</h3><p data-i18n="seamless-video-looper.compatibility.m063">Luồng quang học và nội suy khung hình có thể không có sẵn hoặc chậm hơn trên một số điện thoại.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m064">NỀN</span><h3 data-i18n="seamless-video-looper.compatibility.m065">Tiến độ hiển thị rõ</h3><p data-i18n="seamless-video-looper.compatibility.m066">Các bản xuất dài chạy dưới dạng công việc tiền cảnh của Android, với tiến độ hiển thị trong một thông báo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m067">FAQ</span>
+        <h2 class="mb-40" data-i18n="seamless-video-looper.compatibility.m068">Các câu hỏi thường gặp.</h2>
+        <div class="faq">
+          <details><summary data-i18n="seamless-video-looper.compatibility.m069">Ứng dụng có hoạt động mà không cần kết nối internet không?</summary><p data-i18n="seamless-video-looper.compatibility.m070">Có. Phân tích video, tìm vòng lặp, hòa trộn và xuất video chạy ngoại tuyến trên điện thoại của bạn. Quyền truy cập mạng được dùng cho Firebase (với App Check), Google Play In-App Review, phản hồi bạn gửi (ảnh chụp màn hình của nó được đánh dấu mặc định — xem Quyền riêng tư), và các báo cáo chẩn đoán hoặc đánh giá tự động được kiểm soát bằng các công tắc theo nhóm chung trong Cài đặt.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m071">Ứng dụng có thêm hình mờ không?</summary><p data-i18n="seamless-video-looper.compatibility.m072">Không. Các bản xuất không chứa hình mờ của ứng dụng.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m073">Ứng dụng có miễn phí không?</summary><p data-i18n="seamless-video-looper.compatibility.m074">Có. Seamless Video Looper miễn phí — không quảng cáo, không cần tài khoản, và không có gì để mua — và mọi xử lý video đều chạy ngoại tuyến.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m075">Ứng dụng có tạo video boomerang không?</summary><p data-i18n="seamless-video-looper.compatibility.m076">Không. Một hiệu ứng boomerang đảo ngược cảnh quay. Seamless Video Looper giữ kết quả di chuyển tiến về phía trước từ điểm cuối đã chọn trở lại điểm đầu đã chọn.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m077">Ứng dụng có tự động tìm điểm lặp không?</summary><p data-i18n="seamless-video-looper.compatibility.m078">Có. Chế độ Dễ tự động tìm kiếm và xuất tối đa bốn phương án lặp (mặc định ba; đối với clip có 30 giây trở xuống để tìm kiếm, một trong số chúng có thể là ‘Vòng lặp dài nhất’ bao phủ ít nhất một nửa khoảng đó). Chế độ Nâng cao cho phép bạn xem trước các ứng viên hoặc xác định một đường cắt tùy chỉnh trước khi xuất video.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m079">Ứng dụng có bù được chuyển động hoặc zoom của máy quay không?</summary><p data-i18n="seamless-video-looper.compatibility.m080">Có. Căn chỉnh mối nối có thể sửa độ lệch ngang và dọc, thu phóng, hoặc cả hai. Độ trôi của máy quay có thể được giữ lại với Dance hoặc giảm với Lock.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m081">Ứng dụng có giữ lại âm thanh không?</summary><p data-i18n="seamless-video-looper.compatibility.m082">Chọn Tắt tiếng, Chuyển mờ chéo, hoặc Cắt sạch (điểm giao 0). Âm thanh được giữ lại được xử lý và mã hóa dưới dạng AAC.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m083">Ứng dụng có giữ nguyên chất lượng gốc không?</summary><p data-i18n="seamless-video-looper.compatibility.m084">Kết quả được mã hóa lại dưới dạng video H.264, nên việc nén được áp dụng lại. Độ phân giải cũng có thể được thu nhỏ theo cài đặt hoặc hồ sơ thiết bị của bạn.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m085">Vì sao mối nối vẫn nhìn thấy được?</summary><p data-i18n="seamless-video-looper.compatibility.m086">Hãy thử một ứng viên khác hoặc một đoạn hòa trộn ngắn hơn. Các vật thể cắt ngang nhanh, sự che khuất, thay đổi ánh sáng, và chuyển động máy quay lớn có thể khiến mọi điểm chuyển giao có thể đều lộ rõ.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m087">Vì sao các vật thể đang chuyển động trông bị nhân đôi hoặc méo?</summary><p data-i18n="seamless-video-looper.compatibility.m088">Chuyển mờ chéo có thể tạo bóng ma cho các vật thể đang di chuyển. Uốn dòng chuyển động, Hòa trộn chuyển động, và Nội suy bằng AI có thể làm cong chi tiết khi các vật thể chồng lên nhau, để lộ nền, hoặc di chuyển không đoán trước được.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m089">Quá trình xuất video cần bao nhiêu bộ nhớ lưu trữ?</summary><p data-i18n="seamless-video-looper.compatibility.m090">Điều đó phụ thuộc vào độ dài clip, độ phân giải, tốc độ khung hình, và cài đặt. Ứng dụng tạo các khung hình tạm thời đã trích xuất và tổng hợp cùng với tệp đã mã hóa cuối cùng.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m091">Tệp đã xuất được lưu ở đâu?</summary><p data-i18n="seamless-video-looper.compatibility.m092">Chạm Lưu vào thư viện để lưu MP4 đã hoàn thành trực tiếp vào Movies/Seamless Video Looper/, hoặc dùng bảng chia sẻ của Android để gửi nó tới một ứng dụng hoặc nhà cung cấp lưu trữ khác.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m093">Điều gì xảy ra nếu tôi rời ứng dụng trong khi đang xuất video?</summary><p data-i18n="seamless-video-looper.compatibility.m094">Việc xuất video tiếp tục dưới dạng công việc ở tiền cảnh kèm thông báo tiến độ. Bạn có thể hủy nó từ ứng dụng.</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m095">Làm thế nào để báo cáo một kết quả kém?</summary><p data-i18n="seamless-video-looper.compatibility.m096">Chạm nút Gửi phản hồi ở góc dưới bên phải của màn hình. Dưới mục Include app data, các tệp đính kèm bao gồm Ảnh chụp màn hình được đánh dấu theo mặc định và có thể hiện ảnh/video của bạn nếu đang trên màn hình — mở rộng và bỏ đánh dấu bất kỳ mục nào bạn muốn loại ra trước khi gửi. Một người thật đọc mọi báo cáo và hành động dựa trên đó.</p></details>
+        </div>
+        <div class="hero-actions mt-40" data-i18n="seamless-video-looper.compatibility.m097"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Tải trên Google Play <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/vi/seamless-video-looper/privacy/">Chi tiết quyền riêng tư</a></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m174">SciNTech</p>
+          <p class="fine" data-i18n="shared.m175">Các công cụ Android hữu ích, xây dựng trên cơ sở khoa học, hoạt động ngoại tuyến — và nói thẳng nơi chúng còn thiếu sót.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m176">Ứng dụng</p>
+          <a href="/vi/watermark-remover/" data-i18n="shared.m177">Watermark Remover</a>
+          <a href="/vi/seamless-video-looper/" data-i18n="shared.m178">Seamless Video Looper</a>
+          <a href="/vi/pic2ink/" data-i18n="shared.m179">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m180">SciNTech</p>
+          <a href="/vi/about/" data-i18n="shared.m181">Giới thiệu & giá trị</a>
+          <a href="/vi/changelog/" data-i18n="shared.m182">Nhật ký thay đổi</a>
+          <a href="/vi/compatibility/" data-i18n="shared.m183">Tương thích</a>
+          <a href="/vi/privacy/" data-i18n="shared.m184">Quyền riêng tư</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m185">Tất cả ứng dụng SciNTech trên Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m186">Câu hỏi và báo cáo đi qua nút Gửi phản hồi của ứng dụng ở góc dưới bên phải màn hình. Trang web này không đặt cookie và không tải công cụ phân tích nào.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Vị trí vạch chia: đầu vào ở bên trái, đã khôi phục ở bên phải", "shared.cmp.zoom": "Thu phóng tới 100 %", "shared.ex.clean": "Sạch", "shared.ex.clean_picture": "Ảnh {which} đã làm sạch", "shared.ex.closer": "Gần với ảnh thật hơn", "shared.ex.declined_badge": "Đã từ chối — cả hai ảnh đều giữ nguyên.", "shared.ex.further": "Xa ảnh thật hơn", "shared.ex.heat_map": "Bản đồ nhiệt", "shared.ex.heat_picture": "Bản đồ nhiệt, ảnh {which}", "shared.ex.input": "Đầu vào", "shared.ex.marked_picture": "Ảnh {which} có hình mờ", "shared.ex.output": "Đầu ra", "shared.ex.picture": "Ảnh", "shared.ex.repeating_mark": "Hình mờ lặp lại", "shared.ex.restored": "Đã khôi phục", "shared.ex.restored_picture": "Ảnh {which} đã khôi phục", "shared.ex.route.file": "tệp hình mờ", "shared.ex.route.saved": "hình mờ đã lưu (học từ 8 ảnh)", "shared.ex.route.two": "hai ảnh", "shared.ex.show": "Hiện", "shared.ex.single_mark": "Hình mờ đơn", "shared.ex.synthetic_method": "Tổng hợp. Phương pháp: {method}.", "shared.ex.watermark_file_alt": "Tệp hình mờ, hiện trên nền bàn cờ"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

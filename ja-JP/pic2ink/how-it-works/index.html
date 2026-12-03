@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja-JP" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.how-it-works.m001">Pic2Inkの仕組み — ディザリング、NFC、Wi-Fi、キャスト、キャリブレーション</title>
+  <meta name="description" content="Pic2Inkが電子ペーパーパネルのピクセルとインクに合わせて写真をディザリングする方法、NFCまたはWi-Fiでの送信、テレビへのキャスト、ベゼルのキャリブレーションについて説明します。" data-i18n-content="pic2ink.how-it-works.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Pic2Inkの仕組み — ディザリング、NFC、Wi-Fi、キャスト、キャリブレーション" data-i18n-content="pic2ink.how-it-works.a002">
+  <meta property="og:description" content="Pic2Inkが電子ペーパーパネルのピクセルとインクに合わせて写真をディザリングする方法、NFCまたはWi-Fiでの送信、テレビへのキャスト、ベゼルのキャリブレーションについて説明します。" data-i18n-content="pic2ink.how-it-works.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink：写真をNFCおよびWi-Fi対応の電子ペーパーフレームへ。ピクセル単位で正確に、オフラインで。" data-i18n-content="pic2ink.how-it-works.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://scintech-dev.github.io/#organization","name":"SciNTech","url":"https://scintech-dev.github.io/","logo":"https://scintech-dev.github.io/assets/img/scintech-mark-512.png","sameAs":["https://play.google.com/store/apps/developer?id=SciNTech","https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android","https://play.google.com/store/apps/details?id=com.watermarkremover.android","https://play.google.com/store/apps/details?id=com.scintech.pic2ink"]},{"@type":"WebSite","@id":"https://scintech-dev.github.io/#website","name":"SciNTech","url":"https://scintech-dev.github.io/","inLanguage":"ja-JP","publisher":{"@id":"https://scintech-dev.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SciNTech","item":"https://scintech-dev.github.io/"},{"@type":"ListItem","position":2,"name":"Pic2Ink","item":"https://scintech-dev.github.io/pic2ink/"},{"@type":"ListItem","position":3,"name":"How it works","item":"https://scintech-dev.github.io/pic2ink/how-it-works/"}]}]}</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m435">コンテンツへスキップ</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="メイン" data-i18n-aria-label="pic2ink.how-it-works.a005">
+      <a class="brand" href="/ja-JP/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m436">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m437"><a class="nav-app" data-app-link="wmr" href="/ja-JP/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ja-JP/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ja-JP/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ja-JP/about/">概要</a> <a href="/ja-JP/changelog/">変更履歴</a> <a href="/ja-JP/compatibility/">互換性</a> <a href="/ja-JP/privacy/">プライバシー</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m438">ダークテーマ</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ja-JP" dir="ltr">日本語</span></summary><ul><li><a href="/pic2ink/how-it-works/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/how-it-works/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/how-it-works/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/how-it-works/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/how-it-works/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/how-it-works/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/how-it-works/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/how-it-works/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/how-it-works/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/how-it-works/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/how-it-works/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/how-it-works/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/how-it-works/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP" aria-current="true">日本語</a></li><li><a href="/ko-KR/pic2ink/how-it-works/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/how-it-works/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/how-it-works/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/how-it-works/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/how-it-works/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/how-it-works/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/how-it-works/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/how-it-works/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/how-it-works/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/how-it-works/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/how-it-works/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/how-it-works/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/how-it-works/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.how-it-works.a006">
+    <div class="wrap" data-i18n="shared.m439"><a href="/ja-JP/pic2ink/">ホーム</a> <a href="/ja-JP/pic2ink/how-it-works/" aria-current="page">仕組み</a> <a href="/ja-JP/pic2ink/compatibility/">互換性</a> <a href="/ja-JP/pic2ink/privacy/">プライバシー</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Playで入手 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="パンくずリスト" data-i18n-aria-label="pic2ink.how-it-works.a007"><ol><li data-i18n="shared.m440"><a href="/ja-JP/">SciNTech</a></li><li data-i18n="shared.m441"><a href="/ja-JP/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m442">仕組み</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m443">仕組み</span>
+        <h1 data-i18n="pic2ink.how-it-works.m002">わずかなインクで、すべてのピクセルを正確に。</h1>
+        <p class="lede" data-i18n="pic2ink.how-it-works.m003">電子ペーパーフレームには固定されたピクセルのグリッドと、ごくわずかなインクしかありません。Pic2Inkはまさにそのグリッドとインクに合わせて写真を作成し、フレーム独自のプロトコルでNFCまたはWi-Fi経由で送信します（またはテレビにキャストします）。さらに、フレームのベゼルで何が隠れるか、インクが実際どう見えるかも測定できます。4つの考え方を、数式なしで説明します。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 id="ideas-title" class="sr-only" data-i18n="pic2ink.how-it-works.m004">4つの考え方</h2>
+        <ol class="steps">
+          <li>
+            <div class="card"><span class="step-num">1</span><h3 data-i18n="pic2ink.how-it-works.m005">わずかなインク、多くのピクセル</h3><p data-i18n="pic2ink.how-it-works.m006">TapmoraなどのSpectra 6パネルには、黒、白、赤、黄、緑、青の6色のインクがあります。フレームは自身の応答の中でそのインクを列挙します。</p><p data-i18n="pic2ink.how-it-works.m007">誤差拡散は各ピクセルに最も近いインクを選び、丸め誤差を隣のピクセルへ渡します。そのため、インクのパターンが中間の色として読み取られます。Pic2InkはDITHRの方式を使用します：Floyd–Steinberg、Atkinson、Jarvis、Ostromoukhov、またはなし。初期設定は、AtkinsonとJarvisを組み合わせたDITHR独自のNaturalハイブリッドで、スタイルプリセットはNatural、Soft、Crisp、Vivid、Flat、Customです。</p><p data-i18n="pic2ink.how-it-works.m008">詳細モードでは、ディザリング画面で結果を判断できる大きさで表示します：ピンチでズーム、ドラッグで移動できます。シャープネス、ディザリング強度、ドットサイズ（Fine/Coarse）、明るさ、コントラスト、色彩、Gammaで、送信前に写真を調整します。</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-03-dithering.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-03-dithering.jpg" width="540" height="1170" alt="ディザリング画面：大きく表示されたディザリング済みプレビュー、Inspect pixelsボタンとShow ink colorsボタン、スタイルチップ、方式Natural (Atkinson + Jarvis)。" loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a008"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m009">詳細モードのディザリング画面です。</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">2</span><h3 data-i18n="pic2ink.how-it-works.m010">正確なバッファ</h3><p data-i18n="pic2ink.how-it-works.m011">写真はパネル自体のサイズで作成されます — Tapmoraでは304×400ピクセル — パネルのインクのみを含みます。</p><p data-i18n="pic2ink.how-it-works.m012">プレビューはその同じバッファを四角いピクセルで拡大したもので、バッファに影響を与えることは決してありません。タップしたフレームに独自の保存済み測定値がある場合、写真は送信前にそのフレーム向けに再作成されます。Export PNGは送信されるものとまったく同じものを保存します（ファイル対応ディスプレイ向けのかんたんモードのメインボタンでもあります）。</p><p data-i18n="pic2ink.how-it-works.m013">向きがフレームと異なる写真は自動的に90°回転します。写真をグリッドにどう収めるかは選択できます：切り抜き（初期設定、ドラッグとピンチズーム対応）、白または黒の余白を付けたFit、引き伸ばし、または1:1（写真の1ピクセルがパネルの1ピクセルになり、リスケールされません）。すでにパネルのサイズになっている写真は1:1から始まります。</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-02-rotated.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-02-rotated.jpg" width="540" height="1170" alt="かんたんモードでフレームを90°回転させた状態：作成された写真（400×304）、その下にChange pictureボタン、90°ボタン、Fitボタン、そしてSend via NFCボタンに一部隠れた「Photo 1280×1280 → 400×304」という行。" loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a009"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m014">1280×1280の写真を、90°回転させたTapmoraフレーム向けに400×304として作成したものです。</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">3</span><h3 data-i18n="pic2ink.how-it-works.m015">NFC、Wi-Fi、またはテレビキャスト</h3><p data-i18n="pic2ink.how-it-works.m016">スマートフォンは、そのフレームファミリー向けにDITHRが実装するプロトコルを使ってNFCフレームと通信します。Tapmoraのような電池不要のフレームは、スマートフォンから電力も受け取ります。Tapmoraでは、アプリはまずフレームの設定を読み取り、次にパックされた画像を送信します — フレームが展開できると報告するため圧縮されます — そして更新が終わるまで待ちます。</p><p data-i18n="pic2ink.how-it-works.m017">フレームが完了したと報告したときにのみ、送信は「確認済み」と呼ばれます。そうでない場合は「送信済み、未確認」です。応答がプロファイル（サイズ、インクの数、どのインクか）と一致しないTapmoraフレームには、一切送信されません。詳細モードでは、診断に各コマンドが表示されます。</p><p data-i18n="pic2ink.how-it-works.m018">Bigme F7 Proには代わりにWi-Fiで接続します。アプリはフレームが応答するまで、スマートフォン自身のWi-Fiネットワーク上の各アドレスに問い合わせるため、入力するアドレスはなく、連絡するのはプライベートなホームネットワークのアドレスのみです。そこでフレームが見つからない場合、アプリは送信のためにフレーム自身のホットスポットに参加できます（Android 10以降）。フレームがアップロードOKと応答した時点で送信は完了とみなされ、その後パネルが再描画するのに約15〜30秒かかります。</p><p data-i18n="pic2ink.how-it-works.m019">テレビまたはスマートディスプレイ（「TVs and displays (Wi-Fi)」の下）は、画面の形に合わせたJPEGとして写真を受け取ります：写真として、または最後のフレームのインクでディザリングした電子ペーパー風の見た目で。写真はWi-Fi経由でスマートフォンから画面へ届きます。</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg-nfc-t dg-nfc-d"><title id="dg-nfc-t">One send over NFC</title><desc id="dg-nfc-d">A phone on the left and an e-ink frame on the right. Three arrows run between them in order: the phone asks for the frame's configuration and the frame answers; the phone sends the packed image; the frame reports when its refresh is done.</desc>
+<rect class="dg-edge" x="16" y="30" width="62" height="130" rx="10"/><rect class="dg-soft" x="24" y="44" width="46" height="96" rx="4"/>
+<rect class="dg-edge" x="236" y="40" width="70" height="110" rx="4"/><rect class="dg-soft" x="246" y="50" width="50" height="90"/>
+<path class="dg-line" d="M90 62 H224 M214 54 l10 8 -10 8"/><path class="dg-dash" d="M224 82 H90"/><path class="dg-line" d="M100 74 l-10 8 10 8" />
+<path class="dg-line" d="M90 112 H224 M214 104 l10 8 -10 8"/><path class="dg-dash" d="M224 140 H90"/><path class="dg-line" d="M100 132 l-10 8 10 8"/>
+<text class="dg-ink" x="157" y="56" text-anchor="middle" font-size="11">configuration?</text><text class="dg-ink" x="157" y="100" text-anchor="middle" font-size="11">size, inks</text>
+<text class="dg-ink" x="157" y="128" text-anchor="middle" font-size="11">image</text><text class="dg-ink" x="157" y="158" text-anchor="middle" font-size="11">refresh done</text>
+<text class="dg-ink" x="47" y="180" text-anchor="middle" font-size="11">phone</text><text class="dg-ink" x="271" y="170" text-anchor="middle" font-size="11">frame</text></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">4</span><h3 data-i18n="pic2ink.how-it-works.m020">写真から画面をキャリブレーションする</h3><p data-i18n="pic2ink.how-it-works.m021">多くのフレームはベゼルの下に端のピクセルを数ピクセル隠し、個体ごとに異なります。パネルのインクも、その名前とは違って見えます。Calibrate screenはチャートをフレームに送信します：各辺のエッジルーラー（バー<em>k</em>はピクセル0から<em>k</em>までをカバーします）、カラーパッチ、ラベル付きのグレースケール、そしてフレームの名前です。</p><p data-i18n="pic2ink.how-it-works.m022">フレームの写真を1枚以上撮影します（Take photoまたはピッカーを使って最大6枚まで）。写真ごとに、アプリはチャートを見つけ、写真をパネルのグリッドに対応付け（ホモグラフィ）、各ルーラーバーがどこで消えるかを読み取り、パッチからインクを読み取ります。写真全体を通じて各部分の最良の読み取りを保持し、辺が不確かな場合はその旨を知らせ、別のチャートの写真は推測せずに拒否します。</p><p data-i18n="pic2ink.how-it-works.m023">Check on the frameは、測定された辺を示すベゼル確認画像を送信し、正しい結果と間違った結果の例も示します。正しく見えれば、その数値はそのフレーム用に保存されます。そうでなければ、どの辺がずれているかを指定します。その後、Use visible area onlyは見える部分にのみ写真を配置し、Match this frameは測定されたインクを使って暗部と明部のディテールを保ちます。</p></div>
+            <figure class="diagram"><img class="pixelated" src="/assets/img/pic2ink/edge-ruler-304x400.png" width="304" height="400" alt="エッジルーラー：各辺に沿って0から19まで番号が付けられたバーが白地に黒と青で表示され、中央には、インクが少しでも表示されているバーのうち最も小さい番号を探すよう指示が書かれています。" loading="lazy" decoding="async" style="margin-inline:auto" data-i18n-alt="pic2ink.how-it-works.a010"><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m024">304×400パネル用のエッジルーラー。アプリが生成したもので、写真ではありません。そのバーはキャリブレーションチャートの一部です。</figcaption></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="pic2ink.how-it-works.m025">実験的</span>
+          <h2 data-i18n="pic2ink.how-it-works.m026">カタログに載っていないフレーム向けのAuto-detect。</h2>
+          <p data-i18n="pic2ink.how-it-works.m027">詳細モードでは、読み取り専用のスキャンが、未知のフレームの応答からそのプロトコルファミリーを特定します。一部のフレームでは、オプトインのガイド付きテストで、異なるエンコーディングでキャリブレーション画像を送信し、何が見えるかを尋ね、機能するものを保存します。</p>
+          <div class="hero-actions" data-i18n="pic2ink.how-it-works.m028"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Playで入手 <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/ja-JP/pic2ink/compatibility/">対応フレーム</a> <a class="button secondary" href="/ja-JP/pic2ink/compatibility/#faq">質問と回答</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m444">SciNTech</p>
+          <p class="fine" data-i18n="shared.m445">科学に基づいて作られ、オフラインで動作し、至らない点は率直にお伝えする、便利なAndroidツールです。</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m446">Pic2Ink</p>
+          <a href="/ja-JP/pic2ink/how-it-works/" data-i18n="shared.m447">仕組み</a>
+          <a href="/ja-JP/pic2ink/compatibility/" data-i18n="shared.m448">互換性とFAQ</a>
+          <a href="/ja-JP/pic2ink/privacy/" data-i18n="shared.m449">プライバシー</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m450">Google Playで入手 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m451">SciNTech</p>
+          <a href="/ja-JP/about/" data-i18n="shared.m452">概要と価値観</a>
+          <a href="/ja-JP/changelog/" data-i18n="shared.m453">変更履歴</a>
+          <a href="/ja-JP/compatibility/" data-i18n="shared.m454">互換性</a>
+          <a href="/ja-JP/privacy/" data-i18n="shared.m455">プライバシー</a>
+          <a href="/ja-JP/watermark-remover/" data-i18n="shared.m456">Watermark Remover</a>
+          <a href="/ja-JP/seamless-video-looper/" data-i18n="shared.m457">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m458">Google PlayのすべてのSciNTechアプリ <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m459">ご質問やレポートは、アプリの「フィードバックを送信」ボタンからお送りください。このサイトはクッキーを設定せず、分析ツールも読み込みません。</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "区切り位置：左が入力、右が復元結果", "shared.cmp.zoom": "100 %にズーム", "shared.ex.clean": "クリーン", "shared.ex.clean_picture": "クリーンな{which}の写真", "shared.ex.closer": "元の写真により近い", "shared.ex.declined_badge": "見送り — どちらの写真も変更されませんでした。", "shared.ex.further": "元の写真から遠ざかった", "shared.ex.heat_map": "ヒートマップ", "shared.ex.heat_picture": "ヒートマップ、{which}の写真", "shared.ex.input": "入力", "shared.ex.marked_picture": "マーク付きの{which}の写真", "shared.ex.output": "出力", "shared.ex.picture": "写真", "shared.ex.repeating_mark": "繰り返しマーク", "shared.ex.restored": "復元済み", "shared.ex.restored_picture": "復元された{which}の写真", "shared.ex.route.file": "透かしファイル", "shared.ex.route.saved": "保存済みマーク（8枚の写真から学習）", "shared.ex.route.two": "写真2枚", "shared.ex.show": "表示", "shared.ex.single_mark": "単一マーク", "shared.ex.synthetic_method": "合成。方式：{method}。", "shared.ex.watermark_file_alt": "市松模様の上に表示された透かしファイル"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

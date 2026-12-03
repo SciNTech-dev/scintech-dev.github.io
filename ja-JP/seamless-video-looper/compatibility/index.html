@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ja-JP" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.compatibility.m001">Seamless Video Looper — 互換性とFAQ</title>
+  <meta name="description" content="Seamless Video LooperのAndroid 8.0以降の要件と回答：形式、5つの継ぎ目処理方式、音声、ギャラリーへの保存、プライバシー。" data-i18n-content="seamless-video-looper.compatibility.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/compatibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Seamless Video Looper — 互換性とFAQ" data-i18n-content="seamless-video-looper.compatibility.a002">
+  <meta property="og:description" content="Seamless Video LooperのAndroid 8.0以降の要件と回答：形式、5つの継ぎ目処理方式、音声、ギャラリーへの保存、プライバシー。" data-i18n-content="seamless-video-looper.compatibility.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ja-JP/seamless-video-looper/compatibility/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper：クリップをシームレスな順方向ループに変換。Androidでオフライン動作。" data-i18n-content="seamless-video-looper.compatibility.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.compatibility.j001,seamless-video-looper.compatibility.j002,seamless-video-looper.compatibility.j003,seamless-video-looper.compatibility.j004,seamless-video-looper.compatibility.j005,seamless-video-looper.compatibility.j006,seamless-video-looper.compatibility.j007,seamless-video-looper.compatibility.j008,seamless-video-looper.compatibility.j009,seamless-video-looper.compatibility.j010,seamless-video-looper.compatibility.j011,seamless-video-looper.compatibility.j012,seamless-video-looper.compatibility.j013,seamless-video-looper.compatibility.j014">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it work without an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。動画の分析、ループ検索、ブレンド、レンダリングはスマートフォン上でオフラインで実行されます。ネットワークアクセスは、Firebase（App Check付き）、Google Play In-App Review、送信したフィードバック（そのスクリーンショットは初期設定でチェックが入っています — プライバシーをご覧ください）、設定の大分類スイッチで制御される自動の診断レポートまたは評価レポートに使用されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it add a watermark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。レンダリング結果にはアプリの透かしは含まれません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Seamless Video Looperは無料です — 広告なし、アカウントなし、購入するものもありません — また、すべての動画処理はオフラインで実行されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it make boomerang videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。ブーメランは映像を逆再生します。Seamless Video Looperは、選択した終わりから選択した始まりへと、結果を順方向に動かし続けます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it find loop points automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。かんたんモードは自動的に検索し、最大4つのループ候補（初期設定は3つ。検索範囲が30秒以下のクリップでは、その1つがその範囲の少なくとも半分をカバーする「最長ループ」になることがあります）をレンダリングします。詳細モードでは、レンダリング前に候補をプレビューしたり、カスタムカットを定義したりできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it compensate for camera movement or zoom?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。継ぎ目の位置合わせでは、水平方向と垂直方向のずれ、ズーム、またはその両方を補正できます。カメラのドリフトはDanceで保持したり、Lockで軽減したりできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it preserve audio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ミュート、クロスフェード、またはクリーンカット（ゼロクロス）から選択します。保持された音声は処理され、AACとしてエンコードされます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it preserve the original quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "結果はH.264動画として再エンコードされるため、圧縮が再び適用されます。解像度は設定やデバイスプロファイルによって拡大縮小される場合もあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the seam still visible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "別の候補か、より短いブレンドをお試しください。速い横切り、遮蔽、照明の変化、大きなカメラの動きがあると、考えられるすべての受け渡しが見えてしまう場合があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do moving objects look doubled or distorted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "クロスフェードでは動く被写体がゴーストのように重なる場合があります。フローワープ、モーションブレンド、AI補間では、被写体が重なったり、背景が現れたり、予測できない動きをしたりすると、ディテールが曲がる場合があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much storage does rendering need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "クリップの長さ、解像度、フレームレート、設定によって異なります。アプリは一時的に抽出・合成したフレームと、最終的にエンコードしたファイルを作成します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the rendered file saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「ギャラリーに保存」をタップすると、完成したMP4をMovies/Seamless Video Looper/に直接保存できます。または、Androidの共有シートを使って別のアプリやストレージプロバイダーに送信できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I leave the app during rendering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "レンダリングは進捗通知付きのフォアグラウンド処理として継続されます。アプリからキャンセルできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I report a bad result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "画面右下の「フィードバックを送信」ボタンをタップします。「アプリデータを含める」では、スクリーンショットを含む添付ファイルに初期状態でチェックが入っており、画面に表示されていれば写真/動画が写る可能性があります — 送信前に、除外したい項目を展開してチェックを外してください。すべてのレポートは人間が読み、対応します。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compatibility",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/compatibility/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m163">コンテンツへスキップ</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="メイン" data-i18n-aria-label="seamless-video-looper.compatibility.a005">
+      <a class="brand" href="/ja-JP/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m164">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m165"><a class="nav-app" data-app-link="wmr" href="/ja-JP/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ja-JP/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ja-JP/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ja-JP/about/">概要</a> <a href="/ja-JP/changelog/">変更履歴</a> <a href="/ja-JP/compatibility/">互換性</a> <a href="/ja-JP/privacy/">プライバシー</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m166">ダークテーマ</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ja-JP" dir="ltr">日本語</span></summary><ul><li><a href="/seamless-video-looper/compatibility/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/compatibility/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/compatibility/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/compatibility/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/compatibility/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/compatibility/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/compatibility/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/compatibility/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/compatibility/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/compatibility/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/compatibility/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/compatibility/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/compatibility/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP" aria-current="true">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/compatibility/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/compatibility/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/compatibility/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/compatibility/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/compatibility/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/compatibility/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/compatibility/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/compatibility/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/compatibility/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/compatibility/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/compatibility/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/compatibility/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/compatibility/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.compatibility.a006">
+    <div class="wrap" data-i18n="shared.m167"><a href="/ja-JP/seamless-video-looper/">ホーム</a> <a href="/ja-JP/seamless-video-looper/how-it-works/">仕組み</a> <a href="/ja-JP/seamless-video-looper/examples/">事例</a> <a href="/ja-JP/seamless-video-looper/compatibility/" aria-current="page">互換性</a> <a href="/ja-JP/seamless-video-looper/privacy/">プライバシー</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Playで入手 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="パンくずリスト" data-i18n-aria-label="seamless-video-looper.compatibility.a007"><ol><li data-i18n="shared.m168"><a href="/ja-JP/">SciNTech</a></li><li data-i18n="shared.m169"><a href="/ja-JP/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m170">互換性</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m171">始める前に</span>
+        <h1 data-i18n="shared.m172">Android 8.0以降向けに作られています。</h1>
+        <p class="lede" data-i18n="shared.m173">メディアのデコードや高度なモーション処理は、お使いのスマートフォンで利用できるコーデックやハードウェアにも依存します。</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section" id="quick-facts">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m002">要点</span><h2 data-i18n="seamless-video-looper.compatibility.m003">アプリとは何か、率直にお伝えします。</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m004">アプリが何をし、どのように動作するかについての、根拠のある確認可能な説明です — ほのめかしたり、でっち上げたりはしません。</p>
+        </div>
+        <dl class="grid-3 fact-grid">
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m005">何をするものか。</dt><dd data-i18n="seamless-video-looper.compatibility.m006">Seamless Video Looperは、動画の中からループポイント（終わりが始まりに見えるフレーム）を探し、そのループをレンダリングして、選択した終わりから選択した始まりへと順方向に再生するAndroidアプリです。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m007">オンデバイスで動作します。</dt><dd data-i18n="seamless-video-looper.compatibility.m008">ループ検索、動きの分析、継ぎ目のブレンド、音声処理、レンダリングはすべてスマートフォン上で行われます。処理のために動画ファイルがアップロードされることはありません。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m009">かんたんモードと詳細モード。</dt><dd data-i18n="seamless-video-looper.compatibility.m010">かんたんモードはクリップを検索し、最大4つのループ候補（初期設定は3つ。検索範囲が30秒以下のクリップでは、その1つがその範囲の少なくとも半分をカバーする「最長ループ」になることがあります）をレンダリングして、プレビューして選べるようにします。詳細モードでは、レンダリング前に候補をプレビューしたり、カスタムカットを定義したりできます。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m011">継ぎ目を作る5つの方法。</dt><dd data-i18n="seamless-video-looper.compatibility.m012">詳細モードでは5つの継ぎ目処理方式を提供します：ハードカット、クロスフェード、フローワープ、モーションブレンド、そして対応するスマートフォンでのAI補間です。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m013">カメラの動きに対応します。</dt><dd data-i18n="seamless-video-looper.compatibility.m014">継ぎ目の位置合わせでは、水平方向と垂直方向のずれとズームを補正でき、Danceで自然なカメラのドリフトを保持したり、Lockで安定させたりできます。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m015">使用するスマートフォンに適応します。</dt><dd data-i18n="seamless-video-looper.compatibility.m016">ハードウェアテストは各スマートフォンのメモリ、デコード、オプションの動き処理能力をチェックし、その結果から初期設定を決めます。そのため、スマートフォンが実行できないオプションは利用不可として表示されます。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m017">無料で、オフラインです。</dt><dd data-i18n="seamless-video-looper.compatibility.m018">無料で、広告なし、アカウントなし、購入するものもありません — ループ検索、ブレンド、レンダリングはスマートフォン上でオフラインで実行されます。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m019">透かしなし。</dt><dd data-i18n="seamless-video-looper.compatibility.m020">レンダリングされた動画にはアプリの透かしは含まれません。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m021">分析SDKなし。</dt><dd data-i18n="seamless-video-looper.compatibility.m022">Seamless Video Looperには広告や一般的な利用状況分析のSDKは含まれていません。使用する識別子とFirebase/Playサービスは、プライバシーページに記載されています。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m023">幅広いAndroid対応。</dt><dd data-i18n="seamless-video-looper.compatibility.m024">アプリにはAndroid 8.0（APIレベル26）以降が必要で、26言語で提供されています。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m025">出力と保存。</dt><dd data-i18n="seamless-video-looper.compatibility.m026">レンダリングされたループは、H.264/AVC動画と、音声を保持した場合はAAC-LC音声を持つMP4ファイルで、「ギャラリーに保存」でMovies/Seamless Video Looper/に直接保存されるか、Androidの共有シートで共有されます。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m027">制限について正直にお伝えします。</dt><dd data-i18n="seamless-video-looper.compatibility.m028">クリップがきれいにループできない場合、アプリは率直にお伝えします — 速い横切り、遮蔽、大きなカメラの動きがあると、どの候補を選んでも継ぎ目が見えてしまう場合があります。</dd></div>
+          <div class="card"><dt data-i18n="seamless-video-looper.compatibility.m029">名前のある研究に基づき、ブラックボックスではありません。</dt><dd data-i18n="seamless-video-looper.compatibility.m030">Seamless Video Looperの継ぎ目の処理は、名前が公表されたコンピュータービジョン技術に基づいています。オプティカルフロー用のNeuFlow v2モデル、フレーム補間用のRIFEモデル、そしてループポイントが実際に閉じることを確認するOpenCVのORB特徴マッチングです。</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m031">メディアと出力</span><h2 data-i18n="seamless-video-looper.compatibility.m032">アプリが扱うもの。</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m033">Androidのファイルピッカー、別のアプリの共有アクション、またはファイルを開くアクションを通じて動画を選択します。</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption data-i18n="seamless-video-looper.compatibility.m034">メディアの動作 — バージョン<!--app-version:looper-->1.10.0<!--/app-version-->時点の内容です。</caption>
+            <thead><tr><th data-i18n="seamless-video-looper.compatibility.m035">項目</th><th data-i18n="seamless-video-looper.compatibility.m036">想定される動作</th></tr></thead>
+            <tbody>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m037">Androidバージョン</td><td data-i18n="seamless-video-looper.compatibility.m038">Android 8.0 / API 26以降。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m039">入力動画</td><td data-i18n="seamless-video-looper.compatibility.m040">スマートフォンのAndroidメディアスタックがデコードできる動画形式。正確なコーデック対応はデバイスによって異なります。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m041">出力動画</td><td data-i18n="seamless-video-looper.compatibility.m042">H.264/AVC動画を含むMP4コンテナ。ギャラリー（<code>Movies/Seamless Video Looper/</code>）に保存するか、共有します。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m043">音声</td><td data-i18n="seamless-video-looper.compatibility.m044">ミュート、クロスフェード（等パワー）、またはクリーンカット（ゼロクロス）。保持された音声はAAC-LCでエンコードされます。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m045">向き</td><td data-i18n="seamless-video-looper.compatibility.m046">縦向きと横向きの動画に対応しています。回転は出力の寸法に適用されます。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m047">フレームレート</td><td data-i18n="seamless-video-looper.compatibility.m048">元のフレームレートは、整数の出力フレームレートに変換されます。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m049">解像度</td><td data-i18n="seamless-video-looper.compatibility.m050">出力は選択した解像度スケールに従い、動画エンコードのために偶数の寸法を使用します。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m051">HDRと広色域</td><td data-i18n="seamless-video-looper.compatibility.m052">HDRの保持は現在保証されていません。</td></tr>
+              <tr><td data-i18n="seamless-video-looper.compatibility.m053">クリップの長さとサイズ</td><td data-i18n="seamless-video-looper.compatibility.m054">単一の上限値は公表されていません。より長く、より大きく、より高いフレームレートのクリップほど、処理時間と一時ストレージを多く必要とします（60秒を超えるクリップでは、今すぐトリミングできる旨の警告が表示されます）。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m055">パフォーマンス</span><h2 data-i18n="seamless-video-looper.compatibility.m056">アプリはスマートフォンに適応します。</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.compatibility.m057">ハードウェアテストでデバイスで利用できる処理バックエンドをチェックし、実用的な初期設定を選択します。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m058">メモリ</span><h3 data-i18n="seamless-video-looper.compatibility.m059">ディスクベースの処理</h3><p data-i18n="seamless-video-looper.compatibility.m060">大きな中間フレームは、メモリ内にまとめて保持するのではなく、一時ストレージに書き込まれます。</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m061">ML方式</span><h3 data-i18n="seamless-video-looper.compatibility.m062">使用前にチェック</h3><p data-i18n="seamless-video-looper.compatibility.m063">オプティカルフローとフレーム補間は、一部のスマートフォンでは利用できない場合や、処理が遅くなる場合があります。</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.compatibility.m064">バックグラウンド</span><h3 data-i18n="seamless-video-looper.compatibility.m065">進捗が見える表示</h3><p data-i18n="seamless-video-looper.compatibility.m066">時間のかかるレンダリングはAndroidのフォアグラウンド処理として実行され、進捗は通知に表示されます。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.compatibility.m067">FAQ</span>
+        <h2 class="mb-40" data-i18n="seamless-video-looper.compatibility.m068">よくある質問</h2>
+        <div class="faq">
+          <details><summary data-i18n="seamless-video-looper.compatibility.m069">インターネット接続なしで使えますか？</summary><p data-i18n="seamless-video-looper.compatibility.m070">はい。動画の分析、ループ検索、ブレンド、レンダリングはスマートフォン上でオフラインで実行されます。ネットワークアクセスは、Firebase（App Check付き）、Google Play In-App Review、送信したフィードバック（そのスクリーンショットは初期設定でチェックが入っています — プライバシーをご覧ください）、設定の大分類スイッチで制御される自動の診断レポートまたは評価レポートに使用されます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m071">透かしは入りますか？</summary><p data-i18n="seamless-video-looper.compatibility.m072">いいえ。レンダリング結果にはアプリの透かしは含まれません。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m073">無料ですか？</summary><p data-i18n="seamless-video-looper.compatibility.m074">はい。Seamless Video Looperは無料です — 広告なし、アカウントなし、購入するものもありません — また、すべての動画処理はオフラインで実行されます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m075">ブーメラン動画は作れますか？</summary><p data-i18n="seamless-video-looper.compatibility.m076">いいえ。ブーメランは映像を逆再生します。Seamless Video Looperは、選択した終わりから選択した始まりへと、結果を順方向に動かし続けます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m077">ループポイントは自動で見つかりますか？</summary><p data-i18n="seamless-video-looper.compatibility.m078">はい。かんたんモードは自動的に検索し、最大4つのループ候補（初期設定は3つ。検索範囲が30秒以下のクリップでは、その1つがその範囲の少なくとも半分をカバーする「最長ループ」になることがあります）をレンダリングします。詳細モードでは、レンダリング前に候補をプレビューしたり、カスタムカットを定義したりできます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m079">カメラの動きやズームを補正できますか？</summary><p data-i18n="seamless-video-looper.compatibility.m080">はい。継ぎ目の位置合わせでは、水平方向と垂直方向のずれ、ズーム、またはその両方を補正できます。カメラのドリフトはDanceで保持したり、Lockで軽減したりできます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m081">音声は保持されますか？</summary><p data-i18n="seamless-video-looper.compatibility.m082">ミュート、クロスフェード、またはクリーンカット（ゼロクロス）から選択します。保持された音声は処理され、AACとしてエンコードされます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m083">元の画質は保持されますか？</summary><p data-i18n="seamless-video-looper.compatibility.m084">結果はH.264動画として再エンコードされるため、圧縮が再び適用されます。解像度は設定やデバイスプロファイルによって拡大縮小される場合もあります。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m085">なぜ継ぎ目がまだ見えるのですか？</summary><p data-i18n="seamless-video-looper.compatibility.m086">別の候補か、より短いブレンドをお試しください。速い横切り、遮蔽、照明の変化、大きなカメラの動きがあると、考えられるすべての受け渡しが見えてしまう場合があります。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m087">なぜ動く被写体が二重に見えたり、ゆがんだりするのですか？</summary><p data-i18n="seamless-video-looper.compatibility.m088">クロスフェードでは動く被写体がゴーストのように重なる場合があります。フローワープ、モーションブレンド、AI補間では、被写体が重なったり、背景が現れたり、予測できない動きをしたりすると、ディテールが曲がる場合があります。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m089">レンダリングにはどれくらいのストレージが必要ですか？</summary><p data-i18n="seamless-video-looper.compatibility.m090">クリップの長さ、解像度、フレームレート、設定によって異なります。アプリは一時的に抽出・合成したフレームと、最終的にエンコードしたファイルを作成します。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m091">レンダリングしたファイルはどこに保存されますか？</summary><p data-i18n="seamless-video-looper.compatibility.m092">「ギャラリーに保存」をタップすると、完成したMP4をMovies/Seamless Video Looper/に直接保存できます。または、Androidの共有シートを使って別のアプリやストレージプロバイダーに送信できます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m093">レンダリング中にアプリを離れるとどうなりますか？</summary><p data-i18n="seamless-video-looper.compatibility.m094">レンダリングは進捗通知付きのフォアグラウンド処理として継続されます。アプリからキャンセルできます。</p></details>
+          <details><summary data-i18n="seamless-video-looper.compatibility.m095">結果が悪い場合はどうやって報告できますか？</summary><p data-i18n="seamless-video-looper.compatibility.m096">画面右下の「フィードバックを送信」ボタンをタップします。「アプリデータを含める」では、スクリーンショットを含む添付ファイルに初期状態でチェックが入っており、画面に表示されていれば写真/動画が写る可能性があります — 送信前に、除外したい項目を展開してチェックを外してください。すべてのレポートは人間が読み、対応します。</p></details>
+        </div>
+        <div class="hero-actions mt-40" data-i18n="seamless-video-looper.compatibility.m097"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Playで入手 <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/ja-JP/seamless-video-looper/privacy/">プライバシーの詳細</a></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m174">SciNTech</p>
+          <p class="fine" data-i18n="shared.m175">科学に基づいて作られ、オフラインで動作し、至らない点は率直にお伝えする、便利なAndroidツールです。</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m176">アプリ</p>
+          <a href="/ja-JP/watermark-remover/" data-i18n="shared.m177">Watermark Remover</a>
+          <a href="/ja-JP/seamless-video-looper/" data-i18n="shared.m178">Seamless Video Looper</a>
+          <a href="/ja-JP/pic2ink/" data-i18n="shared.m179">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m180">SciNTech</p>
+          <a href="/ja-JP/about/" data-i18n="shared.m181">概要と価値観</a>
+          <a href="/ja-JP/changelog/" data-i18n="shared.m182">変更履歴</a>
+          <a href="/ja-JP/compatibility/" data-i18n="shared.m183">互換性</a>
+          <a href="/ja-JP/privacy/" data-i18n="shared.m184">プライバシー</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m185">Google PlayのすべてのSciNTechアプリ <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m186">ご質問やレポートは、アプリ画面右下の「フィードバックを送信」ボタンからお送りください。このサイトはクッキーを設定せず、分析ツールも読み込みません。</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "区切り位置：左が入力、右が復元結果", "shared.cmp.zoom": "100 %にズーム", "shared.ex.clean": "クリーン", "shared.ex.clean_picture": "クリーンな{which}の写真", "shared.ex.closer": "元の写真により近い", "shared.ex.declined_badge": "見送り — どちらの写真も変更されませんでした。", "shared.ex.further": "元の写真から遠ざかった", "shared.ex.heat_map": "ヒートマップ", "shared.ex.heat_picture": "ヒートマップ、{which}の写真", "shared.ex.input": "入力", "shared.ex.marked_picture": "マーク付きの{which}の写真", "shared.ex.output": "出力", "shared.ex.picture": "写真", "shared.ex.repeating_mark": "繰り返しマーク", "shared.ex.restored": "復元済み", "shared.ex.restored_picture": "復元された{which}の写真", "shared.ex.route.file": "透かしファイル", "shared.ex.route.saved": "保存済みマーク（8枚の写真から学習）", "shared.ex.route.two": "写真2枚", "shared.ex.show": "表示", "shared.ex.single_mark": "単一マーク", "shared.ex.synthetic_method": "合成。方式：{method}。", "shared.ex.watermark_file_alt": "市松模様の上に表示された透かしファイル"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

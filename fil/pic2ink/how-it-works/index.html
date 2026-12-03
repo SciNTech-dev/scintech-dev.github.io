@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fil" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.how-it-works.m001">Paano gumagana ang Pic2Ink — dithering, NFC, Wi-Fi, casting, at calibration</title>
+  <meta name="description" content="Paano dine-dither ng Pic2Ink ang mga larawan para sa mga pixel at tinta ng e-ink panel, nagpapadala sa NFC o Wi-Fi, nagka-cast sa mga TV, at nagka-calibrate ng mga bezel." data-i18n-content="pic2ink.how-it-works.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Paano gumagana ang Pic2Ink — dithering, NFC, Wi-Fi, casting, at calibration" data-i18n-content="pic2ink.how-it-works.a002">
+  <meta property="og:description" content="Paano dine-dither ng Pic2Ink ang mga larawan para sa mga pixel at tinta ng e-ink panel, nagpapadala sa NFC o Wi-Fi, nagka-cast sa mga TV, at nagka-calibrate ng mga bezel." data-i18n-content="pic2ink.how-it-works.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink: Mga larawan sa NFC at Wi-Fi e-ink frame, pixel-exact at offline." data-i18n-content="pic2ink.how-it-works.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://scintech-dev.github.io/#organization","name":"SciNTech","url":"https://scintech-dev.github.io/","logo":"https://scintech-dev.github.io/assets/img/scintech-mark-512.png","sameAs":["https://play.google.com/store/apps/developer?id=SciNTech","https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android","https://play.google.com/store/apps/details?id=com.watermarkremover.android","https://play.google.com/store/apps/details?id=com.scintech.pic2ink"]},{"@type":"WebSite","@id":"https://scintech-dev.github.io/#website","name":"SciNTech","url":"https://scintech-dev.github.io/","inLanguage":"fil","publisher":{"@id":"https://scintech-dev.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SciNTech","item":"https://scintech-dev.github.io/"},{"@type":"ListItem","position":2,"name":"Pic2Ink","item":"https://scintech-dev.github.io/pic2ink/"},{"@type":"ListItem","position":3,"name":"How it works","item":"https://scintech-dev.github.io/pic2ink/how-it-works/"}]}]}</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m435">Laktawan papunta sa nilalaman</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Pangunahin" data-i18n-aria-label="pic2ink.how-it-works.a005">
+      <a class="brand" href="/fil/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m436">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m437"><a class="nav-app" data-app-link="wmr" href="/fil/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/fil/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/fil/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/fil/about/">Tungkol sa amin</a> <a href="/fil/changelog/">Changelog</a> <a href="/fil/compatibility/">Pagkakatugma</a> <a href="/fil/privacy/">Pribasiya</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m438">Madilim na tema</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="fil" dir="ltr">Filipino</span></summary><ul><li><a href="/pic2ink/how-it-works/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/how-it-works/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/how-it-works/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/how-it-works/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/how-it-works/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/how-it-works/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/how-it-works/" lang="fil" hreflang="tl" data-lang-link="fil" aria-current="true">Filipino</a></li><li><a href="/fr-FR/pic2ink/how-it-works/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/how-it-works/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/how-it-works/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/how-it-works/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/how-it-works/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/how-it-works/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/how-it-works/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/how-it-works/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/how-it-works/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/how-it-works/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/how-it-works/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/how-it-works/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/how-it-works/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/how-it-works/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/how-it-works/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/how-it-works/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/how-it-works/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/how-it-works/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/how-it-works/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.how-it-works.a006">
+    <div class="wrap" data-i18n="shared.m439"><a href="/fil/pic2ink/">Home</a> <a href="/fil/pic2ink/how-it-works/" aria-current="page">Paano ito gumagana</a> <a href="/fil/pic2ink/compatibility/">Pagkakatugma</a> <a href="/fil/pic2ink/privacy/">Pribasiya</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Kunin sa Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Landas ng nabigasyon" data-i18n-aria-label="pic2ink.how-it-works.a007"><ol><li data-i18n="shared.m440"><a href="/fil/">SciNTech</a></li><li data-i18n="shared.m441"><a href="/fil/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m442">Paano ito gumagana</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m443">Paano ito gumagana</span>
+        <h1 data-i18n="pic2ink.how-it-works.m002">Iilang tinta, bawat pixel binibilang.</h1>
+        <p class="lede" data-i18n="pic2ink.how-it-works.m003">Ang e-ink frame ay may nakapirming grid ng mga pixel at iilang tinta. Inihahanda ng Pic2Ink ang larawan para sa eksaktong grid at mga tintang iyon, ipinapadala ito sa sariling protocol ng frame sa NFC o Wi-Fi (o kina-cast sa mga TV), at kayang sukatin kung ano ang tinatakpan ng bezel ng frame at kung ano talaga ang itsura ng mga tinta nito. Apat na ideya, walang formula.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 id="ideas-title" class="sr-only" data-i18n="pic2ink.how-it-works.m004">Apat na ideya</h2>
+        <ol class="steps">
+          <li>
+            <div class="card"><span class="step-num">1</span><h3 data-i18n="pic2ink.how-it-works.m005">Iilang tinta, maraming pixel</h3><p data-i18n="pic2ink.how-it-works.m006">Ang Spectra 6 panel gaya ng sa Tapmora ay may anim na tinta: itim, puti, pula, dilaw, berde, at asul. Inililista ng frame ang mga ito sa sarili nitong reply.</p><p data-i18n="pic2ink.how-it-works.m007">Pinipili ng error diffusion ang pinakamalapit na tinta para sa bawat pixel at ipinapasa ang rounding error sa mga pixel sa tabi nito, kaya ang mga pattern ng tinta ay nababasa bilang mga kulay sa pagitan. Ginagamit ng Pic2Ink ang mga paraan ng DITHR: Floyd–Steinberg, Atkinson, Jarvis, Ostromoukhov, o wala. Ang default ay sariling Natural hybrid ng DITHR ng Atkinson at Jarvis, na may mga style preset na Natural, Soft, Crisp, Vivid, Flat, at Custom.</p><p data-i18n="pic2ink.how-it-works.m008">Sa Advanced mode, ipinapakita ng Dithering screen ang resulta nang sapat ang laki para mahusgahan: i-pinch para mag-zoom, i-drag para mag-pan. Ang Sharpen, Dithering strength, Dot size (Fine/Coarse), Liwanag, Contrast, Kulay, at Gamma ang nag-aayos ng larawan bago ito ipadala.</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-03-dithering.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-03-dithering.jpg" width="540" height="1170" alt="Ang Dithering screen na may malaking dithered na preview, mga button na Inspect pixels at Show ink colors, mga style chip at ang paraang Natural (Atkinson + Jarvis)." loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a008"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m009">Ang Dithering screen sa Advanced mode.</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">2</span><h3 data-i18n="pic2ink.how-it-works.m010">Ang eksaktong buffer</h3><p data-i18n="pic2ink.how-it-works.m011">Inihahanda ang larawan sa sariling laki ng panel — 304×400 pixel para sa Tapmora — at mga tinta lang ng panel ang laman nito.</p><p data-i18n="pic2ink.how-it-works.m012">Ang preview ay ang parehong buffer na iyon, pinalaki gamit ang mga parisukat na pixel; hindi ito kailanman bumabalik dito. Kung ang frame na tina-tap mo ay may sarili nitong naka-save na mga sukat, muling inihahanda ang larawan para sa frame na iyon bago ito ipadala. Sine-save ng Export PNG eksakto kung ano ang ipapadala (at ito ang pangunahing button ng Easy mode para sa mga file-based na display).</p><p data-i18n="pic2ink.how-it-works.m013">Ang mga larawang iba ang orientation sa frame ay awtomatikong iniikot nang 90°. Ikaw ang pumipili kung paano pupunuin ng larawan ang grid: I-crop (ang default, na may drag at pinch-to-zoom), Fit na may puti o itim na padding, Stretch, o 1:1, kung saan isang pixel ng larawan ang isang pixel ng panel at walang nire-rescale. Ang larawang may laki na ng panel ay nagsisimula bilang 1:1.</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-02-rotated.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-02-rotated.jpg" width="540" height="1170" alt="Easy mode na iniikot nang 90° ang frame: ang inihandang larawan, 400×304, sa ilalim nito ang mga button na Change picture, 90° at Fit at, bahagyang nasa likod ng button na Send via NFC, ang linyang Photo 1280×1280 → 400×304." loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a009"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m014">Isang 1280×1280 na larawan na inihanda bilang 400×304 para sa Tapmora frame na iniikot nang 90°.</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">3</span><h3 data-i18n="pic2ink.how-it-works.m015">NFC, Wi-Fi, o pag-cast sa TV</h3><p data-i18n="pic2ink.how-it-works.m016">Nakikipag-usap ang telepono sa NFC frame gamit ang protocol na ipinapatupad ng DITHR para sa pamilya ng frame na iyon; ang frame na walang baterya gaya ng Tapmora ay kumukuha rin ng power mula sa telepono. Sa Tapmora, binabasa muna ng app ang configuration ng frame, saka ipinapadala ang naka-pack na image — naka-compress, dahil iniuulat ng frame na kaya nitong i-unpack ito — at naghihintay na matapos ang refresh.</p><p data-i18n="pic2ink.how-it-works.m017">Kapag lang iniulat ng frame na tapos na ito saka tinatawag na “confirmed” ang pagpapadala; kung hindi, ito ay “sent, not confirmed”. Ang Tapmora frame na ang reply ay hindi tumutugma sa profile nito (laki, bilang ng tinta, aling mga tinta) ay hindi pinapadalhan. Sa Advanced mode, ipinapakita ng Diagnostics ang bawat command.</p><p data-i18n="pic2ink.how-it-works.m018">Ang Bigme F7 Pro naman ay naaabot sa Wi-Fi. Tinatanong ng app ang bawat address sa sariling Wi-Fi network ng telepono hanggang sumagot ang frame, kaya walang address na kailangang i-type, at mga pribadong address ng home network lang ang kinokontak nito. Kung hindi makita ang frame doon, puwedeng sumali ang app sa sariling hotspot ng frame (Android 10 pataas) para sa pagpapadala. Itinuturing na tapos ang pagpapadala kapag sumagot ang frame na OK ang upload; pagkatapos ay tumatagal nang mga 15 hanggang 30 segundo ang panel para muling mag-drawing.</p><p data-i18n="pic2ink.how-it-works.m019">Ang TV o smart display (sa ilalim ng “TVs and displays (Wi-Fi)”) ay nakakakuha ng larawan bilang JPEG sa hugis ng screen: bilang larawan, o may e-ink look na dine-dither gamit ang mga tinta ng huling frame. Napupunta ito mula telepono papunta sa screen sa Wi-Fi mo.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg-nfc-t dg-nfc-d"><title id="dg-nfc-t">One send over NFC</title><desc id="dg-nfc-d">A phone on the left and an e-ink frame on the right. Three arrows run between them in order: the phone asks for the frame's configuration and the frame answers; the phone sends the packed image; the frame reports when its refresh is done.</desc>
+<rect class="dg-edge" x="16" y="30" width="62" height="130" rx="10"/><rect class="dg-soft" x="24" y="44" width="46" height="96" rx="4"/>
+<rect class="dg-edge" x="236" y="40" width="70" height="110" rx="4"/><rect class="dg-soft" x="246" y="50" width="50" height="90"/>
+<path class="dg-line" d="M90 62 H224 M214 54 l10 8 -10 8"/><path class="dg-dash" d="M224 82 H90"/><path class="dg-line" d="M100 74 l-10 8 10 8" />
+<path class="dg-line" d="M90 112 H224 M214 104 l10 8 -10 8"/><path class="dg-dash" d="M224 140 H90"/><path class="dg-line" d="M100 132 l-10 8 10 8"/>
+<text class="dg-ink" x="157" y="56" text-anchor="middle" font-size="11">configuration?</text><text class="dg-ink" x="157" y="100" text-anchor="middle" font-size="11">size, inks</text>
+<text class="dg-ink" x="157" y="128" text-anchor="middle" font-size="11">image</text><text class="dg-ink" x="157" y="158" text-anchor="middle" font-size="11">refresh done</text>
+<text class="dg-ink" x="47" y="180" text-anchor="middle" font-size="11">phone</text><text class="dg-ink" x="271" y="170" text-anchor="middle" font-size="11">frame</text></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">4</span><h3 data-i18n="pic2ink.how-it-works.m020">Pag-calibrate ng screen mula sa mga larawan</h3><p data-i18n="pic2ink.how-it-works.m021">Maraming frame ang nagtatakip ng ilang pixel sa gilid sa ilalim ng bezel, at nagkakaiba ang bawat unit. Iba rin ang itsura ng mga tinta ng panel sa kanilang mga pangalan. Nagpapadala ang Calibrate screen ng chart sa frame: edge ruler sa bawat gilid (sakop ng bar <em>k</em> ang mga pixel 0 hanggang <em>k</em>), mga color patch, may label na gray scale, at pangalan ng frame.</p><p data-i18n="pic2ink.how-it-works.m022">Kukuha ka ng isa o higit pang larawan ng frame (hanggang anim, gamit ang Take photo o ang picker). Para sa bawat isa, hinahanap ng app ang chart, imina-map ang larawan sa grid ng panel (isang homography), binabasa kung saan nawawala ang bawat bar ng ruler, at binabasa ang mga tinta mula sa mga patch. Itinatago nito ang pinakamahusay na basa ng bawat bahagi sa lahat ng larawan, sinasabi kapag hindi tiyak ang isang gilid, at tinatanggihan ang larawan ng ibang chart sa halip na manghula.</p><p data-i18n="pic2ink.how-it-works.m023">Nagpapadala ang Check on the frame ng bezel check image na nagmamarka sa mga nasukat na gilid, na may mga halimbawa ng tama at maling resulta. Kung mukhang tama ito, sine-save ang mga numero para sa frame na iyon; kung hindi, sasabihin mo kung aling mga gilid ang mali. Pagkatapos niyon, inilalagay ng Use visible area only ang mga larawan sa bahaging nakikita mo, at ginagamit ng Match this frame ang mga nasukat na tinta para mapanatili ang detalye sa madilim at maliwanag na bahagi.</p></div>
+            <figure class="diagram"><img class="pixelated" src="/assets/img/pic2ink/edge-ruler-304x400.png" width="304" height="400" alt="Ang edge ruler: mga bar na may bilang 0 hanggang 19 sa bawat gilid na itim at asul sa puti, at sa gitna ang tagubiling hanapin ang pinakamaliit na bilang na ang bar ay may ipinapakitang tinta." loading="lazy" decoding="async" style="margin-inline:auto" data-i18n-alt="pic2ink.how-it-works.a010"><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m024">Ang edge ruler para sa 304×400 panel, na ginawa ng app — hindi larawan. Ang mga bar nito ay bahagi ng calibration chart.</figcaption></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="pic2ink.how-it-works.m025">Eksperimental</span>
+          <h2 data-i18n="pic2ink.how-it-works.m026">Auto-detect, para sa frame na hindi pinapangalanan ng catalog.</h2>
+          <p data-i18n="pic2ink.how-it-works.m027">Sa Advanced mode, tinutukoy ng read-only scan ang pamilya ng protocol ng hindi kilalang frame mula sa sarili nitong reply. Para sa ilang frame, ang opt-in na guided test ay nagpapadala ng calibration image sa iba't ibang encoding, nagtatanong kung ano ang nakikita mo, at sine-save ang gumagana.</p>
+          <div class="hero-actions" data-i18n="pic2ink.how-it-works.m028"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Kunin sa Google Play <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/fil/pic2ink/compatibility/">Aling mga frame ang gumagana</a> <a class="button secondary" href="/fil/pic2ink/compatibility/#faq">Mga tanong at sagot</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m444">SciNTech</p>
+          <p class="fine" data-i18n="shared.m445">Mga kapaki-pakinabang na Android tool, batay sa agham, na gumagana offline — at tapat na sinasabi kung saan sila nagkukulang.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m446">Pic2Ink</p>
+          <a href="/fil/pic2ink/how-it-works/" data-i18n="shared.m447">Paano ito gumagana</a>
+          <a href="/fil/pic2ink/compatibility/" data-i18n="shared.m448">Pagkakatugma at FAQ</a>
+          <a href="/fil/pic2ink/privacy/" data-i18n="shared.m449">Pribasiya</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m450">Kunin sa Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m451">SciNTech</p>
+          <a href="/fil/about/" data-i18n="shared.m452">Tungkol sa amin at mga pagpapahalaga</a>
+          <a href="/fil/changelog/" data-i18n="shared.m453">Changelog</a>
+          <a href="/fil/compatibility/" data-i18n="shared.m454">Pagkakatugma</a>
+          <a href="/fil/privacy/" data-i18n="shared.m455">Pribasiya</a>
+          <a href="/fil/watermark-remover/" data-i18n="shared.m456">Watermark Remover</a>
+          <a href="/fil/seamless-video-looper/" data-i18n="shared.m457">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m458">Lahat ng SciNTech app sa Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m459">Dumadaan ang mga tanong at ulat sa button na Send feedback ng app. Walang cookie na sine-set ang site na ito at walang analytics na nilo-load.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Posisyon ng divider: input sa kaliwa, na-restore sa kanan", "shared.cmp.zoom": "Mag-zoom sa 100 %", "shared.ex.clean": "Malinis", "shared.ex.clean_picture": "Malinis na {which} larawan", "shared.ex.closer": "Mas malapit sa tunay na mga larawan", "shared.ex.declined_badge": "Tinanggihan — parehong larawan ang hindi binago.", "shared.ex.further": "Mas malayo sa tunay na mga larawan", "shared.ex.heat_map": "Heat map", "shared.ex.heat_picture": "Heat map, {which} larawan", "shared.ex.input": "Input", "shared.ex.marked_picture": "May markang {which} larawan", "shared.ex.output": "Output", "shared.ex.picture": "Larawan", "shared.ex.repeating_mark": "Umuulit na marka", "shared.ex.restored": "Na-restore", "shared.ex.restored_picture": "Na-restore na {which} larawan", "shared.ex.route.file": "file ng watermark", "shared.ex.route.saved": "naka-save na marka (natutunan mula sa 8 larawan)", "shared.ex.route.two": "dalawang larawan", "shared.ex.show": "Ipakita", "shared.ex.single_mark": "Isang marka", "shared.ex.synthetic_method": "Sintetiko. Paraan: {method}.", "shared.ex.watermark_file_alt": "Ang watermark file, ipinapakita sa ibabaw ng checkerboard"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

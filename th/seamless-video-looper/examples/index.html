@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.examples.m001">ภายใน Seamless Video Looper — ขั้นตอนการทำงานของแอป Android</title>
+  <meta name="description" content="ภาพหน้าจอจาก Seamless Video Looper: การเลือกคลิป การเปรียบเทียบจุดวนลูปที่เป็นตัวเลือก การปรับแต่งรอยต่อ การตรวจสอบโทรศัพท์ และการเรนเดอร์ MP4" data-i18n-content="seamless-video-looper.examples.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="ภายใน Seamless Video Looper — ขั้นตอนการทำงานของแอป Android" data-i18n-content="seamless-video-looper.examples.a002">
+  <meta property="og:description" content="ภาพหน้าจอจาก Seamless Video Looper: การเลือกคลิป การเปรียบเทียบจุดวนลูปที่เป็นตัวเลือก การปรับแต่งรอยต่อ การตรวจสอบโทรศัพท์ และการเรนเดอร์ MP4" data-i18n-content="seamless-video-looper.examples.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: เปลี่ยนคลิปให้เป็นลูปเดินหน้าแบบไร้รอยต่อ ออฟไลน์บน Android" data-i18n-content="seamless-video-looper.examples.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.examples.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/examples/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/examples/",
+      "name": "Inside Seamless Video Looper — Android App Workflow",
+      "description": "ภาพหน้าจอจาก Seamless Video Looper: การเลือกคลิป การเปรียบเทียบจุดวนลูปที่เป็นตัวเลือก การปรับแต่งรอยต่อ การตรวจสอบโทรศัพท์ และการเรนเดอร์ MP4",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Examples",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/examples/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m187">ข้ามไปยังเนื้อหา</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="หลัก" data-i18n-aria-label="seamless-video-looper.examples.a005">
+      <a class="brand" href="/th/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m188">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m189"><a class="nav-app" data-app-link="wmr" href="/th/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/th/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/th/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/th/about/">เกี่ยวกับ</a> <a href="/th/changelog/">บันทึกการเปลี่ยนแปลง</a> <a href="/th/compatibility/">ความเข้ากันได้</a> <a href="/th/privacy/">ความเป็นส่วนตัว</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m190">ธีมสีเข้ม</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="th" dir="ltr">ไทย</span></summary><ul><li><a href="/seamless-video-looper/examples/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/examples/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/examples/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/examples/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/examples/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/examples/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/examples/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/examples/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/examples/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/examples/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/examples/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/examples/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/examples/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/examples/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/examples/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/examples/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/examples/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/examples/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/examples/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/examples/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/examples/" lang="th" hreflang="th" data-lang-link="th" aria-current="true">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/examples/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/examples/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/examples/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/examples/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/examples/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.examples.a006">
+    <div class="wrap" data-i18n="shared.m191"><a href="/th/seamless-video-looper/">หน้าแรก</a> <a href="/th/seamless-video-looper/how-it-works/">วิธีการทำงาน</a> <a href="/th/seamless-video-looper/examples/" aria-current="page">ตัวอย่าง</a> <a href="/th/seamless-video-looper/compatibility/">ความเข้ากันได้</a> <a href="/th/seamless-video-looper/privacy/">ความเป็นส่วนตัว</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">ดาวน์โหลดที่ Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="เส้นทางนำทาง" data-i18n-aria-label="seamless-video-looper.examples.a007"><ol><li data-i18n="shared.m192"><a href="/th/">SciNTech</a></li><li data-i18n="shared.m193"><a href="/th/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m194">ตัวอย่าง</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m195">มองให้ใกล้ขึ้น</span>
+        <h1 data-i18n="shared.m196">จากคลิปสู่ช่วงเวลาที่ต่อเนื่อง</h1>
+        <p class="lede" data-i18n="shared.m197">หน้าจอจริงจากแอปปัจจุบัน: ขั้นตอนสองขั้นของโหมดใช้งานง่าย การควบคุมการตัด รอยต่อ และการเรนเดอร์ของโหมดขั้นสูง รายงานการทดสอบฮาร์ดแวร์ และวิดีโอเปรียบเทียบแบบเคียงข้างกันระหว่างการเล่นซ้ำแบบดิบกับการส่งออกที่แนบเนียนของแอป</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m002">โหมดใช้งานง่าย</span><h2 data-i18n="seamless-video-looper.examples.m003">เลือกคลิป รับลูปที่มีคะแนน</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m004">โหมดใช้งานง่ายจะค้นหาและเรนเดอร์ตัวเลือกลูปที่มีคะแนนโดยอัตโนมัติ หน้าจอผลลัพธ์จะให้คะแนนลูปที่ดีที่สุด — ที่นี่ คุณภาพลูป ดี ที่ 87%, ปรับให้ลื่นด้วย AI — และมีบันทึกลงแกลเลอรีและแชร์ พร้อมดาวสำหรับให้คะแนนผลลัพธ์</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-entry.webp" width="540" height="1200" alt="หน้าจอเริ่มต้นของโหมดใช้งานง่าย: ‘เลือกวิดีโอเพื่อสร้างลูปไร้รอยต่อ’ พร้อมปุ่มเลือกวิดีโอ" decoding="async" data-i18n-alt="seamless-video-looper.examples.a008"><figcaption data-i18n="seamless-video-looper.examples.m005"><strong>เลือกวิดีโอ</strong> โหมดใช้งานง่ายเริ่มจากการเลือกเพียงครั้งเดียว — ไม่ต้องตั้งค่าอะไรก่อน</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-results.webp" width="540" height="1200" alt="หน้าจอผลลัพธ์ของโหมดใช้งานง่าย: ลูป ‘ดีที่สุดโดยรวม’ ที่ได้คะแนนคุณภาพลูป ดี, 87%, 5.0 วินาที และปรับให้ลื่นด้วย AI พร้อมแถวให้คะแนนดาว และปุ่มบันทึกลงแกลเลอรีและแชร์" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a009"><figcaption data-i18n="seamless-video-looper.examples.m006"><strong>บันทึกลูปที่ดีที่สุด</strong> ผลลัพธ์อันดับแรกมีคะแนนและพร้อมบันทึกลงแกลเลอรีหรือแชร์ และคุณให้คะแนนได้ด้วยแถวดาว</figcaption></figure>
+        </div>
+        <figure class="loop-demo">
+          <video autoplay loop muted playsinline preload="metadata" width="640" height="320" poster="/assets/img/looper/loop-demo-2-compare-poster.jpg" aria-label="วิดีโอแบบเคียงข้างกัน: ทางซ้าย คลิปต้นฉบับที่เล่นซ้ำเฉยๆ โดยมีตัดตรงตรงจุดเชื่อม ทางขวา ลูปไร้รอยต่อที่แอปส่งออกจากคลิปเดียวกัน" data-i18n-aria-label="seamless-video-looper.examples.a010">
+            <source src="/assets/img/looper/loop-demo-2-compare.webm" type="video/webm">
+            <source src="/assets/img/looper/loop-demo-2-compare.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="seamless-video-looper.examples.m007"><strong>การเล่นซ้ำแบบดิบ กับ ลูปไร้รอยต่อ</strong> ซ้าย: คลิปต้นฉบับที่เล่นซ้ำเฉยๆ — สังเกตตัดตรงตรงจุดเชื่อม ขวา: ลูปที่แอปส่งออกจากคลิปเดียวกัน ทั้งสองครึ่งเป็นฟุตเทจจริง: ต้นฉบับ และผลลัพธ์ที่แอปเรนเดอร์เอง</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m008">การควบคุมขั้นสูง</span><h2 data-i18n="seamless-video-looper.examples.m009">ปรับแต่งรอยต่อด้วยตัวคุณเอง</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m010">โหมดขั้นสูงเปิดขั้นตอนการทำงานเต็มรูปแบบ: เลือกคลิปและพรีเซ็ต ค้นหาจุดวนลูป เปรียบเทียบตัวเลือกที่มีคะแนนหรือกำหนดการตัดแบบกำหนดเอง เลือกจากวิธีเชื่อมรอยต่อห้าวิธีและตัวเลือกการกันสั่น จากนั้นเรนเดอร์</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-entry.webp" width="540" height="1200" alt="หน้าจอเริ่มต้นของโหมดขั้นสูงที่แสดงการ์ดข้อมูลเมตาของคลิปที่เลือก — 5.0 วินาที, 1280 คูณ 1280, 24 เฟรมต่อวินาที — พร้อมตัวเลือกแบบเลื่อนลงสำหรับพรีเซ็ต และปุ่มเปลี่ยนวิดีโอและถัดไป" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a011"><figcaption data-i18n="seamless-video-looper.examples.m011"><strong>เลือกคลิป</strong> ตรวจสอบระยะเวลา ความละเอียด และอัตราเฟรมของคลิป และเลือกพรีเซ็ตก่อนเริ่ม</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-cut.webp" width="540" height="1200" alt="การตั้งค่าค้นหาจุดวนลูปในโหมดขั้นสูง: โหมดค้นหาตั้งไว้ที่ At Edges, ตัวเลือกตัวชี้วัดคุณภาพ, ตัวควบคุมหน้าต่างเริ่มต้น และปุ่มเริ่มค้นหา" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a012"><figcaption data-i18n="seamless-video-looper.examples.m012"><strong>ตั้งค่าการค้นหา</strong> เลือกตำแหน่งและวิธีที่แอปค้นหาจุดวนลูป</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-candidates.webp" width="540" height="1200" alt="หน้าจอจุดวนลูปตัวเลือกในโหมดขั้นสูง: ‘พบ 3 ตัวเลือก’ แต่ละตัวเลือกมีคะแนนความแนบเนียนและช่วงเฟรม A/B พร้อมตัวเลือกการตัดแบบกำหนดเอง" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a013"><figcaption data-i18n="seamless-video-looper.examples.m013"><strong>เปรียบเทียบตัวเลือก</strong> ดูตัวอย่างการตัดที่มีคะแนน หรือกำหนดการตัดแบบกำหนดเองของคุณเอง</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-synthesis.webp" width="540" height="1200" alt="การตั้งค่าการสังเคราะห์ในโหมดขั้นสูง: วิธีผสานตั้งไว้ที่การแทรกเฟรมด้วย AI, เฟรมผสาน 14 เฟรม และตัวเลือกการกันสั่นของรอยต่อสำหรับโหมด ขอบ และการติดตามการเคลื่อนไหว" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a014"><figcaption data-i18n="seamless-video-looper.examples.m014"><strong>ผสานและจัดแนว</strong> ปรับวิธีผสานและจำนวนเฟรม และวิธีกันสั่นของรอยต่อ</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-render.webp" width="540" height="1200" alt="หน้าจอเรนเดอร์เสร็จในโหมดขั้นสูง เลื่อนลงมาถึงส่วนการทำงาน: แชร์, บันทึกลงแกลเลอรี, ลูปใหม่ และบันทึกเป็นพรีเซ็ต พร้อมแถวให้คะแนนดาว" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a015"><figcaption data-i18n="seamless-video-looper.examples.m015"><strong>ดูผลลัพธ์</strong> ตรวจสอบลูปที่เสร็จแล้ว จากนั้นบันทึกลงแกลเลอรี แชร์ หรือเก็บการตั้งค่าไว้เป็นพรีเซ็ต</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m016">การทดสอบฮาร์ดแวร์</span><h2 data-i18n="seamless-video-looper.examples.m017">ปรับงานให้พอดีกับอุปกรณ์</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m018">การทดสอบฮาร์ดแวร์จะให้คะแนนอุปกรณ์และแสดงรายการแบ็กเอนด์ด้านการเคลื่อนไหวและการแทรกเฟรมที่ใช้งานได้บนอุปกรณ์นั้น เพื่อให้แอปเลือกการตั้งค่าที่ฮาร์ดแวร์ใช้งานได้จริง</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test.webp" width="540" height="1200" alt="หน้าจอผลลัพธ์การทดสอบฮาร์ดแวร์จากเวอร์ชันแอป 1.10.0 (build 35): ระดับประสิทธิภาพ Amber, คะแนน 75 จาก 100 พร้อมเวลาที่ใช้ในการปรับขนาด ถอดรหัส และเข้ารหัส รุ่นอุปกรณ์ที่แสดงคือ sdk_gphone64_x86_64 ซึ่งเป็นโปรแกรมจำลอง Android" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a016"><figcaption data-i18n="seamless-video-looper.examples.m019"><strong>สรุป</strong> ระดับประสิทธิภาพและคะแนน พร้อมเวลาที่ใช้ในแต่ละส่วนประกอบ</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test-backends.webp" width="540" height="1200" alt="หน้าจอการทดสอบฮาร์ดแวร์ เลื่อนลงมาถึงตาราง ML Backends: แถว RIFE และ NeuFlow พร้อมรายการ ncnn GPU, NNAPI, ORT CPU และ MNN CPU เวลาในการเริ่มต้นและอนุมาน และเครื่องหมาย Skipped" loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a017"><figcaption data-i18n="seamless-video-looper.examples.m020"><strong>แบ็กเอนด์</strong> แบ็กเอนด์การแทรกเฟรมใดเริ่มต้นได้สำเร็จ ทำงานเร็วแค่ไหน และตัวใดถูกข้ามไป</figcaption></figure>
+        </div>
+        <p class="section-intro mt-24" data-i18n="seamless-video-looper.examples.m021">ภาพทั้งสองภาพนี้มาจากโปรแกรมจำลอง Android — รายงานระบุรุ่นของโปรแกรมจำลองว่า sdk_gphone64_x86_64 — จึงให้อ่านเป็นภาพประกอบของหน้าจอ บนโทรศัพท์ของคุณ รายงานเดียวกันจะระบุอุปกรณ์ของคุณเอง</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m022">คู่มือฟุตเทจ</span><h2 data-i18n="seamless-video-looper.examples.m023">เริ่มจากจุดที่การเคลื่อนไหวดำเนินต่อได้</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m024">ลูปที่ดีมีอยู่แฝงในฉากแล้ว แอปช่วยคุณค้นหาและทำให้เสร็จสมบูรณ์</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m025">จุดเริ่มต้นที่ดี</span><h3 data-i18n="seamless-video-looper.examples.m026">น้ำ ไฟ เมฆ ใบไม้</h3><p data-i18n="seamless-video-looper.examples.m027">การเคลื่อนไหวแบบธรรมชาติที่ต่อเนื่องทำให้รอยต่อมีพื้นที่หายไปได้</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m028">ลองตัดหลายแบบ</span><h3 data-i18n="seamless-video-looper.examples.m029">การลอยตัวและการซูมช้าๆ</h3><p data-i18n="seamless-video-looper.examples.m030">การจัดแนวช่วยได้เมื่อกล้องเคลื่อนผ่านช็อตอย่างนุ่มนวล</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m031">ยากกว่า</span><h3 data-i18n="seamless-video-looper.examples.m032">การข้ามและการบดบัง</h3><p data-i18n="seamless-video-looper.examples.m033">คนหรือวัตถุที่ข้ามรอยต่ออาจซ้อน บิด หรือเผยให้เห็นช่วงเปลี่ยนภาพ</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.examples.m034">จังหวะที่มีประโยชน์</span>
+        <h2 data-i18n="seamless-video-looper.examples.m035">ดูตัวอย่างมากกว่าหนึ่งคำตอบ</h2>
+        <p class="lede" data-i18n="seamless-video-looper.examples.m036">คะแนนสูงเป็นจุดเริ่มต้นที่ดี แต่ลูปที่เหมาะสมขึ้นอยู่กับฉาก ดูการเคลื่อนไหว ฟังเสียง และเลือกตัวเลือกที่รู้สึกเป็นธรรมชาติ</p>
+        <p class="mt-24" data-i18n="seamless-video-looper.examples.m037"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">ดาวน์โหลดที่ Google Play <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m198">SciNTech</p>
+          <p class="fine" data-i18n="shared.m199">เครื่องมือ Android ที่มีประโยชน์ สร้างบนพื้นฐานวิทยาศาสตร์ ทำงานแบบออฟไลน์ — และบอกอย่างตรงไปตรงมาว่าตรงไหนยังทำได้ไม่ดี</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m200">แอป</p>
+          <a href="/th/watermark-remover/" data-i18n="shared.m201">Watermark Remover</a>
+          <a href="/th/seamless-video-looper/" data-i18n="shared.m202">Seamless Video Looper</a>
+          <a href="/th/pic2ink/" data-i18n="shared.m203">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m204">SciNTech</p>
+          <a href="/th/about/" data-i18n="shared.m205">เกี่ยวกับและค่านิยม</a>
+          <a href="/th/changelog/" data-i18n="shared.m206">บันทึกการเปลี่ยนแปลง</a>
+          <a href="/th/compatibility/" data-i18n="shared.m207">ความเข้ากันได้</a>
+          <a href="/th/privacy/" data-i18n="shared.m208">ความเป็นส่วนตัว</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m209">แอป SciNTech ทั้งหมดบน Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m210">คำถามและรายงานส่งผ่านปุ่ม Send Feedback ของแอปที่มุมล่างขวาของหน้าจอ เว็บไซต์นี้ไม่ตั้งค่าคุกกี้และไม่โหลดระบบวิเคราะห์ใดๆ</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "ตำแหน่งตัวแบ่ง: ข้อมูลเข้าอยู่ทางซ้าย ผลลัพธ์ที่กู้คืนอยู่ทางขวา", "shared.cmp.zoom": "ซูมเป็น 100 %", "shared.ex.clean": "สะอาด", "shared.ex.clean_picture": "รูปภาพ {which} ที่ทำความสะอาดแล้ว", "shared.ex.closer": "ใกล้เคียงกับรูปภาพจริงมากกว่า", "shared.ex.declined_badge": "ปฏิเสธ — รูปภาพทั้งสองไม่เปลี่ยนแปลง", "shared.ex.further": "ห่างจากรูปภาพจริงมากกว่า", "shared.ex.heat_map": "แผนที่ความร้อน", "shared.ex.heat_picture": "แผนที่ความร้อน รูปภาพ {which}", "shared.ex.input": "ข้อมูลเข้า", "shared.ex.marked_picture": "รูปภาพ {which} ที่มีลายน้ำ", "shared.ex.output": "ผลลัพธ์", "shared.ex.picture": "รูปภาพ", "shared.ex.repeating_mark": "ลายน้ำที่เกิดซ้ำ", "shared.ex.restored": "กู้คืนแล้ว", "shared.ex.restored_picture": "รูปภาพ {which} ที่กู้คืนแล้ว", "shared.ex.route.file": "ไฟล์ลายน้ำ", "shared.ex.route.saved": "ลายน้ำที่บันทึกไว้ (เรียนรู้จาก 8 รูป)", "shared.ex.route.two": "สองรูป", "shared.ex.show": "แสดง", "shared.ex.single_mark": "ลายน้ำเดี่ยว", "shared.ex.synthetic_method": "สังเคราะห์ วิธี: {method}", "shared.ex.watermark_file_alt": "ไฟล์ลายน้ำ แสดงบนพื้นหลังตารางหมากรุก"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.how-it-works.m001">Pic2Ink 的運作方式——混色、NFC、Wi-Fi、投放與校準</title>
+  <meta name="description" content="Pic2Ink 如何為電子紙面板的像素與墨水對照片進行混色、透過 NFC 或 Wi-Fi 傳送、投放到電視，以及校準邊框。" data-i18n-content="pic2ink.how-it-works.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Pic2Ink 的運作方式——混色、NFC、Wi-Fi、投放與校準" data-i18n-content="pic2ink.how-it-works.a002">
+  <meta property="og:description" content="Pic2Ink 如何為電子紙面板的像素與墨水對照片進行混色、透過 NFC 或 Wi-Fi 傳送、投放到電視，以及校準邊框。" data-i18n-content="pic2ink.how-it-works.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink：將照片傳送到 NFC 與 Wi-Fi 電子紙相框，像素精準且可離線使用。" data-i18n-content="pic2ink.how-it-works.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://scintech-dev.github.io/#organization","name":"SciNTech","url":"https://scintech-dev.github.io/","logo":"https://scintech-dev.github.io/assets/img/scintech-mark-512.png","sameAs":["https://play.google.com/store/apps/developer?id=SciNTech","https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android","https://play.google.com/store/apps/details?id=com.watermarkremover.android","https://play.google.com/store/apps/details?id=com.scintech.pic2ink"]},{"@type":"WebSite","@id":"https://scintech-dev.github.io/#website","name":"SciNTech","url":"https://scintech-dev.github.io/","inLanguage":"zh-TW","publisher":{"@id":"https://scintech-dev.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SciNTech","item":"https://scintech-dev.github.io/"},{"@type":"ListItem","position":2,"name":"Pic2Ink","item":"https://scintech-dev.github.io/pic2ink/"},{"@type":"ListItem","position":3,"name":"How it works","item":"https://scintech-dev.github.io/pic2ink/how-it-works/"}]}]}</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m435">跳至內容</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="主要" data-i18n-aria-label="pic2ink.how-it-works.a005">
+      <a class="brand" href="/zh-TW/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m436">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m437"><a class="nav-app" data-app-link="wmr" href="/zh-TW/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/zh-TW/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/zh-TW/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/zh-TW/about/">關於</a> <a href="/zh-TW/changelog/">更新紀錄</a> <a href="/zh-TW/compatibility/">相容性</a> <a href="/zh-TW/privacy/">隱私權</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m438">深色主題</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="zh-TW" dir="ltr">繁體中文 (台灣)</span></summary><ul><li><a href="/pic2ink/how-it-works/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/how-it-works/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/how-it-works/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/how-it-works/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/how-it-works/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/how-it-works/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/how-it-works/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/how-it-works/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/how-it-works/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/how-it-works/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/how-it-works/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/how-it-works/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/how-it-works/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/how-it-works/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/how-it-works/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/how-it-works/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/how-it-works/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/how-it-works/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/how-it-works/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/how-it-works/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/how-it-works/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/how-it-works/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/how-it-works/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/how-it-works/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/how-it-works/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/how-it-works/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW" aria-current="true">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.how-it-works.a006">
+    <div class="wrap" data-i18n="shared.m439"><a href="/zh-TW/pic2ink/">首頁</a> <a href="/zh-TW/pic2ink/how-it-works/" aria-current="page">運作方式</a> <a href="/zh-TW/pic2ink/compatibility/">相容性</a> <a href="/zh-TW/pic2ink/privacy/">隱私權</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">在 Google Play 取得 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="麵包屑導覽" data-i18n-aria-label="pic2ink.how-it-works.a007"><ol><li data-i18n="shared.m440"><a href="/zh-TW/">SciNTech</a></li><li data-i18n="shared.m441"><a href="/zh-TW/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m442">運作方式</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m443">運作方式</span>
+        <h1 data-i18n="pic2ink.how-it-works.m002">墨水色彩有限，每個像素都算清楚。</h1>
+        <p class="lede" data-i18n="pic2ink.how-it-works.m003">電子紙相框有固定的像素格與少數幾種墨水。Pic2Ink 會針對那組格與那些墨水精確準備照片，以相框自身的通訊協定透過 NFC 或 Wi-Fi 傳送（或投放到電視），並能測量相框邊框遮住了什麼，以及它的墨水實際看起來如何。四個概念，沒有公式。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 id="ideas-title" class="sr-only" data-i18n="pic2ink.how-it-works.m004">四個概念</h2>
+        <ol class="steps">
+          <li>
+            <div class="card"><span class="step-num">1</span><h3 data-i18n="pic2ink.how-it-works.m005">墨水色彩有限，像素很多</h3><p data-i18n="pic2ink.how-it-works.m006">像 Tapmora 的 Spectra 6 面板有六種墨水：黑色、白色、紅色、黃色、綠色與藍色。相框會在自己的回覆中列出它們。</p><p data-i18n="pic2ink.how-it-works.m007">誤差擴散會為每個像素挑選最接近的墨水，並將捨入誤差傳給旁邊的像素，因此墨水的圖案讀起來就像中間的色彩。Pic2Ink 使用 DITHR 的方法：Floyd–Steinberg、Atkinson、Jarvis、Ostromoukhov，或不使用。預設是 DITHR 自家的 Natural 混合法，結合 Atkinson 與 Jarvis，並有 Natural、Soft、Crisp、Vivid、Flat 與 Custom 風格預設。</p><p data-i18n="pic2ink.how-it-works.m008">在進階模式中，混色畫面會把結果顯示得夠大，方便判斷：雙指縮放、拖曳平移。在傳送前，可用銳利化、混色強度、點大小（Fine/Coarse）、亮度、對比度、色彩與 Gamma 調整照片。</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-03-dithering.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-03-dithering.jpg" width="540" height="1170" alt="混色畫面，有一張大的混色預覽、Inspect pixels 與 Show ink colors 按鈕、風格選項，以及 Natural (Atkinson + Jarvis) 方法。" loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a008"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m009">進階模式中的混色畫面。</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">2</span><h3 data-i18n="pic2ink.how-it-works.m010">精確的緩衝區</h3><p data-i18n="pic2ink.how-it-works.m011">照片會以面板自身的尺寸準備——Tapmora 為 304×400 像素——而且只包含面板的墨水。</p><p data-i18n="pic2ink.how-it-works.m012">預覽就是同一個緩衝區，以方形像素放大顯示；它絕不會回饋影響緩衝區本身。如果你輕觸的相框有自己已儲存的量測值，照片會在傳送前針對該相框重新準備。Export PNG 會儲存實際會傳送的內容（而且是簡易模式中供檔案型顯示器使用的主要按鈕）。</p><p data-i18n="pic2ink.how-it-works.m013">與相框方向不同的照片會自動旋轉 90°。照片如何填滿格子由你選擇：裁切（預設，可拖曳與雙指縮放）、以白色或黑色填邊的 Fit、拉伸，或 1:1——一個照片像素對應一個面板像素，不做任何重新縮放。尺寸已經與面板相同的照片，會以 1:1 開始。</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-02-rotated.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-02-rotated.jpg" width="540" height="1170" alt="簡易模式，相框旋轉 90°：已準備好的照片，400×304，其下方有Change picture、90° 與 Fit 按鈕，以及部分被 Send via NFC 按鈕遮住的一行文字：Photo 1280×1280 → 400×304。" loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a009"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m014">一張 1280×1280 的照片，為旋轉 90° 的 Tapmora 相框準備成 400×304。</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">3</span><h3 data-i18n="pic2ink.how-it-works.m015">NFC、Wi-Fi 或電視投放</h3><p data-i18n="pic2ink.how-it-works.m016">手機使用 DITHR 為該相框系列實作的通訊協定與 NFC 相框通訊；像 Tapmora 這樣的免電池相框也會從手機取得電力。使用 Tapmora 時，應用程式會先讀取相框的設定，然後傳送打包好的圖像——經過壓縮，因為相框回報它能解壓縮——並等待畫面更新完成。</p><p data-i18n="pic2ink.how-it-works.m017">只有當相框回報已完成時，這次傳送才稱為「已確認」；否則就是「已送出，但未獲確認」。若 Tapmora 相框的回覆與其設定檔不符（尺寸、墨水數量、是哪些墨水），就完全不會傳送給它。在進階模式中，診斷工具會顯示每一個指令。</p><p data-i18n="pic2ink.how-it-works.m018">Bigme F7 Pro 則透過 Wi-Fi 連接。應用程式會逐一詢問手機自身 Wi-Fi 網路上的每個位址，直到相框回應，因此不需要輸入任何位址，而且它只會聯絡私人住家網路位址。如果在那裡找不到相框，應用程式可以加入相框自身的熱點（Android 10 及以上版本）來傳送。當相框回應上傳 OK 時，傳送就算完成；面板接著需要約 15 到 30 秒重新繪製。</p><p data-i18n="pic2ink.how-it-works.m019">電視或智慧顯示器（在「TVs and displays (Wi-Fi)」下）會以螢幕的形狀收到 JPEG 格式的照片：以照片形式，或以使用上一個相框墨水混色出的電子紙外觀。照片會透過你的 Wi-Fi 從手機傳到螢幕。</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg-nfc-t dg-nfc-d"><title id="dg-nfc-t">One send over NFC</title><desc id="dg-nfc-d">A phone on the left and an e-ink frame on the right. Three arrows run between them in order: the phone asks for the frame's configuration and the frame answers; the phone sends the packed image; the frame reports when its refresh is done.</desc>
+<rect class="dg-edge" x="16" y="30" width="62" height="130" rx="10"/><rect class="dg-soft" x="24" y="44" width="46" height="96" rx="4"/>
+<rect class="dg-edge" x="236" y="40" width="70" height="110" rx="4"/><rect class="dg-soft" x="246" y="50" width="50" height="90"/>
+<path class="dg-line" d="M90 62 H224 M214 54 l10 8 -10 8"/><path class="dg-dash" d="M224 82 H90"/><path class="dg-line" d="M100 74 l-10 8 10 8" />
+<path class="dg-line" d="M90 112 H224 M214 104 l10 8 -10 8"/><path class="dg-dash" d="M224 140 H90"/><path class="dg-line" d="M100 132 l-10 8 10 8"/>
+<text class="dg-ink" x="157" y="56" text-anchor="middle" font-size="11">configuration?</text><text class="dg-ink" x="157" y="100" text-anchor="middle" font-size="11">size, inks</text>
+<text class="dg-ink" x="157" y="128" text-anchor="middle" font-size="11">image</text><text class="dg-ink" x="157" y="158" text-anchor="middle" font-size="11">refresh done</text>
+<text class="dg-ink" x="47" y="180" text-anchor="middle" font-size="11">phone</text><text class="dg-ink" x="271" y="170" text-anchor="middle" font-size="11">frame</text></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">4</span><h3 data-i18n="pic2ink.how-it-works.m020">用照片校準螢幕</h3><p data-i18n="pic2ink.how-it-works.m021">許多相框會把少數邊緣像素藏在邊框下，而且每台都不一樣。面板的墨水看起來也與它們的名稱不同。Calibrate screen 會將一張圖表傳送到相框：每條邊緣上的一把邊緣尺（長條 <em>k</em> 涵蓋像素 0 到 <em>k</em>）、色塊、標示好的灰階，以及相框的名稱。</p><p data-i18n="pic2ink.how-it-works.m022">你為相框拍一張或多張照片（最多六張，使用 Take photo 或挑選器）。對每張照片，應用程式會找到圖表，將照片對應到面板的格子上（單應性轉換），讀出每根尺條消失的位置，並從色塊讀出墨水。它會在多張照片中保留每個部分最佳的判讀結果，在某條邊緣不確定時告訴你，而且會拒絕另一張圖表的照片，而不是亂猜。</p><p data-i18n="pic2ink.how-it-works.m023">Check on the frame 會傳送一張邊框檢查圖，標示測量到的邊緣，並附上正確與錯誤結果的範例。如果看起來正確，數值就會為該相框儲存；如果不正確，你指出哪些邊有偏差。在那之後，Use visible area only 會將照片放在你看得到的區域，而 Match this frame 會使用測量到的墨水，保留暗部與亮部的細節。</p></div>
+            <figure class="diagram"><img class="pixelated" src="/assets/img/pic2ink/edge-ruler-304x400.png" width="304" height="400" alt="邊緣尺：沿著每條邊緣有編號 0 到 19 的長條，在白色上以黑色與藍色呈現，中間的指示要求找出長條上出現任何墨水的最小編號。" loading="lazy" decoding="async" style="margin-inline:auto" data-i18n-alt="pic2ink.how-it-works.a010"><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m024">304×400 面板的邊緣尺，由應用程式產生——不是照片。它的長條是校準圖表的一部分。</figcaption></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="pic2ink.how-it-works.m025">實驗性</span>
+          <h2 data-i18n="pic2ink.how-it-works.m026">Auto-detect：適用於目錄中未列名的相框。</h2>
+          <p data-i18n="pic2ink.how-it-works.m027">在進階模式中，唯讀掃描會從未知相框自身的回覆辨識其通訊協定系列。對於某些相框，選擇加入的引導式測試接著會以不同編碼傳送一張校準圖，詢問你看到什麼，並儲存可行的那一個。</p>
+          <div class="hero-actions" data-i18n="pic2ink.how-it-works.m028"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">在 Google Play 取得 <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/zh-TW/pic2ink/compatibility/">哪些相框可用</a> <a class="button secondary" href="/zh-TW/pic2ink/compatibility/#faq">問答</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m444">SciNTech</p>
+          <p class="fine" data-i18n="shared.m445">實用的 Android 工具，以科學為基礎，可離線運作——並坦白說明其不足之處。</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m446">Pic2Ink</p>
+          <a href="/zh-TW/pic2ink/how-it-works/" data-i18n="shared.m447">運作方式</a>
+          <a href="/zh-TW/pic2ink/compatibility/" data-i18n="shared.m448">相容性與常見問題</a>
+          <a href="/zh-TW/pic2ink/privacy/" data-i18n="shared.m449">隱私權</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m450">在 Google Play 取得 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m451">SciNTech</p>
+          <a href="/zh-TW/about/" data-i18n="shared.m452">關於與價值觀</a>
+          <a href="/zh-TW/changelog/" data-i18n="shared.m453">更新紀錄</a>
+          <a href="/zh-TW/compatibility/" data-i18n="shared.m454">相容性</a>
+          <a href="/zh-TW/privacy/" data-i18n="shared.m455">隱私權</a>
+          <a href="/zh-TW/watermark-remover/" data-i18n="shared.m456">Watermark Remover</a>
+          <a href="/zh-TW/seamless-video-looper/" data-i18n="shared.m457">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m458">Google Play 上的所有 SciNTech 應用程式 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m459">問題與回報請透過應用程式的傳送意見回饋按鈕。本網站不設定 cookie，也不載入任何分析工具。</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "分隔線位置：左側為輸入，右側為還原結果", "shared.cmp.zoom": "縮放至 100 %", "shared.ex.clean": "乾淨", "shared.ex.clean_picture": "乾淨的 {which} 圖片", "shared.ex.closer": "更接近真正的圖片", "shared.ex.declined_badge": "已拒絕——兩張圖片均保持不變。", "shared.ex.further": "與真正的圖片差距更大", "shared.ex.heat_map": "熱圖", "shared.ex.heat_picture": "熱圖，{which} 圖片", "shared.ex.input": "輸入", "shared.ex.marked_picture": "有標記的 {which} 圖片", "shared.ex.output": "輸出", "shared.ex.picture": "圖片", "shared.ex.repeating_mark": "重複標記", "shared.ex.restored": "已還原", "shared.ex.restored_picture": "已還原的 {which} 圖片", "shared.ex.route.file": "浮水印檔案", "shared.ex.route.saved": "已儲存的標記（從 8 張照片學得）", "shared.ex.route.two": "兩張照片", "shared.ex.show": "顯示", "shared.ex.single_mark": "單一標記", "shared.ex.synthetic_method": "合成。方法：{method}。", "shared.ex.watermark_file_alt": "浮水印檔案，顯示於棋盤格背景上"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

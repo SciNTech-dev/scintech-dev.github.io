@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.examples.m001">Bên trong Seamless Video Looper — Quy trình ứng dụng Android</title>
+  <meta name="description" content="Các màn hình từ Seamless Video Looper: chọn một clip, so sánh các điểm lặp ứng viên, định hình mối nối, kiểm tra điện thoại và xuất một tệp MP4." data-i18n-content="seamless-video-looper.examples.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Bên trong Seamless Video Looper — Quy trình ứng dụng Android" data-i18n-content="seamless-video-looper.examples.a002">
+  <meta property="og:description" content="Các màn hình từ Seamless Video Looper: chọn một clip, so sánh các điểm lặp ứng viên, định hình mối nối, kiểm tra điện thoại và xuất một tệp MP4." data-i18n-content="seamless-video-looper.examples.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: Biến một đoạn clip thành một vòng lặp tiến liền mạch, ngoại tuyến trên Android." data-i18n-content="seamless-video-looper.examples.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.examples.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/examples/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/examples/",
+      "name": "Inside Seamless Video Looper — Android App Workflow",
+      "description": "Các màn hình từ Seamless Video Looper: chọn một clip, so sánh các điểm lặp ứng viên, định hình mối nối, kiểm tra điện thoại và xuất một tệp MP4.",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Examples",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/examples/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m187">Chuyển đến nội dung chính</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Chính" data-i18n-aria-label="seamless-video-looper.examples.a005">
+      <a class="brand" href="/vi/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m188">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m189"><a class="nav-app" data-app-link="wmr" href="/vi/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/vi/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/vi/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/vi/about/">Giới thiệu</a> <a href="/vi/changelog/">Nhật ký thay đổi</a> <a href="/vi/compatibility/">Tương thích</a> <a href="/vi/privacy/">Quyền riêng tư</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m190">Giao diện tối</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="vi" dir="ltr">Tiếng Việt</span></summary><ul><li><a href="/seamless-video-looper/examples/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/examples/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/examples/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/examples/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/examples/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/examples/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/examples/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/examples/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/examples/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/examples/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/examples/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/examples/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/examples/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/examples/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/examples/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/examples/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/examples/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/examples/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/examples/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/examples/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/examples/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/examples/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/examples/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/examples/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/examples/" lang="vi" hreflang="vi" data-lang-link="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/examples/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.examples.a006">
+    <div class="wrap" data-i18n="shared.m191"><a href="/vi/seamless-video-looper/">Trang chủ</a> <a href="/vi/seamless-video-looper/how-it-works/">Cách hoạt động</a> <a href="/vi/seamless-video-looper/examples/" aria-current="page">Ví dụ</a> <a href="/vi/seamless-video-looper/compatibility/">Tương thích</a> <a href="/vi/seamless-video-looper/privacy/">Quyền riêng tư</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Tải trên Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Đường dẫn điều hướng" data-i18n-aria-label="seamless-video-looper.examples.a007"><ol><li data-i18n="shared.m192"><a href="/vi/">SciNTech</a></li><li data-i18n="shared.m193"><a href="/vi/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m194">Ví dụ</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m195">Nhìn kỹ hơn</span>
+        <h1 data-i18n="shared.m196">Từ đoạn clip tới khoảnh khắc liên tục.</h1>
+        <p class="lede" data-i18n="shared.m197">Các màn hình thật từ ứng dụng hiện tại: quy trình hai bước của Chế độ Dễ, các điều khiển cắt, mối nối và xuất video của Chế độ Nâng cao, báo cáo Kiểm tra Phần cứng, và một video đặt cạnh nhau giữa một lần lặp thô và bản xuất liền mạch của ứng dụng.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m002">Chế độ Dễ</span><h2 data-i18n="seamless-video-looper.examples.m003">Chọn một clip. Nhận một vòng lặp có điểm số.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m004">Chế độ Dễ tự động tìm kiếm và xuất các phương án lặp có điểm số. Màn hình kết quả của nó đánh giá vòng lặp tốt nhất — ở đây, Chất lượng vòng lặp Tốt ở mức 87%, được AI làm mượt — và cung cấp Lưu vào thư viện và Share, kèm đánh giá sao cho kết quả.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-entry.webp" width="540" height="1200" alt="Màn hình bắt đầu của Chế độ Dễ: ‘Chọn một video để tạo vòng lặp liền mạch’ với nút Select Video." decoding="async" data-i18n-alt="seamless-video-looper.examples.a008"><figcaption data-i18n="seamless-video-looper.examples.m005"><strong>Chọn một video.</strong> Chế độ Dễ bắt đầu từ một lựa chọn duy nhất — không cần cấu hình cài đặt trước.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-results.webp" width="540" height="1200" alt="Màn hình kết quả của Chế độ Dễ: một vòng lặp ‘Best overall’ được đánh giá Chất lượng vòng lặp Tốt, 87%, 5,0 giây và được AI làm mượt, với hàng đánh giá sao và các nút Lưu vào thư viện và Share." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a009"><figcaption data-i18n="seamless-video-looper.examples.m006"><strong>Lưu vòng lặp tốt nhất.</strong> Kết quả hàng đầu đã có điểm số và sẵn sàng lưu vào thư viện của bạn hoặc chia sẻ, và bạn có thể đánh giá nó bằng hàng sao.</figcaption></figure>
+        </div>
+        <figure class="loop-demo">
+          <video autoplay loop muted playsinline preload="metadata" width="640" height="320" poster="/assets/img/looper/loop-demo-2-compare-poster.jpg" aria-label="Video song song: bên trái, clip nguồn chỉ được phát lặp lại đơn thuần, với một vết cắt cứng ở chỗ nối; bên phải, vòng lặp liền mạch ứng dụng đã xuất từ cùng clip đó." data-i18n-aria-label="seamless-video-looper.examples.a010">
+            <source src="/assets/img/looper/loop-demo-2-compare.webm" type="video/webm">
+            <source src="/assets/img/looper/loop-demo-2-compare.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="seamless-video-looper.examples.m007"><strong>Phát lặp thô so với vòng lặp liền mạch.</strong> Bên trái: clip nguồn chỉ được phát lặp lại đơn thuần — hãy chú ý vết cắt cứng ở chỗ nối. Bên phải: vòng lặp ứng dụng đã xuất từ cùng clip đó. Cả hai nửa đều là cảnh quay thật: nguồn, và kết quả xuất do chính ứng dụng tạo ra.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m008">Điều khiển nâng cao</span><h2 data-i18n="seamless-video-looper.examples.m009">Tự định hình mối nối.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m010">Chế độ Nâng cao mở ra toàn bộ quy trình: chọn một clip và một preset, tìm điểm lặp, so sánh các ứng viên có điểm số hoặc đặt một vết cắt tùy chỉnh, chọn trong năm phương pháp ghép nối và các tùy chọn chống rung, rồi xuất video.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-entry.webp" width="540" height="1200" alt="Màn hình bắt đầu của Chế độ Nâng cao hiển thị thẻ siêu dữ liệu của clip đã chọn — 5,0 giây, 1280 x 1280, 24 khung hình mỗi giây — với menu thả xuống Preset và các nút Change Video và Next." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a011"><figcaption data-i18n="seamless-video-looper.examples.m011"><strong>Chọn một clip.</strong> Xem lại thời lượng, độ phân giải và tốc độ khung hình của nó, và chọn một preset trước khi bắt đầu.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-cut.webp" width="540" height="1200" alt="Cài đặt Find Loop Points của Chế độ Nâng cao: Search Mode đặt thành At Edges, một bộ chọn chỉ số chất lượng, một điều khiển Start window và nút Start Search." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a012"><figcaption data-i18n="seamless-video-looper.examples.m012"><strong>Đặt tìm kiếm.</strong> Chọn nơi và cách ứng dụng săn tìm điểm lặp.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-candidates.webp" width="540" height="1200" alt="Các điểm lặp ứng viên của Chế độ Nâng cao: ‘3 candidates found’, mỗi điểm kèm điểm độ mượt và các khoảng khung hình A/B, cộng thêm tùy chọn Custom cut." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a013"><figcaption data-i18n="seamless-video-looper.examples.m013"><strong>So sánh các ứng viên.</strong> Xem trước các vết cắt có điểm số hoặc tự định nghĩa một vết cắt tùy chỉnh.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-synthesis.webp" width="540" height="1200" alt="Cài đặt Synthesis của Chế độ Nâng cao: Blend method đặt thành AI Interpolation, Blend Frames 14, và các tùy chọn chống rung mối nối cho chế độ, viền và theo dõi chuyển động." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a014"><figcaption data-i18n="seamless-video-looper.examples.m014"><strong>Hòa trộn và căn chỉnh.</strong> Điều chỉnh phương pháp hòa trộn và số khung hình, cùng cách mối nối được chống rung.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-render.webp" width="540" height="1200" alt="Màn hình hoàn tất xuất của Chế độ Nâng cao, cuộn tới các thao tác của nó: Share, Lưu vào thư viện, New Loop và Save as Preset, với hàng đánh giá sao." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a015"><figcaption data-i18n="seamless-video-looper.examples.m015"><strong>Xem kết quả.</strong> Kiểm tra vòng lặp đã hoàn thành, rồi lưu vào thư viện, chia sẻ, hoặc lưu các cài đặt thành một preset.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m016">Kiểm tra Phần cứng</span><h2 data-i18n="seamless-video-looper.examples.m017">Điều chỉnh công việc cho vừa thiết bị.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m018">Kiểm tra Phần cứng chấm điểm thiết bị và liệt kê những backend chuyển động và nội suy nào hoạt động trên đó, để ứng dụng có thể chọn các cài đặt mà phần cứng thực sự chạy được.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test.webp" width="540" height="1200" alt="Màn hình kết quả Kiểm tra Phần cứng từ phiên bản ứng dụng 1.10.0 (build 35): Cấp hiệu năng Amber, Điểm 75 trên 100, với thời gian co giãn, giải mã và mã hóa. Mẫu thiết bị hiển thị là sdk_gphone64_x86_64, một trình giả lập Android." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a016"><figcaption data-i18n="seamless-video-looper.examples.m019"><strong>Bản tóm tắt.</strong> Một cấp hiệu năng và điểm số, kèm thời gian của từng thành phần.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test-backends.webp" width="540" height="1200" alt="Màn hình Kiểm tra Phần cứng cuộn tới bảng ML Backends: các hàng RIFE và NeuFlow với các mục ncnn GPU, NNAPI, ORT CPU và MNN CPU, thời gian khởi tạo và suy luận, cùng các dấu Skipped." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a017"><figcaption data-i18n="seamless-video-looper.examples.m020"><strong>Các backend.</strong> Những backend nội suy nào đã khởi tạo, chúng chạy nhanh ra sao, và những backend nào bị bỏ qua.</figcaption></figure>
+        </div>
+        <p class="section-intro mt-24" data-i18n="seamless-video-looper.examples.m021">Hai ảnh chụp này đến từ một trình giả lập Android — báo cáo nêu tên mẫu trình giả lập, sdk_gphone64_x86_64 — nên hãy đọc chúng như hình minh họa cho màn hình. Trên điện thoại của bạn, cùng báo cáo đó nêu tên thiết bị của chính bạn.</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m022">Hướng dẫn cảnh quay</span><h2 data-i18n="seamless-video-looper.examples.m023">Bắt đầu ở nơi chuyển động có thể tiếp nối.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m024">Một vòng lặp tốt vốn đã tiềm ẩn trong cảnh. Ứng dụng giúp bạn tìm và hoàn thiện nó.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m025">ĐIỂM KHỞI ĐẦU TỐT</span><h3 data-i18n="seamless-video-looper.examples.m026">Nước, lửa, mây, tán lá</h3><p data-i18n="seamless-video-looper.examples.m027">Chuyển động hữu cơ liên tục cho mối nối khoảng trống để biến mất.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m028">HÃY THỬ VÀI VẾT CẮT</span><h3 data-i18n="seamless-video-looper.examples.m029">Trôi và zoom chậm</h3><p data-i18n="seamless-video-looper.examples.m030">Căn chỉnh có thể giúp ích khi máy quay di chuyển nhẹ nhàng qua cảnh quay.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m031">KHÓ HƠN</span><h3 data-i18n="seamless-video-looper.examples.m032">Các vật cắt ngang và che khuất</h3><p data-i18n="seamless-video-looper.examples.m033">Một người hoặc vật thể cắt ngang mối nối có thể bị nhân đôi, cong vênh, hoặc làm lộ chuyển tiếp.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.examples.m034">Một nhịp hữu ích</span>
+        <h2 data-i18n="seamless-video-looper.examples.m035">Xem trước nhiều hơn một đáp án.</h2>
+        <p class="lede" data-i18n="seamless-video-looper.examples.m036">Điểm số cao là một điểm khởi đầu vững chắc, nhưng vòng lặp đúng còn tùy thuộc vào cảnh. Hãy xem chuyển động, nghe âm thanh, và chọn ứng viên cảm thấy tự nhiên.</p>
+        <p class="mt-24" data-i18n="seamless-video-looper.examples.m037"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Tải trên Google Play <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m198">SciNTech</p>
+          <p class="fine" data-i18n="shared.m199">Các công cụ Android hữu ích, xây dựng trên cơ sở khoa học, hoạt động ngoại tuyến — và nói thẳng nơi chúng còn thiếu sót.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m200">Ứng dụng</p>
+          <a href="/vi/watermark-remover/" data-i18n="shared.m201">Watermark Remover</a>
+          <a href="/vi/seamless-video-looper/" data-i18n="shared.m202">Seamless Video Looper</a>
+          <a href="/vi/pic2ink/" data-i18n="shared.m203">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m204">SciNTech</p>
+          <a href="/vi/about/" data-i18n="shared.m205">Giới thiệu & giá trị</a>
+          <a href="/vi/changelog/" data-i18n="shared.m206">Nhật ký thay đổi</a>
+          <a href="/vi/compatibility/" data-i18n="shared.m207">Tương thích</a>
+          <a href="/vi/privacy/" data-i18n="shared.m208">Quyền riêng tư</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m209">Tất cả ứng dụng SciNTech trên Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m210">Câu hỏi và báo cáo đi qua nút Gửi phản hồi của ứng dụng ở góc dưới bên phải màn hình. Trang web này không đặt cookie và không tải công cụ phân tích nào.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Vị trí vạch chia: đầu vào ở bên trái, đã khôi phục ở bên phải", "shared.cmp.zoom": "Thu phóng tới 100 %", "shared.ex.clean": "Sạch", "shared.ex.clean_picture": "Ảnh {which} đã làm sạch", "shared.ex.closer": "Gần với ảnh thật hơn", "shared.ex.declined_badge": "Đã từ chối — cả hai ảnh đều giữ nguyên.", "shared.ex.further": "Xa ảnh thật hơn", "shared.ex.heat_map": "Bản đồ nhiệt", "shared.ex.heat_picture": "Bản đồ nhiệt, ảnh {which}", "shared.ex.input": "Đầu vào", "shared.ex.marked_picture": "Ảnh {which} có hình mờ", "shared.ex.output": "Đầu ra", "shared.ex.picture": "Ảnh", "shared.ex.repeating_mark": "Hình mờ lặp lại", "shared.ex.restored": "Đã khôi phục", "shared.ex.restored_picture": "Ảnh {which} đã khôi phục", "shared.ex.route.file": "tệp hình mờ", "shared.ex.route.saved": "hình mờ đã lưu (học từ 8 ảnh)", "shared.ex.route.two": "hai ảnh", "shared.ex.show": "Hiện", "shared.ex.single_mark": "Hình mờ đơn", "shared.ex.synthetic_method": "Tổng hợp. Phương pháp: {method}.", "shared.ex.watermark_file_alt": "Tệp hình mờ, hiện trên nền bàn cờ"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

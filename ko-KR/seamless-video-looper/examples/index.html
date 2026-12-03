@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko-KR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.examples.m001">Seamless Video Looper 살펴보기 — Android 앱 워크플로</title>
+  <meta name="description" content="Seamless Video Looper의 화면입니다: 클립 선택, 후보 루프 지점 비교, 이음매 다듬기, 스마트폰 확인, MP4 렌더링을 보여줍니다." data-i18n-content="seamless-video-looper.examples.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Seamless Video Looper 살펴보기 — Android 앱 워크플로" data-i18n-content="seamless-video-looper.examples.a002">
+  <meta property="og:description" content="Seamless Video Looper의 화면입니다: 클립 선택, 후보 루프 지점 비교, 이음매 다듬기, 스마트폰 확인, MP4 렌더링을 보여줍니다." data-i18n-content="seamless-video-looper.examples.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: 클립을 매끄러운 정방향 루프로 바꾸세요. Android에서 오프라인으로 작동합니다." data-i18n-content="seamless-video-looper.examples.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.examples.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/examples/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/examples/",
+      "name": "Inside Seamless Video Looper — Android App Workflow",
+      "description": "Seamless Video Looper의 화면입니다: 클립 선택, 후보 루프 지점 비교, 이음매 다듬기, 스마트폰 확인, MP4 렌더링을 보여줍니다.",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Examples",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/examples/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m187">콘텐츠로 건너뛰기</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주 메뉴" data-i18n-aria-label="seamless-video-looper.examples.a005">
+      <a class="brand" href="/ko-KR/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m188">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m189"><a class="nav-app" data-app-link="wmr" href="/ko-KR/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ko-KR/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ko-KR/about/">소개</a> <a href="/ko-KR/changelog/">변경 내역</a> <a href="/ko-KR/compatibility/">호환성</a> <a href="/ko-KR/privacy/">개인정보</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m190">다크 테마</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ko-KR" dir="ltr">한국어</span></summary><ul><li><a href="/seamless-video-looper/examples/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/examples/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/examples/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/examples/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/examples/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/examples/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/examples/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/examples/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/examples/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/examples/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/examples/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/examples/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/examples/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/examples/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR" aria-current="true">한국어</a></li><li><a href="/ms/seamless-video-looper/examples/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/examples/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/examples/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/examples/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/examples/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/examples/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/examples/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/examples/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/examples/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/examples/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/examples/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/examples/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.examples.a006">
+    <div class="wrap" data-i18n="shared.m191"><a href="/ko-KR/seamless-video-looper/">홈</a> <a href="/ko-KR/seamless-video-looper/how-it-works/">작동 방식</a> <a href="/ko-KR/seamless-video-looper/examples/" aria-current="page">예시</a> <a href="/ko-KR/seamless-video-looper/compatibility/">호환성</a> <a href="/ko-KR/seamless-video-looper/privacy/">개인정보</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="탐색 경로" data-i18n-aria-label="seamless-video-looper.examples.a007"><ol><li data-i18n="shared.m192"><a href="/ko-KR/">SciNTech</a></li><li data-i18n="shared.m193"><a href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m194">예시</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m195">자세히 살펴보기</span>
+        <h1 data-i18n="shared.m196">클립에서 연속적인 순간으로.</h1>
+        <p class="lede" data-i18n="shared.m197">현재 앱의 실제 화면: 간편 모드의 2단계 흐름, 고급 모드의 컷·이음매·렌더링 제어, 하드웨어 테스트 보고서, 원본 반복과 앱의 매끄러운 내보내기를 나란히 보여주는 동영상입니다.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m002">간편 모드</span><h2 data-i18n="seamless-video-looper.examples.m003">클립을 선택하세요. 점수가 매겨진 루프를 얻으세요.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m004">간편 모드는 점수가 매겨진 루프 옵션을 자동으로 검색하고 렌더링합니다. 결과 화면에서는 최상의 루프를 평가합니다. 여기에서는 루프 품질 좋음 87%, AI로 매끄럽게 처리됨으로 평가되었으며, 갤러리에 저장과 공유를 제공하고 결과에 대한 별점을 제공합니다.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-entry.webp" width="540" height="1200" alt="간편 모드 시작 화면입니다: “Select a video to create a seamless loop”라는 문구와 동영상 선택 버튼이 있습니다." decoding="async" data-i18n-alt="seamless-video-looper.examples.a008"><figcaption data-i18n="seamless-video-looper.examples.m005"><strong>동영상을 선택하세요.</strong> 간편 모드는 한 번의 선택으로 시작합니다. 먼저 구성할 설정이 없습니다.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-results.webp" width="540" height="1200" alt="간편 모드 결과 화면입니다: “Best overall” 루프가 루프 품질 좋음, 87%, 5.0초, AI로 매끄럽게 처리됨으로 평가되었으며, 별점 행과 갤러리에 저장 및 공유 버튼이 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a009"><figcaption data-i18n="seamless-video-looper.examples.m006"><strong>최상의 루프를 저장하세요.</strong> 최상위 결과는 점수가 매겨져 갤러리에 저장하거나 공유할 준비가 되어 있으며, 별 행으로 평가할 수 있습니다.</figcaption></figure>
+        </div>
+        <figure class="loop-demo">
+          <video autoplay loop muted playsinline preload="metadata" width="640" height="320" poster="/assets/img/looper/loop-demo-2-compare-poster.jpg" aria-label="나란히 표시되는 동영상입니다: 왼쪽은 원본 클립을 단순 반복한 것으로 연결 부분에 하드 컷이 있고, 오른쪽은 같은 클립에서 앱이 내보낸 매끄러운 루프입니다." data-i18n-aria-label="seamless-video-looper.examples.a010">
+            <source src="/assets/img/looper/loop-demo-2-compare.webm" type="video/webm">
+            <source src="/assets/img/looper/loop-demo-2-compare.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="seamless-video-looper.examples.m007"><strong>원본 반복과 매끄러운 루프 비교.</strong> 왼쪽: 원본 클립을 단순 반복한 것입니다. 연결 부분의 하드 컷을 확인하세요. 오른쪽: 같은 클립에서 앱이 내보낸 루프입니다. 양쪽 모두 실제 영상입니다: 원본과 앱이 직접 렌더링한 출력입니다.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m008">고급 컨트롤</span><h2 data-i18n="seamless-video-looper.examples.m009">이음매를 직접 다듬어 보세요.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m010">고급 모드는 전체 워크플로를 제공합니다: 클립과 프리셋을 선택하고, 루프 지점을 검색하고, 점수가 매겨진 후보를 비교하거나 사용자 지정 컷을 설정하고, 다섯 가지 이음매 방식과 안정화 옵션 중에서 선택한 뒤 렌더링합니다.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-entry.webp" width="540" height="1200" alt="고급 모드 시작 화면으로, 선택한 클립의 메타데이터 카드(5.0초, 1280 x 1280, 초당 24프레임)와 프리셋 드롭다운, 동영상 변경 및 다음 버튼이 표시됩니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a011"><figcaption data-i18n="seamless-video-looper.examples.m011"><strong>클립을 선택하세요.</strong> 시작하기 전에 길이, 해상도, 프레임 속도를 확인하고 프리셋을 선택하세요.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-cut.webp" width="540" height="1200" alt="고급 모드 루프 지점 찾기 설정입니다: 검색 모드가 가장자리로 설정되어 있고, 품질 지표 선택기, 시작 구간 컨트롤, 검색 시작 버튼이 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a012"><figcaption data-i18n="seamless-video-looper.examples.m012"><strong>검색을 설정하세요.</strong> 앱이 루프 지점을 어디에서 어떻게 찾을지 선택하세요.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-candidates.webp" width="540" height="1200" alt="고급 모드 후보 루프 지점입니다: “3 candidates found”라는 표시와 함께 각 후보의 매끄러움 점수와 A/B 프레임 범위, 그리고 사용자 지정 컷 옵션이 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a013"><figcaption data-i18n="seamless-video-looper.examples.m013"><strong>후보를 비교하세요.</strong> 점수가 매겨진 컷을 미리 보거나 직접 사용자 지정 컷을 정의하세요.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-synthesis.webp" width="540" height="1200" alt="고급 모드 합성 설정입니다: 블렌드 방식이 AI 보간으로 설정되어 있고, 블렌드 프레임은 14이며, 모드, 테두리, 움직임 추적에 대한 이음매 안정화 옵션이 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a014"><figcaption data-i18n="seamless-video-looper.examples.m014"><strong>블렌딩하고 정렬하세요.</strong> 블렌드 방식과 프레임을 조정하고 이음매를 어떻게 안정화할지 조정하세요.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-render.webp" width="540" height="1200" alt="고급 모드 렌더링 완료 화면을 작업 부분까지 스크롤한 모습입니다: 공유, 갤러리에 저장, 새 루프, 프리셋으로 저장과 별점 행이 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a015"><figcaption data-i18n="seamless-video-looper.examples.m015"><strong>결과를 확인하세요.</strong> 완성된 루프를 검사한 뒤 갤러리에 저장하거나, 공유하거나, 설정을 프리셋으로 저장하세요.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m016">하드웨어 테스트</span><h2 data-i18n="seamless-video-looper.examples.m017">작업을 기기에 맞추세요.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m018">하드웨어 테스트는 기기에 점수를 매기고 어떤 움직임 및 보간 백엔드가 기기에서 작동하는지 나열하므로, 앱은 하드웨어가 실제로 실행할 수 있는 설정을 선택할 수 있습니다.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test.webp" width="540" height="1200" alt="앱 버전 1.10.0(빌드 35)의 하드웨어 테스트 결과 화면입니다: 성능 등급 Amber, 100점 중 75점, 크기 조정, 디코딩, 인코딩 시간이 표시됩니다. 표시된 기기 모델은 sdk_gphone64_x86_64로, Android 에뮬레이터입니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a016"><figcaption data-i18n="seamless-video-looper.examples.m019"><strong>요약입니다.</strong> 성능 등급과 점수, 그리고 구성 요소별 시간이 표시됩니다.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test-backends.webp" width="540" height="1200" alt="하드웨어 테스트 화면을 ML 백엔드 표까지 스크롤한 모습입니다: RIFE와 NeuFlow 행에 ncnn GPU, NNAPI, ORT CPU, MNN CPU 항목, 초기화 및 추론 시간, 건너뜀 표시가 있습니다." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a017"><figcaption data-i18n="seamless-video-looper.examples.m020"><strong>백엔드입니다.</strong> 어떤 보간 백엔드가 초기화되었는지, 얼마나 빠르게 실행되는지, 어떤 백엔드를 건너뛰었는지 표시됩니다.</figcaption></figure>
+        </div>
+        <p class="section-intro mt-24" data-i18n="seamless-video-looper.examples.m021">이 두 캡처는 Android 에뮬레이터에서 가져온 것입니다. 보고서에는 에뮬레이터 모델인 sdk_gphone64_x86_64가 명시되어 있으므로, 화면을 보여주는 예시로 읽어 주세요. 사용자의 스마트폰에서는 같은 보고서에 사용자 본인의 기기가 명시됩니다.</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m022">영상 가이드</span><h2 data-i18n="seamless-video-looper.examples.m023">움직임이 이어질 수 있는 곳에서 시작하세요.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m024">좋은 루프는 이미 장면 속에 숨어 있습니다. 앱은 이를 찾아 완성할 수 있도록 도와줍니다.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m025">좋은 시작</span><h3 data-i18n="seamless-video-looper.examples.m026">물, 불, 구름, 나뭇잎</h3><p data-i18n="seamless-video-looper.examples.m027">연속적인 유기적 움직임은 이음매가 사라질 여지를 제공합니다.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m028">몇 가지 컷을 시도해 보세요</span><h3 data-i18n="seamless-video-looper.examples.m029">드리프트와 느린 줌</h3><p data-i18n="seamless-video-looper.examples.m030">카메라가 장면을 통해 부드럽게 움직일 때 정렬이 도움이 될 수 있습니다.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m031">더 어려움</span><h3 data-i18n="seamless-video-looper.examples.m032">교차와 가림</h3><p data-i18n="seamless-video-looper.examples.m033">이음매를 가로지르는 사람이나 물체는 겹쳐 보이거나, 휘어지거나, 전환을 드러낼 수 있습니다.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.examples.m034">유용한 리듬</span>
+        <h2 data-i18n="seamless-video-looper.examples.m035">두 개 이상의 결과를 미리 보세요.</h2>
+        <p class="lede" data-i18n="seamless-video-looper.examples.m036">높은 점수는 좋은 출발점이지만, 올바른 루프는 장면에 따라 달라집니다. 움직임을 보고, 소리를 듣고, 자연스럽게 느껴지는 후보를 선택하세요.</p>
+        <p class="mt-24" data-i18n="seamless-video-looper.examples.m037"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m198">SciNTech</p>
+          <p class="fine" data-i18n="shared.m199">과학을 바탕으로 만들어져 오프라인으로 작동하고, 부족한 부분을 솔직하게 말하는 유용한 Android 도구입니다.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m200">앱</p>
+          <a href="/ko-KR/watermark-remover/" data-i18n="shared.m201">Watermark Remover</a>
+          <a href="/ko-KR/seamless-video-looper/" data-i18n="shared.m202">Seamless Video Looper</a>
+          <a href="/ko-KR/pic2ink/" data-i18n="shared.m203">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m204">SciNTech</p>
+          <a href="/ko-KR/about/" data-i18n="shared.m205">소개 및 가치</a>
+          <a href="/ko-KR/changelog/" data-i18n="shared.m206">변경 내역</a>
+          <a href="/ko-KR/compatibility/" data-i18n="shared.m207">호환성</a>
+          <a href="/ko-KR/privacy/" data-i18n="shared.m208">개인정보</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m209">Google Play의 모든 SciNTech 앱 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m210">질문과 보고서는 앱 화면 오른쪽 하단의 피드백 보내기 버튼을 통해 전달됩니다. 이 사이트는 쿠키를 설정하지 않으며 분석 도구를 불러오지 않습니다.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "구분선 위치: 왼쪽은 입력, 오른쪽은 복원된 결과", "shared.cmp.zoom": "100%로 확대", "shared.ex.clean": "깨끗한 이미지", "shared.ex.clean_picture": "깨끗한 {which} 사진", "shared.ex.closer": "실제 사진에 더 가까움", "shared.ex.declined_badge": "거부됨 — 두 사진 모두 변경되지 않았습니다.", "shared.ex.further": "실제 사진에서 더 멀어짐", "shared.ex.heat_map": "히트맵", "shared.ex.heat_picture": "히트맵, {which} 사진", "shared.ex.input": "입력", "shared.ex.marked_picture": "표시된 {which} 사진", "shared.ex.output": "출력", "shared.ex.picture": "사진", "shared.ex.repeating_mark": "반복 마크", "shared.ex.restored": "복원됨", "shared.ex.restored_picture": "복원된 {which} 사진", "shared.ex.route.file": "워터마크 파일", "shared.ex.route.saved": "저장된 마크(사진 8장에서 학습)", "shared.ex.route.two": "사진 두 장", "shared.ex.show": "표시", "shared.ex.single_mark": "단일 마크", "shared.ex.synthetic_method": "합성. 방법: {method}.", "shared.ex.watermark_file_alt": "체커보드 위에 표시된 워터마크 파일"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

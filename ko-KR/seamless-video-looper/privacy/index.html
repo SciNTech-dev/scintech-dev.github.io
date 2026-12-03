@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ko-KR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.privacy.m001">Seamless Video Looper가 동영상과 데이터를 처리하는 방법</title>
+  <meta name="description" content="Seamless Video Looper가 동영상을 로컬로 처리하고 피드백, 충돌, 하드웨어 테스트, 실패, 평가 기록과 권한을 처리하는 방법입니다." data-i18n-content="seamless-video-looper.privacy.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/privacy/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Seamless Video Looper가 동영상과 데이터를 처리하는 방법" data-i18n-content="seamless-video-looper.privacy.a002">
+  <meta property="og:description" content="Seamless Video Looper가 동영상을 로컬로 처리하고 피드백, 충돌, 하드웨어 테스트, 실패, 평가 기록과 권한을 처리하는 방법입니다." data-i18n-content="seamless-video-looper.privacy.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ko-KR/seamless-video-looper/privacy/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: 클립을 매끄러운 정방향 루프로 바꾸세요. Android에서 오프라인으로 작동합니다." data-i18n-content="seamless-video-looper.privacy.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.privacy.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/privacy/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/privacy/",
+      "name": "How Seamless Video Looper Handles Your Videos and Data",
+      "description": "Seamless Video Looper가 동영상을 로컬로 처리하고 피드백, 충돌, 하드웨어 테스트, 실패, 평가 기록과 권한을 처리하는 방법입니다.",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Privacy",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/privacy/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m211">콘텐츠로 건너뛰기</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주 메뉴" data-i18n-aria-label="seamless-video-looper.privacy.a005">
+      <a class="brand" href="/ko-KR/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m212">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m213"><a class="nav-app" data-app-link="wmr" href="/ko-KR/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ko-KR/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ko-KR/about/">소개</a> <a href="/ko-KR/changelog/">변경 내역</a> <a href="/ko-KR/compatibility/">호환성</a> <a href="/ko-KR/privacy/">개인정보</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m214">다크 테마</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ko-KR" dir="ltr">한국어</span></summary><ul><li><a href="/seamless-video-looper/privacy/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/privacy/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/privacy/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/privacy/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/privacy/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/privacy/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/privacy/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/privacy/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/privacy/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/privacy/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/privacy/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/privacy/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/privacy/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/privacy/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR" aria-current="true">한국어</a></li><li><a href="/ms/seamless-video-looper/privacy/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/privacy/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/privacy/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/privacy/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/privacy/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/privacy/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/privacy/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/privacy/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/privacy/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/privacy/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/privacy/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/privacy/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.privacy.a006">
+    <div class="wrap" data-i18n="shared.m215"><a href="/ko-KR/seamless-video-looper/">홈</a> <a href="/ko-KR/seamless-video-looper/how-it-works/">작동 방식</a> <a href="/ko-KR/seamless-video-looper/examples/">예시</a> <a href="/ko-KR/seamless-video-looper/compatibility/">호환성</a> <a href="/ko-KR/seamless-video-looper/privacy/" aria-current="page">개인정보</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="탐색 경로" data-i18n-aria-label="seamless-video-looper.privacy.a007"><ol><li data-i18n="shared.m216"><a href="/ko-KR/">SciNTech</a></li><li data-i18n="shared.m217"><a href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m218">개인정보</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m219">개인정보 한눈에 보기</span>
+        <h1 data-i18n="shared.m220">동영상 파일은 스마트폰에 그대로 남아 있습니다.</h1>
+        <p class="lede" data-i18n="shared.m221">루프 검색, 안정화, 블렌딩, 오디오 처리, 렌더링은 모두 기기에서 이루어집니다. 동영상 파일은 처리를 위해 절대 업로드되지 않습니다.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m002">로컬 미디어</span><h2 data-i18n="seamless-video-looper.privacy.m003">작업은 동영상이 있는 곳에서 이루어집니다.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m004">앱은 Android의 선택기, 파일 열기 또는 공유 흐름을 통해 사용자가 선택한 클립만 엽니다. 임시 처리 파일과 완성된 렌더링은 기기에 남아 있습니다.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m005">선택</span><h3 data-i18n="seamless-video-looper.privacy.m006">사용자가 클립을 선택합니다</h3><p data-i18n="seamless-video-looper.privacy.m007">앱은 사진 및 동영상 라이브러리에 대한 광범위한 읽기 액세스를 요청하지 않습니다.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m008">처리</span><h3 data-i18n="seamless-video-looper.privacy.m009">프레임은 로컬에 머무릅니다</h3><p data-i18n="seamless-video-looper.privacy.m010">분석, 움직임 처리, 블렌딩, 오디오 작업, 인코딩은 스마트폰에서 실행됩니다.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m011">저장 또는 공유</span><h3 data-i18n="seamless-video-looper.privacy.m012">사용자가 대상을 선택합니다</h3><p data-i18n="seamless-video-looper.privacy.m013">완성된 MP4를 한 번의 탭으로 갤러리(<code>Movies/Seamless Video Looper/</code>)에 직접 저장하거나 Android의 공유 시트로 전달하세요.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m014">네트워크 사용</span><h2 data-i18n="seamless-video-looper.privacy.m015">보고는 동영상 처리와 분리되어 있습니다.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m016">앱은 아래 기록에 Firebase(Play Integrity를 통한 Firebase App Check 포함)를 사용하고, 선택적 스토어 리뷰 메시지에 Google Play 인앱 리뷰를 사용합니다. 원본 및 렌더링된 동영상 파일은 절대 업로드되지 않습니다. 모든 자동 보고서 유형은 설정의 광범위한 카테고리 스위치로 제어되며(기본적으로 켜짐), 사람이 모든 보고서를 읽고 그에 따라 조치합니다.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m017">피드백</h3><p data-i18n="seamless-video-looper.privacy.m018">화면 오른쪽 아래에 있는 피드백 보내기 버튼으로 대화 상자를 열고 Send를 눌렀을 때만 전송됩니다. 기본 앱, 기기, 워크플로, 품질, 식별자 필드는 항상 포함됩니다. “앱 데이터 포함” 아래의 첨부 파일(스크린샷 포함)은 기본적으로 선택되어 있으며 화면에 표시될 경우 사용자의 사진/동영상을 보여줄 수 있습니다. 보내기 전에 펼쳐서 원하지 않는 항목의 선택을 해제하세요.</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m019">충돌 및 종료 보고서</h3><p data-i18n="seamless-video-looper.privacy.m020">충돌 스택 트레이스, 메모리 부족으로 인한 종료, ANR 종료, 예상치 못한 백그라운드 종료는 실패 진단을 돕기 위해 자동으로 전송됩니다. 기본적으로 켜져 있으며, 설정의 광범위한 카테고리 스위치로 제어됩니다.</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m021">하드웨어 테스트 보고서</h3><p data-i18n="seamless-video-looper.privacy.m022">기기 내 하드웨어 테스트에서 가져온 기기 기능, 메모리 확인, 백엔드별 움직임/보간 시간입니다. 동영상이나 프레임은 포함되지 않습니다. 기본적으로 켜져 있으며, 설정의 광범위한 카테고리 스위치로 제어됩니다.</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m023">렌더링 실패 보고서</h3><p data-i18n="seamless-video-looper.privacy.m024">렌더링이 실패하거나, 멈추거나, 이음매 품질 점수가 낮거나, AI 아티팩트의 징후를 보일 때 앱은 기술적 측정값과 실패 단계를 보고합니다. 동영상, 프레임, 스크린샷은 포함되지 않습니다. 기본적으로 켜져 있으며, 설정의 광범위한 카테고리 스위치로 제어됩니다.</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m025">평가 및 공유 결과 기록</h3><p data-i18n="seamless-video-looper.privacy.m026">렌더링을 공유하거나 결과 카드에서 인라인 별점을 누르면, 앱은 클립에 대한 기술 메타데이터, 후보/결과 요약, 다듬기 범위, 프리셋, 선택한 설정, 별점을 전송합니다. 동영상은 첨부되지 않습니다. 설정의 광범위한 카테고리 스위치로 제어됩니다.</p></article>
+        </div>
+        <p class="fine mt-24" data-i18n="seamless-video-looper.privacy.m027">위의 모든 기록에는 앱이 사용자에게 표시하는 언어도 포함됩니다(출시된 26개 언어 중에서). 기기가 표시되는 언어와 다른 언어를 요청한 경우, 예를 들어 아직 지원하지 않는 언어이거나 앱 내 언어 재정의인 경우, 그 정보도 포함됩니다. 이를 통해 번역 노력은 사용자가 있는 곳으로 향하고 언어별 문제를 발견할 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m028">직접 확인해 보세요</span><h2 data-i18n="seamless-video-looper.privacy.m029">보고 화면을 편집 없이 그대로 보여줍니다.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m030">앱에서 바로 가져온 두 화면입니다.</p>
+        </div>
+        <div class="shot-grid pair">
+          <figure class="shot"><img src="/assets/img/looper/send-feedback.png" width="1080" height="2340" loading="lazy" decoding="async" alt="피드백 보내기 대화 상자입니다. 빈 피드백 텍스트 필드와 접힌 앱 데이터 포함 섹션 위에 “Always included: app version, device model”이라는 안내가 있습니다." data-i18n-alt="seamless-video-looper.privacy.a008"><figcaption data-i18n="seamless-video-looper.privacy.m031"><strong>피드백은 검토할 수 있는 상태로 유지됩니다.</strong> 보내기 전에 “앱 데이터 포함”을 펼치세요: 스크린샷과 기타 첨부 파일은 기본적으로 선택되어 있으며 화면에 표시될 경우 사용자의 사진/동영상을 보여줄 수 있습니다.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/hardware-check.png" width="1080" height="2340" loading="lazy" decoding="async" alt="하드웨어 테스트 결과 화면으로, 기기 모델, 성능 등급, 구성 요소별 시간이 표시됩니다." data-i18n-alt="seamless-video-looper.privacy.a009"><figcaption data-i18n="seamless-video-looper.privacy.m032"><strong>하드웨어 테스트 요약 화면.</strong> 기기 등급과 구성 요소별 소요 시간을 보여줍니다. 전체 보고서에는 아래 정책에 나열된 기기 및 빌드 메타데이터도 포함됩니다.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.privacy.m033">식별자와 저장 공간</span>
+        <h2 data-i18n="seamless-video-looper.privacy.m034">식별자 두 개, 무기한 보관, 30일 이내 삭제.</h2>
+        <p class="lede" data-i18n="seamless-video-looper.privacy.m035">Firebase는 익명 앱 식별자(<code>uid</code>)를 생성하며, 이는 Android ID와 함께 관련 보고서를 그룹화하는 데 사용됩니다. 앱에는 광고 SDK나 일반 사용 분석 SDK가 포함되어 있지 않습니다.</p>
+        <p class="muted" data-i18n="seamless-video-looper.privacy.m036">제출된 기록은 Firebase Firestore에, 피드백 스크린샷은 Firebase Storage에 저장됩니다. 삭제 요청을 하지 않는 한 보고서는 무기한 보관되며(서버 측 자동 만료 없음), 사람이 모든 보고서를 읽고 조치합니다. 이메일로 요청하시면 30일 이내에 보고서를 삭제합니다. 기기에서는 로컬 스크린샷 캐시가 30일 후에 만료됩니다.</p>
+        <p class="muted" data-i18n="seamless-video-looper.privacy.m037">Google Play는 Google의 개인정보 처리방침에 따라 설치, 업데이트, 인앱 리뷰 프롬프트, Play Integrity(Firebase App Check에서 사용), 스토어 수준 데이터를 별도로 처리합니다.</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="seamless-video-looper.privacy.m038">사용자의 선택</span>
+          <h2 data-i18n="seamless-video-looper.privacy.m039">보내는 항목을 직접 제어하세요.</h2>
+          <ul class="checklist">
+            <li data-i18n="seamless-video-looper.privacy.m040">모든 자동 보고서 범주(충돌/종료 보고서, 하드웨어 테스트 보고서, 렌더링 실패 보고서, 평점/공유 결과 기록)는 기본적으로 켜져 있으며 설정의 대범주 스위치에서 끌 수 있습니다.</li>
+            <li data-i18n="seamless-video-looper.privacy.m041">피드백을 보내기 전에 “앱 데이터 포함”을 펼쳐 기본으로 선택된 첨부 항목을 확인하고, 스크린샷이나 보내고 싶지 않은 다른 항목의 선택을 해제하세요.</li>
+            <li data-i18n="seamless-video-looper.privacy.m042">개인정보 또는 삭제 요청은 앱 화면 오른쪽 하단의 피드백 보내기 버튼을 사용하거나, 아래의 <a href="#delete">문의 및 삭제 요청</a>을 통해 이메일로 문의하세요.</li>
+          </ul>
+          <p class="mt-28" data-i18n="seamless-video-looper.privacy.m043"><a class="button secondary" href="#policy">개인정보 처리방침 전문 읽기</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel prose narrow" aria-labelledby="policy">
+
+    <h2 id="policy" data-i18n="seamless-video-looper.privacy.m044">개인정보 처리방침</h2>
+    <p class="fine mt-16" data-i18n="seamless-video-looper.privacy.m045">최종 업데이트: 2026-11-24</p>
+    <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m046">기기 내 동영상 처리</h3>
+    <p data-i18n="seamless-video-looper.privacy.m047">Seamless Video Looper는 Android 기기에서 동영상을 분석, 안정화, 블렌딩, 오디오 처리 및 렌더링합니다. 원본 동영상과 렌더링된 동영상은 처리나 보고를 위해 Firebase나 어떤 서버에도 절대 업로드되지 않습니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m048">동영상 접근 및 저장</h3>
+    <p data-i18n="seamless-video-looper.privacy.m049">Android의 시스템 선택기, 파일 열기 동작 또는 공유 동작을 통해 동영상을 선택합니다. 앱은 미디어 라이브러리에 대한 광범위한 읽기 권한이 아니라 선택한 파일에 대한 접근 권한을 받습니다. 완성된 MP4 루프는 한 번의 탭으로 갤러리(<code>Movies/Seamless Video Looper/</code>)에 저장하거나 Android 공유 시트를 통해 공유할 수 있습니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m050">보고서, 시작 서비스 및 기술 기록</h3>
+    <p data-i18n="seamless-video-looper.privacy.m051">앱은 시작 시 Firebase에 연결하지 않습니다. 보고서가 처음 전송되려 할 때 Firebase, Firebase App Check(요청이 정품 앱에서 온 것인지 확인하기 위해 Google Play Integrity 사용), Firebase 익명 인증을 초기화합니다. 처음 실행할 때는 일반적으로 자동 하드웨어 테스트 보고서가 전송될 때 이 과정이 일어납니다. 또한 Google Play 인앱 리뷰를 통합하여 Android가 Google Play에서 앱 평점을 매기도록 안내할 수 있습니다. 앱은 피드백과 기술 보고서에 Firebase Firestore를, 첨부된 피드백 스크린샷에 Firebase Storage를 사용합니다. 모든 자동 및 기술 보고서 유형은 기본적으로 켜져 있으며 설정의 대범주 스위치로 제어됩니다. 사람이 모든 보고서를 읽고 조치합니다.</p>
+    <ul>
+      <li data-i18n="seamless-video-looper.privacy.m052"><strong>피드백:</strong> 화면 오른쪽 하단의 피드백 보내기 버튼으로 대화 상자를 열고 Send를 탭할 때만 전송됩니다. 모든 피드백 보고서에는 항상 메시지, 앱 버전, 기기 모델, 현재 워크플로 단계, 활성 백그라운드 작업 상태, 표시/요청/기본 언어, 테스트 랩 플래그, <code>Android ID</code>, Firebase 익명 <code>uid</code>가 포함됩니다. “앱 데이터 포함”에서는 선택 항목(기기 및 동영상 메타데이터, 설정, 가려진 로그, 스크린샷)이 기본으로 선택되어 있습니다. 기기 및 동영상 메타데이터 항목에는 Android 버전, 하드웨어 등급, 품질 지표, 알고리즘 요약, 메모리 게이트 요약이 포함됩니다. 보내기 전에 펼쳐서 보내지 않을 항목의 선택을 해제할 수 있습니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m053"><strong>피드백 스크린샷:</strong> 스크린샷 옵션은 기본으로 선택되어 있으며 화면에 사진/동영상이 있으면 표시될 수 있습니다 — 포함하지 않으려면 보내기 전에 선택을 해제하세요. 첨부된 스크린샷은 Firebase Storage에 저장됩니다. 기기의 로컬 스크린샷 캐시는 30일 후에 만료됩니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m054"><strong>충돌 및 프로세스 종료 보고서:</strong> 충돌 스택 트레이스, 스레드 이름, 메모리 부족 종료, ANR 종료, 충돌이 아닌 예기치 않은 종료, 메모리 상태, 기기 정보를 포함합니다. 기본적으로 켜져 있으며 설정의 대범주 스위치로 제어됩니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m055"><strong>하드웨어 테스트 보고서:</strong> 기기 내 하드웨어 테스트의 구성 요소 결과, 백엔드 가용성, 소요 시간, 기기 세부 정보, 메모리 검사, 짧은 오류 정보를 포함합니다. 동영상이나 프레임은 포함되지 않습니다. 기본적으로 켜져 있으며 설정의 대범주 스위치로 제어됩니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m056"><strong>렌더링 실패 및 품질 실패 보고서:</strong> 렌더링이 완전히 실패하거나(<code>render_failure</code>) 앱이 진행 정체, 측정된 낮은 이음매 품질, 의심되는 AI 보간 아티팩트를 감지하면(<code>failure</code>), 보고서에는 실패 유형/단계, 소요 시간 및 품질 측정값, 블렌드 방식, 기기 정보가 포함됩니다. 동영상, 프레임, 스크린샷은 포함되지 않습니다. 기본적으로 켜져 있으며 설정의 대범주 스위치로 제어됩니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m057"><strong>평점 및 공유 결과 기록(<code>rating</code>):</strong> 완성된 렌더링을 공유하거나 결과 카드에서 인라인 별점을 탭할 때(공유하지 않고) 제출됩니다. 동영상 크기, 프레임 속도, 길이, 코덱 및 오디오 유무, 컷, 트림 범위, 프리셋 이름, 후보/결과 요약(<code>allResults</code>, <code>allCandidates</code>), 점수, 블렌드 및 오디오 선택, 품질 및 움직임 결과, 처리 시간, 앱 및 기기 정보, 별점이 포함될 수 있습니다. 동영상 파일은 첨부되지 않습니다. 설정의 대범주 스위치로 제어됩니다.</li>
+    </ul>
+    <p data-i18n="seamless-video-looper.privacy.m058">위의 모든 보고서에는 앱이 현재 표시 중인 언어(출시된 26개 언어 중 하나)도 BCP-47 태그(예: <code>en-US</code>)로 포함됩니다. 기기나 앱에서 요청한 언어와 다르면 요청한 언어와 기기의 기본 언어도 함께 포함됩니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m059">식별자 및 계정</h3>
+    <p data-i18n="seamless-video-looper.privacy.m060">사용자가 만든 계정은 필요하지 않습니다. Firebase는 익명 앱 계정 식별자(<code>uid</code>)를 생성합니다. 기록에는 같은 기기의 관련 제출을 그룹화하고 중복을 제거하기 위해 <code>Android ID</code>도 포함됩니다. 이러한 식별자는 광고 ID로 사용되지 않으며 의도적으로 이름이나 이메일과 연결되지 않습니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m061">광고, 분석 및 Google Play 서비스</h3>
+    <p data-i18n="seamless-video-looper.privacy.m062">앱에는 광고 SDK, 일반 사용 분석 SDK, 추적 픽셀이 포함되어 있지 않습니다. Firebase App Check(Play Integrity)와 Google Play 인앱 리뷰는 Google의 개인정보 처리방침에 따라 Google Play 서비스와 통신합니다. Google Play는 Google의 개인정보 처리방침에 따라 스토어 수준의 설치 및 업데이트 데이터도 별도로 처리합니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m063">저장 및 보관</h3>
+    <p data-i18n="seamless-video-looper.privacy.m064">제출된 기록은 Firebase Firestore에, 첨부된 피드백 스크린샷은 Firebase Storage에 저장됩니다. 삭제 요청을 하지 않는 한 보고서는 무기한 보관됩니다(서버 측 자동 만료 없음). 사람이 모든 보고서를 읽고 조치합니다. 기기에서는 로컬 스크린샷 캐시가 30일 후에 만료됩니다.</p>
+
+    <h3 data-i18n="shared.m222">권한</h3>
+    <p data-i18n="seamless-video-looper.privacy.m065">앱은 백그라운드에서 렌더링하고 위에 설명한 보고 기능을 제공하기 위해 포그라운드 서비스, 알림, 네트워크 상태, 인터넷, 깨우기 잠금, 부팅 수신기, Google 서비스 권한을 사용합니다. Android 8.0 및 9(API 26–28)에서는 갤러리에 저장을 탭하여 완성된 MP4 파일을 <code>Movies/Seamless Video Looper/</code>에 쓸 때 <code>WRITE_EXTERNAL_STORAGE</code>가 실제로 사용됩니다. 미디어 선택 자체는 Android의 시스템 선택기를 사용합니다.</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m066">사용자의 제어</h3>
+    <ul>
+      <li data-i18n="seamless-video-looper.privacy.m067">모든 자동 및 기술 보고서 범주(충돌/종료 보고서, 하드웨어 테스트 보고서, 렌더링 실패 보고서, 평점/공유 결과 기록)는 설정의 대범주 스위치로 제어됩니다.</li>
+      <li data-i18n="seamless-video-looper.privacy.m068">피드백을 보내기 전에 “앱 데이터 포함”을 펼쳐 기본으로 선택된 첨부 항목을 확인하고 스크린샷이나 보내고 싶지 않은 다른 항목의 선택을 해제하세요. 스크린샷 옵션은 기본으로 선택되어 있으며 화면에 사진/동영상이 있으면 표시될 수 있습니다.</li>
+    </ul>
+
+    <h3 id="delete" data-i18n="seamless-video-looper.privacy.m069">문의 및 삭제 요청</h3>
+    <p data-i18n="seamless-video-looper.privacy.m070">앱 화면 오른쪽 하단의 피드백 보내기 버튼을 사용하거나, 제출된 데이터에 관한 개인정보 질문 및 요청은 <a href="mailto:scintech.dev@gmail.com">scintech.dev@gmail.com</a>으로 이메일을 보내세요.</p>
+    <p data-i18n="seamless-video-looper.privacy.m071">기기에서 Seamless Video Looper가 수집한 모든 보고서를 삭제하려면, 기록을 찾을 수 있도록 앱을 사용하거나 피드백을 보낸 대략적인 날짜와 기기 모델을 적어 <a href="mailto:scintech.dev@gmail.com?subject=Seamless%20Video%20Looper%20data%20deletion">scintech.dev@gmail.com</a>으로 이메일을 보내세요. 이메일 요청 후 30일 이내에 모든 보고서 유형(피드백, 충돌/종료, 하드웨어 테스트, 렌더링 실패, 평점/공유 결과 기록)에 걸쳐 일치하는 모든 보고서와 첨부된 스크린샷을 삭제합니다.</p>
+
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m223">SciNTech</p>
+          <p class="fine" data-i18n="shared.m224">과학을 바탕으로 만들어져 오프라인으로 작동하고, 부족한 부분을 솔직하게 말하는 유용한 Android 도구입니다.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m225">앱</p>
+          <a href="/ko-KR/watermark-remover/" data-i18n="shared.m226">Watermark Remover</a>
+          <a href="/ko-KR/seamless-video-looper/" data-i18n="shared.m227">Seamless Video Looper</a>
+          <a href="/ko-KR/pic2ink/" data-i18n="shared.m228">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m229">SciNTech</p>
+          <a href="/ko-KR/about/" data-i18n="shared.m230">소개 및 가치</a>
+          <a href="/ko-KR/changelog/" data-i18n="shared.m231">변경 내역</a>
+          <a href="/ko-KR/compatibility/" data-i18n="shared.m232">호환성</a>
+          <a href="/ko-KR/privacy/" data-i18n="shared.m233">개인정보</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m234">Google Play의 모든 SciNTech 앱 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m235">질문과 보고서는 앱 화면 오른쪽 하단의 피드백 보내기 버튼을 통해 전달됩니다. 이 사이트는 쿠키를 설정하지 않으며 분석 도구를 불러오지 않습니다.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "구분선 위치: 왼쪽은 입력, 오른쪽은 복원된 결과", "shared.cmp.zoom": "100%로 확대", "shared.ex.clean": "깨끗한 이미지", "shared.ex.clean_picture": "깨끗한 {which} 사진", "shared.ex.closer": "실제 사진에 더 가까움", "shared.ex.declined_badge": "거부됨 — 두 사진 모두 변경되지 않았습니다.", "shared.ex.further": "실제 사진에서 더 멀어짐", "shared.ex.heat_map": "히트맵", "shared.ex.heat_picture": "히트맵, {which} 사진", "shared.ex.input": "입력", "shared.ex.marked_picture": "표시된 {which} 사진", "shared.ex.output": "출력", "shared.ex.picture": "사진", "shared.ex.repeating_mark": "반복 마크", "shared.ex.restored": "복원됨", "shared.ex.restored_picture": "복원된 {which} 사진", "shared.ex.route.file": "워터마크 파일", "shared.ex.route.saved": "저장된 마크(사진 8장에서 학습)", "shared.ex.route.two": "사진 두 장", "shared.ex.show": "표시", "shared.ex.single_mark": "단일 마크", "shared.ex.synthetic_method": "합성. 방법: {method}.", "shared.ex.watermark_file_alt": "체커보드 위에 표시된 워터마크 파일"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

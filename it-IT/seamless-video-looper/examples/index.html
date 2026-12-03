@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="it-IT" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.examples.m001">Dentro Seamless Video Looper — Flusso di lavoro dell'app Android</title>
+  <meta name="description" content="Schermate di Seamless Video Looper: selezione di una clip, confronto dei punti di loop candidati, modellazione della giunzione, controllo del telefono e rendering di un MP4." data-i18n-content="seamless-video-looper.examples.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Dentro Seamless Video Looper — Flusso di lavoro dell&#x27;app Android" data-i18n-content="seamless-video-looper.examples.a002">
+  <meta property="og:description" content="Schermate di Seamless Video Looper: selezione di una clip, confronto dei punti di loop candidati, modellazione della giunzione, controllo del telefono e rendering di un MP4." data-i18n-content="seamless-video-looper.examples.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: trasforma una clip in un loop in avanti senza stacchi, offline su Android." data-i18n-content="seamless-video-looper.examples.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.examples.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/examples/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/examples/",
+      "name": "Inside Seamless Video Looper — Android App Workflow",
+      "description": "Schermate di Seamless Video Looper: selezione di una clip, confronto dei punti di loop candidati, modellazione della giunzione, controllo del telefono e rendering di un MP4.",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Examples",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/examples/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m187">Vai al contenuto</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Principale" data-i18n-aria-label="seamless-video-looper.examples.a005">
+      <a class="brand" href="/it-IT/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m188">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m189"><a class="nav-app" data-app-link="wmr" href="/it-IT/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/it-IT/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/it-IT/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/it-IT/about/">Chi siamo</a> <a href="/it-IT/changelog/">Changelog</a> <a href="/it-IT/compatibility/">Compatibilità</a> <a href="/it-IT/privacy/">Privacy</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m190">Tema scuro</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="it-IT" dir="ltr">Italiano</span></summary><ul><li><a href="/seamless-video-looper/examples/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/examples/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/examples/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/examples/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/examples/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/examples/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/examples/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/examples/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/examples/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/examples/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/examples/" lang="it-IT" hreflang="it" data-lang-link="it-IT" aria-current="true">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/examples/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/examples/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/examples/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/examples/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/examples/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/examples/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/examples/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/examples/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/examples/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/examples/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/examples/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/examples/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/examples/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/examples/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/examples/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.examples.a006">
+    <div class="wrap" data-i18n="shared.m191"><a href="/it-IT/seamless-video-looper/">Home</a> <a href="/it-IT/seamless-video-looper/how-it-works/">Come funziona</a> <a href="/it-IT/seamless-video-looper/examples/" aria-current="page">Esempi</a> <a href="/it-IT/seamless-video-looper/compatibility/">Compatibilità</a> <a href="/it-IT/seamless-video-looper/privacy/">Privacy</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Disponibile su Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Percorso di navigazione" data-i18n-aria-label="seamless-video-looper.examples.a007"><ol><li data-i18n="shared.m192"><a href="/it-IT/">SciNTech</a></li><li data-i18n="shared.m193"><a href="/it-IT/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m194">Esempi</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m195">Uno sguardo più da vicino</span>
+        <h1 data-i18n="shared.m196">Da una clip a un momento continuo.</h1>
+        <p class="lede" data-i18n="shared.m197">Schermate reali dell'app attuale: il flusso in due passaggi della Modalità semplice, i controlli di taglio, giunzione e rendering della Modalità avanzata, il report del Test hardware e un video affiancato di una ripetizione grezza a confronto con l'esportazione senza stacchi dell'app.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m002">Modalità semplice</span><h2 data-i18n="seamless-video-looper.examples.m003">Scegli una clip. Ottieni un loop con punteggio.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m004">La Modalità semplice cerca e renderizza automaticamente le opzioni di loop con punteggio. La sua schermata dei risultati valuta il loop migliore — qui, qualità del loop Buona all'87 %, reso fluido dall'IA — e offre «Salva nella galleria» e Share, con una valutazione a stelle per il risultato.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-entry.webp" width="540" height="1200" alt="Schermata iniziale della Modalità semplice: ‘Select a video to create a seamless loop’ con un pulsante Select Video." decoding="async" data-i18n-alt="seamless-video-looper.examples.a008"><figcaption data-i18n="seamless-video-looper.examples.m005"><strong>Seleziona un video.</strong> La Modalità semplice parte da una singola scelta — nessuna impostazione da configurare prima.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-results.webp" width="540" height="1200" alt="Schermata dei risultati della Modalità semplice: un loop ‘Best overall’ con qualità del loop Buona, 87 %, 5,0 secondi e reso fluido dall&#x27;IA, con una riga di valutazione a stelle e i pulsanti «Salva nella galleria» e Share." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a009"><figcaption data-i18n="seamless-video-looper.examples.m006"><strong>Salva il loop migliore.</strong> Il risultato migliore ha un punteggio ed è pronto da salvare nella tua galleria o da condividere, e puoi valutarlo con la riga di stelle.</figcaption></figure>
+        </div>
+        <figure class="loop-demo">
+          <video autoplay loop muted playsinline preload="metadata" width="640" height="320" poster="/assets/img/looper/loop-demo-2-compare-poster.jpg" aria-label="Video affiancati: a sinistra, la clip sorgente semplicemente ripetuta, con un taglio netto alla giunzione; a destra, il loop senza stacchi che l&#x27;app ha esportato dalla stessa clip." data-i18n-aria-label="seamless-video-looper.examples.a010">
+            <source src="/assets/img/looper/loop-demo-2-compare.webm" type="video/webm">
+            <source src="/assets/img/looper/loop-demo-2-compare.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="seamless-video-looper.examples.m007"><strong>Ripetizione grezza vs. loop senza stacchi.</strong> A sinistra: la clip sorgente semplicemente ripetuta — nota il taglio netto alla giunzione. A destra: il loop che l'app ha esportato dalla stessa clip. Entrambe le metà sono riprese reali: la sorgente e l'output renderizzato dall'app stessa.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m008">Controlli avanzati</span><h2 data-i18n="seamless-video-looper.examples.m009">Modella la giunzione da te.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m010">La Modalità avanzata espone l'intero flusso di lavoro: scegli una clip e un preset, cerca i punti di loop, confronta i candidati con punteggio o imposta un taglio personalizzato, scegli tra cinque metodi di giunzione e le opzioni di stabilizzazione, poi renderizza.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-entry.webp" width="540" height="1200" alt="Schermata iniziale della Modalità avanzata che mostra la scheda dei metadati della clip selezionata — 5,0 secondi, 1280 per 1280, 24 fotogrammi al secondo — con un menu a tendina Preset e i pulsanti Change Video e Next." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a011"><figcaption data-i18n="seamless-video-looper.examples.m011"><strong>Scegli una clip.</strong> Controlla durata, risoluzione e frequenza dei fotogrammi e scegli un preset prima di iniziare.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-cut.webp" width="540" height="1200" alt="Impostazioni di ricerca dei punti di loop della Modalità avanzata: Search Mode impostato su At Edges, un selettore della metrica di qualità, un controllo Start window e un pulsante Start Search." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a012"><figcaption data-i18n="seamless-video-looper.examples.m012"><strong>Imposta la ricerca.</strong> Scegli dove e come l'app cerca i punti di loop.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-candidates.webp" width="540" height="1200" alt="Punti di loop candidati della Modalità avanzata: ‘3 candidates found’, ciascuno con un punteggio di continuità e intervalli di fotogrammi A/B, più un&#x27;opzione Custom cut." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a013"><figcaption data-i18n="seamless-video-looper.examples.m013"><strong>Confronta i candidati.</strong> Guarda l'anteprima dei tagli con punteggio o definisci un taglio personalizzato tuo.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-synthesis.webp" width="540" height="1200" alt="Impostazioni di Sintesi della Modalità avanzata: metodo di fusione impostato su Interpolazione IA, Blend Frames 14 e opzioni di stabilizzazione della giunzione per modalità, bordi e tracciamento del movimento." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a014"><figcaption data-i18n="seamless-video-looper.examples.m014"><strong>Fondi e allinea.</strong> Regola metodo e fotogrammi di fusione e come viene stabilizzata la giunzione.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-render.webp" width="540" height="1200" alt="Schermata di rendering completato della Modalità avanzata, scorsa fino alle sue azioni: Share, «Salva nella galleria», New Loop e Save as Preset, con una riga di valutazione a stelle." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a015"><figcaption data-i18n="seamless-video-looper.examples.m015"><strong>Guarda il risultato.</strong> Ispeziona il loop finito, poi salvalo nella tua galleria, condividilo o memorizza le impostazioni come preset.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m016">Test hardware</span><h2 data-i18n="seamless-video-looper.examples.m017">Adatta il lavoro al dispositivo.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m018">Il Test hardware assegna un punteggio al dispositivo ed elenca quali backend di movimento e interpolazione funzionano su di esso, così l'app può scegliere impostazioni che l'hardware può davvero eseguire.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test.webp" width="540" height="1200" alt="Schermata dei risultati del Test hardware dalla versione 1.10.0 dell&#x27;app (build 35): Livello di prestazioni Amber, Punteggio 75 su 100, con tempi di ridimensionamento, decodifica e codifica. Il modello di dispositivo mostrato è sdk_gphone64_x86_64, un emulatore Android." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a016"><figcaption data-i18n="seamless-video-looper.examples.m019"><strong>Il riepilogo.</strong> Un livello di prestazioni e un punteggio, con i tempi per componente.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test-backends.webp" width="540" height="1200" alt="Schermata del Test hardware scorsa fino alla tabella ML Backends: righe RIFE e NeuFlow con voci ncnn GPU, NNAPI, ORT CPU e MNN CPU, tempi di inizializzazione e inferenza e indicatori Skipped." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a017"><figcaption data-i18n="seamless-video-looper.examples.m020"><strong>I backend.</strong> Quali backend di interpolazione si sono inizializzati, quanto velocemente funzionano e quali sono stati saltati.</figcaption></figure>
+        </div>
+        <p class="section-intro mt-24" data-i18n="seamless-video-looper.examples.m021">Queste due schermate provengono da un emulatore Android — il report indica il modello dell'emulatore, sdk_gphone64_x86_64 — quindi leggile come illustrazioni della schermata. Sul tuo telefono, lo stesso report indica il tuo dispositivo.</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m022">Guida alle riprese</span><h2 data-i18n="seamless-video-looper.examples.m023">Parti da dove il movimento può continuare.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m024">Un buon loop è già latente nella scena. L'app ti aiuta a trovarlo e completarlo.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m025">Buon punto di partenza</span><h3 data-i18n="seamless-video-looper.examples.m026">Acqua, fuoco, nuvole, fogliame</h3><p data-i18n="seamless-video-looper.examples.m027">Il movimento organico continuo dà alla giunzione lo spazio per sparire.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m028">Prova qualche taglio</span><h3 data-i18n="seamless-video-looper.examples.m029">Deriva e zoom lento</h3><p data-i18n="seamless-video-looper.examples.m030">L'allineamento può aiutare quando la camera si muove dolcemente nella ripresa.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m031">Più difficile</span><h3 data-i18n="seamless-video-looper.examples.m032">Attraversamenti e occlusione</h3><p data-i18n="seamless-video-looper.examples.m033">Una persona o un oggetto che attraversa la giunzione può raddoppiarsi, piegarsi o rivelare la transizione.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.examples.m034">Un ritmo utile</span>
+        <h2 data-i18n="seamless-video-looper.examples.m035">Guarda l'anteprima di più di una risposta.</h2>
+        <p class="lede" data-i18n="seamless-video-looper.examples.m036">Un punteggio alto è un buon punto di partenza, ma il loop giusto dipende dalla scena. Osserva il movimento, ascolta il suono e scegli il candidato che sembra naturale.</p>
+        <p class="mt-24" data-i18n="seamless-video-looper.examples.m037"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Scaricala su Google Play <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m198">SciNTech</p>
+          <p class="fine" data-i18n="shared.m199">Strumenti Android utili, basati sulla scienza, che funzionano offline — e dicono chiaramente dove non arrivano.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m200">App</p>
+          <a href="/it-IT/watermark-remover/" data-i18n="shared.m201">Watermark Remover</a>
+          <a href="/it-IT/seamless-video-looper/" data-i18n="shared.m202">Seamless Video Looper</a>
+          <a href="/it-IT/pic2ink/" data-i18n="shared.m203">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m204">SciNTech</p>
+          <a href="/it-IT/about/" data-i18n="shared.m205">Chi siamo e valori</a>
+          <a href="/it-IT/changelog/" data-i18n="shared.m206">Changelog</a>
+          <a href="/it-IT/compatibility/" data-i18n="shared.m207">Compatibilità</a>
+          <a href="/it-IT/privacy/" data-i18n="shared.m208">Privacy</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m209">Tutte le app SciNTech su Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m210">Domande e segnalazioni passano dal pulsante Send Feedback dell'app, in basso a destra sullo schermo. Questo sito non imposta cookie e non carica strumenti di analisi.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Posizione del divisore: input a sinistra, versione ripristinata a destra", "shared.cmp.zoom": "Zoom al 100 %", "shared.ex.clean": "Pulita", "shared.ex.clean_picture": "Foto {which} senza filigrana", "shared.ex.closer": "Risultato più vicino agli originali senza filigrana", "shared.ex.declined_badge": "Rifiutato — entrambe le foto sono rimaste invariate.", "shared.ex.further": "Risultato più lontano dagli originali senza filigrana", "shared.ex.heat_map": "Mappa di calore", "shared.ex.heat_picture": "Mappa di calore, foto {which}", "shared.ex.input": "Input", "shared.ex.marked_picture": "Foto {which} con filigrana", "shared.ex.output": "Output", "shared.ex.picture": "Foto", "shared.ex.repeating_mark": "Segno ripetuto", "shared.ex.restored": "Ripristinata", "shared.ex.restored_picture": "Foto {which} ripristinata", "shared.ex.route.file": "file della filigrana", "shared.ex.route.saved": "segno salvato (appreso da 8 foto)", "shared.ex.route.two": "due foto", "shared.ex.show": "Mostra", "shared.ex.single_mark": "Segno singolo", "shared.ex.synthetic_method": "Sintetica. Metodo: {method}.", "shared.ex.watermark_file_alt": "Il file della filigrana, mostrato su una scacchiera"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.privacy.m001">Seamless Video Looper آپ کی ویڈیوز اور ڈیٹا کو کیسے ہینڈل کرتی ہے</title>
+  <meta name="description" content="Seamless Video Looper ویڈیوز کو مقامی طور پر کیسے پروسیس کرتا ہے اور فیڈ بیک، کریش، ہارڈویئر ٹیسٹ، ناکامی، ریٹنگ ریکارڈز، اور اجازتوں کو کیسے سنبھالتا ہے۔" data-i18n-content="seamless-video-looper.privacy.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ur/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/privacy/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Seamless Video Looper آپ کی ویڈیوز اور ڈیٹا کو کیسے ہینڈل کرتی ہے" data-i18n-content="seamless-video-looper.privacy.a002">
+  <meta property="og:description" content="Seamless Video Looper ویڈیوز کو مقامی طور پر کیسے پروسیس کرتا ہے اور فیڈ بیک، کریش، ہارڈویئر ٹیسٹ، ناکامی، ریٹنگ ریکارڈز، اور اجازتوں کو کیسے سنبھالتا ہے۔" data-i18n-content="seamless-video-looper.privacy.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ur/seamless-video-looper/privacy/">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: ایک کلپ کو بے درز فارورڈ لوپ میں بدلیں، Android پر آف لائن۔" data-i18n-content="seamless-video-looper.privacy.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.privacy.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/privacy/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/privacy/",
+      "name": "How Seamless Video Looper Handles Your Videos and Data",
+      "description": "Seamless Video Looper ویڈیوز کو مقامی طور پر کیسے پروسیس کرتا ہے اور فیڈ بیک، کریش، ہارڈویئر ٹیسٹ، ناکامی، ریٹنگ ریکارڈز، اور اجازتوں کو کیسے سنبھالتا ہے۔",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Privacy",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/privacy/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m211">مواد پر جائیں</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="بنیادی" data-i18n-aria-label="seamless-video-looper.privacy.a005">
+      <a class="brand" href="/ur/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m212">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m213"><a class="nav-app" data-app-link="wmr" href="/ur/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ur/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ur/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ur/about/">ہمارے بارے میں</a> <a href="/ur/changelog/">چینج لاگ</a> <a href="/ur/compatibility/">مطابقت</a> <a href="/ur/privacy/">پرائیویسی</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m214">ڈارک تھیم</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ur" dir="rtl">اردو</span></summary><ul><li><a href="/seamless-video-looper/privacy/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/privacy/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/privacy/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/privacy/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/privacy/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/privacy/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/privacy/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/privacy/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/privacy/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/privacy/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/privacy/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/privacy/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/privacy/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/privacy/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/privacy/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/privacy/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/privacy/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/privacy/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/seamless-video-looper/privacy/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/privacy/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/privacy/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/privacy/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/privacy/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/privacy/" lang="ur" hreflang="ur" data-lang-link="ur" aria-current="true">اردو</a></li><li><a href="/vi/seamless-video-looper/privacy/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/privacy/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.privacy.a006">
+    <div class="wrap" data-i18n="shared.m215"><a href="/ur/seamless-video-looper/">ہوم</a> <a href="/ur/seamless-video-looper/how-it-works/">یہ کیسے کام کرتا ہے</a> <a href="/ur/seamless-video-looper/examples/">مثالیں</a> <a href="/ur/seamless-video-looper/compatibility/">مطابقت</a> <a href="/ur/seamless-video-looper/privacy/" aria-current="page">رازداری</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play پر حاصل کریں <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="بریڈ کرمب" data-i18n-aria-label="seamless-video-looper.privacy.a007"><ol><li data-i18n="shared.m216"><a href="/ur/">SciNTech</a></li><li data-i18n="shared.m217"><a href="/ur/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m218">رازداری</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m219">رازداری ایک نظر میں</span>
+        <h1 data-i18n="shared.m220">آپ کی ویڈیو فائلیں آپ کے فون پر ہی رہتی ہیں۔</h1>
+        <p class="lede" data-i18n="shared.m221">لوپ تلاش، اسٹیبلائزیشن، بلینڈنگ، آڈیو پروسیسنگ، اور رینڈرنگ سب آلے پر ہوتی ہے۔ ویڈیو فائلیں پروسیسنگ کے لیے کبھی اپ لوڈ نہیں ہوتیں۔</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m002">مقامی میڈیا</span><h2 data-i18n="seamless-video-looper.privacy.m003">کام وہیں ہوتا ہے جہاں ویڈیو رہتی ہے۔</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m004">ایپ صرف وہ کلپ کھولتی ہے جسے آپ Android کے پکر، اوپن فائل، یا شیئر فلو کے ذریعے منتخب کرتے ہیں۔ عارضی پروسیسنگ فائلیں اور مکمل رینڈر آلے پر رہتے ہیں۔</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m005">منتخب کریں</span><h3 data-i18n="seamless-video-looper.privacy.m006">آپ کلپ منتخب کرتے ہیں</h3><p data-i18n="seamless-video-looper.privacy.m007">ایپ آپ کی فوٹو اور ویڈیو لائبریری تک وسیع پڑھنے کی رسائی کی درخواست نہیں کرتی۔</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m008">پروسیس کریں</span><h3 data-i18n="seamless-video-looper.privacy.m009">فریمز مقامی رہتے ہیں</h3><p data-i18n="seamless-video-looper.privacy.m010">تجزیہ، موشن پروسیسنگ، بلینڈنگ، آڈیو کام اور انکوڈنگ فون پر چلتی ہیں۔</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.privacy.m011">محفوظ کریں یا شیئر کریں</span><h3 data-i18n="seamless-video-looper.privacy.m012">آپ منزل منتخب کرتے ہیں</h3><p data-i18n="seamless-video-looper.privacy.m013">ایک ٹیپ سے مکمل MP4 کو براہ راست اپنی گیلری (<code>Movies/Seamless Video Looper/</code>) میں محفوظ کریں، یا اسے Android کی شیئر شیٹ پر بھیجیں۔</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m014">نیٹ ورک کا استعمال</span><h2 data-i18n="seamless-video-looper.privacy.m015">رپورٹنگ ویڈیو پروسیسنگ سے الگ ہے۔</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m016">ایپ نیچے دیے گئے ریکارڈز کے لیے Firebase (Play Integrity کے ذریعے Firebase App Check کے ساتھ) اور اختیاری اسٹور ریویو پرامپٹس کے لیے Google Play In-App Review استعمال کرتی ہے۔ سورس اور رینڈر شدہ ویڈیو فائلز کبھی اپ لوڈ نہیں ہوتیں۔ ہر خودکار رپورٹ قسم سیٹنگز میں وسیع زمرے کے سوئچز کے تحت گیٹ شدہ ہے (بطور ڈیفالٹ آن)، اور ایک انسان ہر رپورٹ پڑھتا ہے اور اس پر عمل کرتا ہے۔</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m017">فیڈ بیک</h3><p data-i18n="seamless-video-looper.privacy.m018">صرف اس وقت بھیجا جاتا ہے جب آپ اسکرین کے نیچے دائیں جانب Send Feedback بٹن سے Send پر ٹیپ کریں۔ بنیادی ایپ، ڈیوائس، ورک فلو، معیار اور شناخت کنندہ فیلڈز ہمیشہ شامل ہوتے ہیں۔ “Include app data” کے تحت منسلکات (بشمول اسکرین شاٹ) بطور ڈیفالٹ نشان زد ہوتے ہیں اور اگر اسکرین پر ہوں تو آپ کی تصویر/ویڈیو دکھا سکتے ہیں — بھیجنے سے پہلے پھیلائیں اور کسی بھی آئٹم سے نشان ہٹا دیں۔</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m019">کریش اور ایگزٹ رپورٹس</h3><p data-i18n="seamless-video-looper.privacy.m020">کریش اسٹیک ٹریسز، میموری ختم ہونے پر کلز، ANR ایگزٹس، اور غیر متوقع بیک گراؤنڈ ایگزٹس ناکامیوں کی تشخیص میں مدد کے لیے خودکار طور پر بھیجے جاتے ہیں۔ بطور ڈیفالٹ آن؛ سیٹنگز میں وسیع زمرہ سوئچز کے تحت گیٹ شدہ۔</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m021">ہارڈویئر ٹیسٹ رپورٹس</h3><p data-i18n="seamless-video-looper.privacy.m022">آلے پر موجود ہارڈویئر ٹیسٹ سے ڈیوائس صلاحیتیں، میموری جانچیں، اور فی بیک اینڈ موشن/انٹرپولیشن اوقات۔ کوئی ویڈیو یا فریمز نہیں۔ ڈیفالٹ طور پر آن؛ سیٹنگز میں وسیع زمرے کے سوئچز کے تحت بند۔</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m023">رینڈر ناکامی رپورٹس</h3><p data-i18n="seamless-video-looper.privacy.m024">جب کوئی رینڈر ناکام ہوتا ہے، رکتا ہے، جوڑ کے معیار پر کم اسکور کرتا ہے، یا AI آرٹیفیکٹس کے آثار دکھاتا ہے، تو ایپ تکنیکی پیمائشیں اور ناکامی کا مرحلہ رپورٹ کرتی ہے۔ کوئی ویڈیو، فریمز، یا اسکرین شاٹس نہیں۔ بطور ڈیفالٹ آن؛ سیٹنگز میں وسیع زمرہ سوئچز کے تحت۔</p></article>
+          <article class="card"><h3 data-i18n="seamless-video-looper.privacy.m025">ریٹنگ اور شیئر شدہ نتیجے کے ریکارڈز</h3><p data-i18n="seamless-video-looper.privacy.m026">جب آپ کوئی رینڈر شیئر کرتے ہیں یا نتیجے کے کارڈ پر ان لائن ستارہ ریٹنگ ٹیپ کرتے ہیں، تو ایپ کلپ کے بارے میں تکنیکی میٹا ڈیٹا، ممکنہ لوپ/نتیجے کے خلاصے، ٹرم رینج، پری سیٹ، منتخب سیٹنگز، اور کوئی بھی ستارہ ریٹنگ بھیجتی ہے۔ کوئی ویڈیو منسلک نہیں ہوتی۔ سیٹنگز میں وسیع زمرے کے سوئچز کے تحت ہے۔</p></article>
+        </div>
+        <p class="fine mt-24" data-i18n="seamless-video-looper.privacy.m027">اوپر کا ہر ریکارڈ اس زبان کو بھی شامل کرتا ہے جو ایپ آپ کو دکھا رہی ہے (اس کی 26 جاری کردہ زبانوں میں سے)۔ اگر آپ کے آلے نے دکھائی جانے والی زبان سے مختلف زبان مانگی ہو — مثال کے طور پر، ایسی زبان جس کی ہم ابھی حمایت نہیں کرتے، یا ایپ کے اندر زبان کی اوور رائیڈ — تو وہ بھی شامل ہوتی ہے، تاکہ ترجمے کی کوشش وہاں جائے جہاں صارفین ہیں اور زبان سے متعلق مسائل پکڑے جائیں۔</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.privacy.m028">خود دیکھیں</span><h2 data-i18n="seamless-video-looper.privacy.m029">رپورٹنگ اسکرینز، بغیر ترمیم کے۔</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.privacy.m030">سیدھی ایپ سے دو اسکرینز۔</p>
+        </div>
+        <div class="shot-grid pair">
+          <figure class="shot"><img src="/assets/img/looper/send-feedback.png" width="1080" height="2340" loading="lazy" decoding="async" alt="Send Feedback ڈائیلاگ، ایک خالی فیڈ بیک ٹیکسٹ فیلڈ اور ایک منہدم Include app data سیکشن کے اوپر ‘Always included: app version, device model’ نوٹس کے ساتھ۔" data-i18n-alt="seamless-video-looper.privacy.a008"><figcaption data-i18n="seamless-video-looper.privacy.m031"><strong>فیڈ بیک قابل جائزہ رہتی ہے۔</strong> بھیجنے سے پہلے “Include app data” کو پھیلائیں: اسکرین شاٹ اور دیگر منسلکات بطور ڈیفالٹ ٹک ہوتے ہیں اور اگر اسکرین پر ہو تو آپ کی تصویر/ویڈیو دکھا سکتے ہیں۔</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/hardware-check.png" width="1080" height="2340" loading="lazy" decoding="async" alt="ہارڈویئر ٹیسٹ کے نتائج کی اسکرین، جس میں ڈیوائس ماڈل، کارکردگی کا درجہ، اور فی جزو اوقات دکھائے گئے ہیں۔" data-i18n-alt="seamless-video-looper.privacy.a009"><figcaption data-i18n="seamless-video-looper.privacy.m032"><strong>ہارڈویئر ٹیسٹ خلاصہ اسکرین۔</strong> ڈیوائس درجہ اور ہر جزو کے اوقات دکھاتی ہے؛ مکمل رپورٹ میں نیچے پالیسی میں درج ڈیوائس اور بلڈ میٹا ڈیٹا بھی ہوتا ہے۔</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.privacy.m033">شناخت کنندگان اور اسٹوریج</span>
+        <h2 data-i18n="seamless-video-looper.privacy.m034">دو شناخت کنندگان، غیر معینہ مدت تک برقرار رکھنا، 30 دن میں حذف۔</h2>
+        <p class="lede" data-i18n="seamless-video-looper.privacy.m035">Firebase ایک گمنام ایپ شناخت کنندہ (<code>uid</code>) بناتا ہے، جو Android ID کے ساتھ متعلقہ رپورٹس کو گروپ کرنے کے لیے استعمال ہوتا ہے۔ ایپ میں کوئی اشتہاری یا عمومی استعمال اینالیٹکس SDK نہیں ہے۔</p>
+        <p class="muted" data-i18n="seamless-video-looper.privacy.m036">جمع کرائے گئے ریکارڈز Firebase Firestore میں اور فیڈ بیک اسکرین شاٹس Firebase Storage میں محفوظ ہوتے ہیں۔ رپورٹس غیر معینہ مدت تک رکھی جاتی ہیں (کوئی خودکار سرور سائیڈ میعاد ختم نہیں) جب تک آپ حذف کرنے کی درخواست نہ کریں، اور ایک انسان ہر رپورٹ پڑھتا ہے اور اس پر عمل کرتا ہے۔ ہم آپ کی رپورٹس ای میل درخواست کے 30 دن کے اندر حذف کر دیتے ہیں۔ آپ کے آلے پر، مقامی اسکرین شاٹ کیش 30 دن بعد ختم ہو جاتا ہے۔</p>
+        <p class="muted" data-i18n="seamless-video-looper.privacy.m037">Google Play الگ سے انسٹالیشن، اپڈیٹس، In-App Review پرامپٹس، Play Integrity (Firebase App Check استعمال کرتا ہے)، اور اسٹور سطح کے ڈیٹا کو Google کی پرائیویسی پالیسیوں کے تحت سنبھالتا ہے۔</p>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="seamless-video-looper.privacy.m038">آپ کے انتخاب</span>
+          <h2 data-i18n="seamless-video-looper.privacy.m039">کنٹرول کریں کہ آپ کیا بھیجتے ہیں۔</h2>
+          <ul class="checklist">
+            <li data-i18n="seamless-video-looper.privacy.m040">ہر خودکار رپورٹ زمرہ (کریش/ایگزٹ رپورٹس، ہارڈویئر ٹیسٹ رپورٹس، رینڈر ناکامی رپورٹس، اور درجہ بندی/مشترکہ نتیجہ ریکارڈز) بطور ڈیفالٹ آن شروع ہوتا ہے اور سیٹنگز میں وسیع زمرے کے سوئچز کے تحت بند کیا جا سکتا ہے۔</li>
+            <li data-i18n="seamless-video-looper.privacy.m041">فیڈ بیک بھیجنے سے پہلے، ”Include app data“ کو پھیلائیں تاکہ ڈیفالٹ طور پر ٹک شدہ منسلکات کا جائزہ لیں اور اسکرین شاٹ یا کوئی اور آئٹم جسے آپ بھیجنا نہیں چاہتے اس کا ٹک ہٹا دیں۔</li>
+            <li data-i18n="seamless-video-looper.privacy.m042">پرائیویسی یا حذف کی درخواستوں کے لیے ایپ کا Send Feedback بٹن اسکرین کے نیچے دائیں طرف استعمال کریں، یا نیچے <a href="#delete">رابطہ اور حذف کی درخواستیں</a> کے ذریعے ہمیں ای میل کریں۔</li>
+          </ul>
+          <p class="mt-28" data-i18n="seamless-video-looper.privacy.m043"><a class="button secondary" href="#policy">مکمل پرائیویسی پالیسی پڑھیں</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel prose narrow" aria-labelledby="policy">
+
+    <h2 id="policy" data-i18n="seamless-video-looper.privacy.m044">پرائیویسی پالیسی</h2>
+    <p class="fine mt-16" data-i18n="seamless-video-looper.privacy.m045">آخری اپ ڈیٹ: 2026-11-24</p>
+    <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m046">آلے پر ویڈیو پروسیسنگ</h3>
+    <p data-i18n="seamless-video-looper.privacy.m047">Seamless Video Looper آپ کے Android آلے پر ویڈیوز کا تجزیہ کرتی ہے، انہیں مستحکم کرتی ہے، بلینڈ کرتی ہے، آڈیو پروسیس کرتی ہے، اور رینڈر کرتی ہے۔ ماخذ ویڈیوز اور رینڈر شدہ ویڈیوز پروسیسنگ یا رپورٹنگ کے لیے کبھی Firebase یا کسی سرور پر اپ لوڈ نہیں ہوتیں۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m048">ویڈیو رسائی اور محفوظ کرنا</h3>
+    <p data-i18n="seamless-video-looper.privacy.m049">آپ Android کے سسٹم پکر، اوپن فائل ایکشن، یا شیئر ایکشن کے ذریعے ویڈیو منتخب کرتے ہیں۔ ایپ کو آپ کی میڈیا لائبریری تک وسیع پڑھنے کی رسائی کے بجائے اس منتخب فائل تک رسائی ملتی ہے۔ تیار MP4 لوپس ایک ٹیپ سے آپ کی گیلری (<code>Movies/Seamless Video Looper/</code>) میں محفوظ کیے جا سکتے ہیں یا Android کی شیئر شیٹ کے ذریعے شیئر کیے جا سکتے ہیں۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m050">رپورٹس، اسٹارٹ اپ سروسز، اور تکنیکی ریکارڈز</h3>
+    <p data-i18n="seamless-video-looper.privacy.m051">ایپ شروع ہونے پر Firebase سے رابطہ نہیں کرتی۔ پہلی بار جب کوئی رپورٹ بھیجی جانے والی ہو، تو یہ Firebase، Firebase App Check (Google Play Integrity استعمال کر کے یہ تصدیق کرنے کے لیے کہ درخواستیں اصل ایپ سے آتی ہیں)، اور Firebase Anonymous Authentication کو شروع کرتی ہے۔ پہلی لانچ پر یہ عام طور پر اس وقت ہوتا ہے جب خودکار ہارڈویئر ٹیسٹ رپورٹ بھیجی جاتی ہے۔ ایپ Google Play In-App Review بھی مربوط کرتی ہے تاکہ Android آپ کو Google Play پر ایپ کی درجہ بندی کرنے کا پرامپٹ دے سکے۔ ایپ فیڈ بیک اور تکنیکی رپورٹس کے لیے Firebase Firestore، اور منسلک فیڈ بیک اسکرین شاٹس کے لیے Firebase Storage استعمال کرتی ہے۔ ہر خودکار اور تکنیکی رپورٹ قسم بطور ڈیفالٹ آن ہے اور سیٹنگز میں وسیع زمرے کے سوئچز کے تحت گیٹ شدہ ہے۔ ایک انسان ہر رپورٹ پڑھتا ہے اور اس پر عمل کرتا ہے۔</p>
+    <ul>
+      <li data-i18n="seamless-video-looper.privacy.m052"><strong>فیڈ بیک:</strong> صرف تب بھیجا جاتا ہے جب آپ اسکرین کے نیچے دائیں جانب Send Feedback بٹن سے Send پر ٹیپ کریں۔ ہر فیڈ بیک رپورٹ میں ہمیشہ آپ کا پیغام، ایپ ورژن، ڈیوائس ماڈل، موجودہ ورک فلو مرحلہ، فعال بیک گراؤنڈ کام کی حالت، ڈسپلے/درخواست شدہ/ڈیفالٹ زبانیں، ٹیسٹ لیب فلیگ، <code>Android ID</code>، اور Firebase گمنام <code>uid</code> شامل ہوتے ہیں۔ ”Include app data“ کے تحت، اختیاری آئٹمز (ڈیوائس اور ویڈیو میٹا ڈیٹا، سیٹنگز، ایسے لاگز جن سے حساس معلومات ہٹا دی گئی ہیں، اور اسکرین شاٹ) ڈیفالٹ طور پر ٹک ہوتے ہیں؛ ڈیوائس اور ویڈیو میٹا ڈیٹا آئٹم میں Android ورژن، ہارڈویئر درجہ، معیار کے پیمانے، الگورتھم کا خلاصہ اور میموری گیٹ کا خلاصہ شامل ہوتا ہے۔ بھیجنے سے پہلے جس آئٹم کو چھوڑنا چاہیں اسے پھیلا کر ٹک ہٹا دیں۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m053"><strong>فیڈ بیک اسکرین شاٹ:</strong> اسکرین شاٹ آپشن بطور ڈیفالٹ ٹک ہوتا ہے اور اگر اسکرین پر ہو تو آپ کی تصویر/ویڈیو دکھا سکتا ہے — اسے چھوڑنے کے لیے بھیجنے سے پہلے ٹک ہٹا دیں۔ منسلک اسکرین شاٹس Firebase Storage میں محفوظ ہوتے ہیں۔ آپ کے آلے پر مقامی اسکرین شاٹ کیش 30 دن کے بعد ختم ہو جاتا ہے۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m054"><strong>کریش اور پروسیس ایگزٹ رپورٹس:</strong> ان میں کریش اسٹیک ٹریسز، تھریڈ نام، میموری ختم ہونے پر کلز، ANR ایگزٹس، غیر کریش غیر متوقع ایگزٹس، میموری حالت اور ڈیوائس معلومات شامل ہیں۔ بطور ڈیفالٹ آن؛ سیٹنگز میں وسیع زمرے کے سوئچز کے ذریعے کنٹرول شدہ۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m055"><strong>ہارڈویئر ٹیسٹ رپورٹس:</strong> اجزاء کے نتائج، بیک اینڈ دستیابی، اوقات، آلے کی تفصیلات، میموری جانچیں، اور آلے پر ہارڈویئر ٹیسٹ سے مختصر ایرر معلومات شامل ہیں۔ کوئی ویڈیو یا فریمز نہیں۔ بطور ڈیفالٹ آن؛ سیٹنگز میں وسیع زمرہ سوئچز کے تحت گیٹ شدہ۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m056"><strong>رینڈر ناکامی اور کوالٹی ناکامی کی رپورٹس:</strong> جب کوئی رینڈر مکمل طور پر ناکام ہو جائے (<code>render_failure</code>) یا جب ایپ رکی ہوئی پیش رفت، کم ناپی گئی جوڑ کوالٹی، یا مشتبہ AI انٹرپولیشن آرٹیفیکٹس کا پتہ لگائے (<code>failure</code>)، تو رپورٹ میں ناکامی کی قسم/مرحلہ، وقت اور کوالٹی کی پیمائشیں، بلینڈ کا طریقہ، اور آلے کی معلومات شامل ہوتی ہیں۔ کوئی ویڈیو، فریم، یا اسکرین شاٹ شامل نہیں ہوتا۔ ڈیفالٹ طور پر آن؛ سیٹنگز میں وسیع زمرے کے سوئچز کے تحت ہے۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m057"><strong>ریٹنگ اور شیئر شدہ نتیجہ ریکارڈز (<code>rating</code>):</strong> اس وقت جمع کرائے جاتے ہیں جب آپ مکمل رینڈر شیئر کرتے ہیں یا نتیجہ کارڈ پر ان لائن اسٹار ریٹنگ پر ٹیپ کرتے ہیں (شیئر کیے بغیر)۔ ان میں ویڈیو ابعاد، فریم ریٹ، دورانیہ، کوڈیک اور آڈیو کی موجودگی؛ کٹ، ٹرم رینج، پری سیٹ نام، ممکنہ لوپ/نتیجہ خلاصے (<code>allResults</code>، <code>allCandidates</code>)، اسکور، بلینڈ اور آڈیو انتخاب؛ معیار اور حرکت کے نتائج؛ پروسیسنگ وقت؛ ایپ اور آلہ معلومات؛ اور آپ کی اسٹار ریٹنگ شامل ہو سکتی ہے۔ کوئی ویڈیو فائل منسلک نہیں ہوتی۔ سیٹنگز میں وسیع زمرہ سوئچز کے تحت۔</li>
+    </ul>
+    <p data-i18n="seamless-video-looper.privacy.m058">اوپر والی ہر رپورٹ میں وہ زبان بھی شامل ہے جو ایپ اس وقت دکھا رہی ہے (اس کی 26 بھیجی گئی زبانوں میں سے) بطور BCP-47 ٹیگ (مثال کے طور پر، <code>en-US</code>)۔ جب یہ اس سے مختلف ہو جو آپ کے آلے یا ایپ نے درخواست کی تھی، تو درخواست کردہ زبان اور آپ کے آلے کی ڈیفالٹ زبان بھی شامل ہوتی ہے۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m059">شناخت کنندگان اور اکاؤنٹس</h3>
+    <p data-i18n="seamless-video-looper.privacy.m060">کوئی صارف کا بنایا اکاؤنٹ درکار نہیں۔ Firebase ایک گمنام ایپ اکاؤنٹ شناخت کنندہ بناتا ہے (<code>uid</code>)۔ ریکارڈز میں <code>Android ID</code> بھی شامل ہے تاکہ ایک ہی آلے سے متعلقہ جمع کرائی گئی چیزیں گروپ اور ڈی ڈپلیکیٹ کی جا سکیں۔ یہ شناخت کنندگان اشتہاری IDs کے طور پر استعمال نہیں ہوتے اور جان بوجھ کر آپ کے نام یا ای میل سے منسلک نہیں کیے جاتے۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m061">اشتہارات، اینالیٹکس، اور Google Play سروسز</h3>
+    <p data-i18n="seamless-video-looper.privacy.m062">ایپ میں اشتہاری SDKs، عمومی استعمال کے اینالیٹکس SDKs، یا ٹریکنگ پکسلز شامل نہیں۔ Firebase App Check (Play Integrity) اور Google Play In-App Review Google کی پرائیویسی پالیسیوں کے تحت Google Play سروسز سے رابطہ کرتے ہیں۔ Google Play الگ سے Google کی پرائیویسی پالیسیوں کے تحت اسٹور کی سطح کے انسٹالیشن اور اپ ڈیٹ ڈیٹا کو بھی پروسیس کرتا ہے۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m063">اسٹوریج اور برقرار رکھنا</h3>
+    <p data-i18n="seamless-video-looper.privacy.m064">جمع کرائے گئے ریکارڈز Firebase Firestore میں محفوظ ہوتے ہیں، اور منسلک فیڈ بیک اسکرین شاٹس Firebase Storage میں محفوظ ہوتے ہیں۔ رپورٹس غیر معینہ مدت تک برقرار رکھی جاتی ہیں (سرور کی طرف سے کوئی خودکار میعاد ختم نہیں) جب تک آپ حذف کی درخواست نہ کریں۔ ہر رپورٹ ایک انسان پڑھتا ہے اور اس پر عمل کرتا ہے۔ آپ کے آلے پر، لوکل اسکرین شاٹ کیشے 30 دن بعد ختم ہو جاتی ہے۔</p>
+
+    <h3 data-i18n="shared.m222">اجازتیں</h3>
+    <p data-i18n="seamless-video-looper.privacy.m065">ایپ بیک گراؤنڈ میں رینڈر کرنے اور اوپر بیان کردہ رپورٹنگ افعال فراہم کرنے کے لیے فارگراؤنڈ سروس، نوٹیفکیشن، نیٹ ورک اسٹیٹ، انٹرنیٹ، ویک لاک، بوٹ ریسیور، اور Google سروسز کی اجازتیں استعمال کرتی ہے۔ Android 8.0 اور 9 (API 26–28) پر، <code>WRITE_EXTERNAL_STORAGE</code> اس وقت فعال طور پر استعمال ہوتی ہے جب آپ تیار MP4 فائلیں <code>Movies/Seamless Video Looper/</code> میں لکھنے کے لیے Save to gallery پر ٹیپ کرتے ہیں۔ میڈیا کا انتخاب خود Android کا سسٹم پکر استعمال کرتا ہے۔</p>
+
+    <h3 data-i18n="seamless-video-looper.privacy.m066">آپ کے کنٹرولز</h3>
+    <ul>
+      <li data-i18n="seamless-video-looper.privacy.m067">ہر خودکار اور تکنیکی رپورٹ زمرہ (کریش/ایگزٹ رپورٹس، ہارڈویئر ٹیسٹ رپورٹس، رینڈر ناکامی رپورٹس، اور درجہ بندی/مشترکہ نتیجہ ریکارڈز) سیٹنگز میں وسیع زمرے کے سوئچز کے ذریعے کنٹرول ہوتا ہے۔</li>
+      <li data-i18n="seamless-video-looper.privacy.m068">فیڈ بیک بھیجنے سے پہلے، “Include app data” کو پھیلا کر بطور ڈیفالٹ نشان زد منسلکات کا جائزہ لیں اور Screenshot یا کوئی بھی دوسری چیز جسے آپ بھیجنا نہیں چاہتے اس کا نشان ہٹا دیں؛ اسکرین شاٹ آپشن بطور ڈیفالٹ نشان زد ہے اور اگر اسکرین پر ہو تو آپ کی تصویر/ویڈیو دکھا سکتا ہے۔</li>
+    </ul>
+
+    <h3 id="delete" data-i18n="seamless-video-looper.privacy.m069">رابطہ اور حذف کی درخواستیں</h3>
+    <p data-i18n="seamless-video-looper.privacy.m070">ایپ کا Send Feedback بٹن اسکرین کے نیچے دائیں جانب استعمال کریں، یا جمع کرائے گئے ڈیٹا سے متعلق پرائیویسی سوالات اور درخواستوں کے لیے <a href="mailto:scintech.dev@gmail.com">scintech.dev@gmail.com</a> پر ای میل کریں۔</p>
+    <p data-i18n="seamless-video-looper.privacy.m071">اپنے آلے سے Seamless Video Looper کی جمع کردہ تمام رپورٹس حذف کروانے کے لیے، <a href="mailto:scintech.dev@gmail.com?subject=Seamless%20Video%20Looper%20data%20deletion">scintech.dev@gmail.com</a> پر ای میل کریں ان تقریبی تاریخوں کے ساتھ جب آپ نے ایپ استعمال کی یا فیڈ بیک بھیجی اور اپنے آلے کے ماڈل کے ساتھ تاکہ ہم آپ کے ریکارڈز ملا سکیں۔ ہم ای میل درخواست کے 30 دن کے اندر تمام رپورٹ اقسام (فیڈ بیک، کریش/ایگزٹ، ہارڈویئر ٹیسٹ، رینڈر ناکامی، اور ریٹنگ/شیئر شدہ نتیجہ ریکارڈز) میں ہر مماثل رپورٹ اور منسلک اسکرین شاٹس حذف کر دیتے ہیں۔</p>
+
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m223">SciNTech</p>
+          <p class="fine" data-i18n="shared.m224">مفید Android ٹولز، سائنس پر بنے ہوئے، جو آف لائن کام کرتے ہیں — اور صاف بتاتے ہیں کہ وہ کہاں کم پڑتے ہیں۔</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m225">ایپس</p>
+          <a href="/ur/watermark-remover/" data-i18n="shared.m226">Watermark Remover</a>
+          <a href="/ur/seamless-video-looper/" data-i18n="shared.m227">Seamless Video Looper</a>
+          <a href="/ur/pic2ink/" data-i18n="shared.m228">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m229">SciNTech</p>
+          <a href="/ur/about/" data-i18n="shared.m230">ہمارے بارے میں اور اقدار</a>
+          <a href="/ur/changelog/" data-i18n="shared.m231">چینج لاگ</a>
+          <a href="/ur/compatibility/" data-i18n="shared.m232">مطابقت</a>
+          <a href="/ur/privacy/" data-i18n="shared.m233">رازداری</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m234">Google Play پر تمام SciNTech ایپس <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m235">سوالات اور رپورٹس ایپ کے Send Feedback بٹن کے ذریعے جاتی ہیں جو اسکرین کے نیچے دائیں طرف ہے۔ یہ سائٹ کوئی کوکیز سیٹ نہیں کرتی اور کوئی اینالیٹکس لوڈ نہیں کرتی۔</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "ڈیوائیڈر کی پوزیشن: بائیں طرف ان پٹ، دائیں طرف بحال شدہ", "shared.cmp.zoom": "100 % تک زوم کریں", "shared.ex.clean": "صاف", "shared.ex.clean_picture": "{which} تصویر صاف کریں", "shared.ex.closer": "اصل تصاویر کے قریب تر", "shared.ex.declined_badge": "مسترد — دونوں تصاویر بغیر تبدیلی چھوڑ دی گئیں۔", "shared.ex.further": "اصل تصاویر سے مزید دور", "shared.ex.heat_map": "ہیٹ میپ", "shared.ex.heat_picture": "ہیٹ میپ، {which} تصویر", "shared.ex.input": "ان پٹ", "shared.ex.marked_picture": "نشان زد {which} تصویر", "shared.ex.output": "آؤٹ پٹ", "shared.ex.picture": "تصویر", "shared.ex.repeating_mark": "دہرایا جانے والا نشان", "shared.ex.restored": "بحال شدہ", "shared.ex.restored_picture": "بحال شدہ {which} تصویر", "shared.ex.route.file": "واٹر مارک فائل", "shared.ex.route.saved": "محفوظ شدہ نشان (8 تصاویر سے سیکھا گیا)", "shared.ex.route.two": "دو تصاویر", "shared.ex.show": "دکھائیں", "shared.ex.single_mark": "ایک نشان", "shared.ex.synthetic_method": "مصنوعی۔ طریقہ: {method}۔", "shared.ex.watermark_file_alt": "واٹر مارک فائل، چیکر بورڈ پر دکھائی گئی"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

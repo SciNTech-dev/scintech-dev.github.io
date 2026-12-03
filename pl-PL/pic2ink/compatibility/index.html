@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pl-PL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.compatibility.m001">Zgodność Pic2Ink — ramki, wymagania i FAQ</title>
+  <meta name="description" content="Katalog 53 ramek Pic2Ink (testowane i nietestowane), przesyłanie do telewizorów, wymagania Android 7.0+, konfiguracja NFC i Wi-Fi oraz FAQ." data-i18n-content="pic2ink.compatibility.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/pl-PL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Zgodność Pic2Ink — ramki, wymagania i FAQ" data-i18n-content="pic2ink.compatibility.a002">
+  <meta property="og:description" content="Katalog 53 ramek Pic2Ink (testowane i nietestowane), przesyłanie do telewizorów, wymagania Android 7.0+, konfiguracja NFC i Wi-Fi oraz FAQ." data-i18n-content="pic2ink.compatibility.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/pl-PL/pic2ink/compatibility/">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink: Zdjęcia na ramki e-ink NFC i Wi-Fi, co do piksela i offline." data-i18n-content="pic2ink.compatibility.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="pic2ink.compatibility.j001,pic2ink.compatibility.j002,pic2ink.compatibility.j003,pic2ink.compatibility.j004,pic2ink.compatibility.j005,pic2ink.compatibility.j006,pic2ink.compatibility.j007,pic2ink.compatibility.j008,pic2ink.compatibility.j009,pic2ink.compatibility.j010">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pic2Ink",
+          "item": "https://scintech-dev.github.io/pic2ink/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compatibility",
+          "item": "https://scintech-dev.github.io/pic2ink/compatibility/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my frame work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sprawdź to w tabeli powyżej. Dwie ramki zostały przetestowane z Pic2Ink: Tapmora Spectra 6 przez NFC oraz Bigme F7 Pro przez domowe Wi-Fi. Wysyłanie do Bigme przez jej własny hotspot jest zaimplementowane, ale nie zostało jeszcze odnotowane jako przetestowane. Każdy inny wpis korzysta z profilu i protokołu, które DITHR ma dla niego, i nie został wypróbowany z Pic2Ink. Bigme F7 (nie Pro) nie jest obsługiwana, a Pic2Ink nie jest przeznaczona dla Kindle ani Kobo. Dwa czytniki e-booków Xteink są w katalogu do eksportu PNG i nie zostały przetestowane. Ramka, której nie ma w tabeli, może nadal zostać rozpoznana przez Auto-detect, które jest eksperymentalne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the frame look different from the preview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Podgląd pokazuje dokładnie piksele i atramenty, które są wysyłane. Jeśli ramka, którą stukniesz, ma własne zapisane pomiary, zdjęcie jest przygotowywane ponownie dla tej ramki, zanim zostanie wysłane. Jeśli obraz na ramce jest przesunięty, obcięty przy krawędziach lub zniekształcony, obramowanie może ukrywać niektóre piksele (użyj Calibrate screen) albo ramka może potrzebować innego profilu. Calibrate screen mierzy zarówno obramowanie, jak i atramenty. Wyślij opinię z zaznaczonymi dziennikami aplikacji, a dziennik pokazuje każdy krok NFC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why “sent, not confirmed”?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Przy ramce NFC oznacza to, że aplikacja wysłała obraz, ale nie otrzymała raportu ramki, że jej odświeżenie się zakończyło. Spójrz na ramkę: obraz mógł mimo to dotrzeć. Nic nie jest ponawiane automatycznie, więc wyślij ponownie, jeśli nie dotarł."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Calibrate screen for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wiele ramek ukrywa kilka pikseli krawędzi pod obramowaniem, a egzemplarze się różnią; atramenty również wyglądają inaczej na różnych panelach. Calibrate screen wysyła planszę do ramki. Robisz jedno lub więcej jej zdjęć (do sześciu, przy użyciu Take photo lub selektora), a aplikacja zachowuje najlepszy odczyt tego, ile pikseli ukrywa każda krawędź i jak wyglądają atramenty. Obraz kontroli obramowania na ramce potwierdza liczby, zanim zostaną zapisane dla tej ramki. Przy opcji Use visible area only (domyślnie włączonej) obrazy są następnie umieszczane w części, którą widać; Match this frame korzysta ze zmierzonych atramentów."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it show a picture on my TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Wybierz telewizor lub inteligentny wyświetlacz w tej samej sieci Wi-Fi w sekcji „TVs and displays (Wi-Fi)” na liście urządzeń. Aplikacja obsługuje Google Cast (Chromecast, Google TV, Nest Hub) i telewizory DLNA. Obsługa Roku i AirPlay jest eksperymentalna. Przesyłanie przez Google Cast sprawdzono na Google Nest Hub i telewizorze Samsung. DLNA sprawdzono tylko z odbiornikiem testowym, a Roku i AirPlay nie sprawdzano na rzeczywistych urządzeniach. Obraz jest wysyłany w proporcjach ekranu jako zdjęcie lub w wersji przypominającej e-ink. Ekran Google Cast po pewnym czasie sam kończy przesyłanie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My Bigme frame went back to an older picture.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dzieje się to po stronie ramki: pochodzi z aplikacji lub chmury Bigme, a nie z Pic2Ink. Aplikacja sprawdza ramkę po wysłaniu i pokazuje powiadomienie, gdy zauważy, że obraz zmienił się z powrotem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Przygotowanie obrazu i wysłanie go przez NFC nie wymagają połączenia; ramki Wi-Fi i telewizory potrzebują Twojego Wi-Fi, ale nie internetu. Przesyłanie na urządzenie Google Cast również korzysta z oprogramowania Cast Google, które wysyła do Google zdarzenia techniczne. Raporty korzystają z internetu: opinia, którą wysyłasz, oraz automatyczne raporty o awariach, błędach i autoteście, które możesz wyłączyć w Ustawieniach (awarie i błędy; autotest). Jeśli telefon jest offline, raport czeka na telefonie i jest wysyłany później."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What leaves the phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Twój obraz trafia tylko na ramkę lub ekran, na który go wysyłasz. Raporty o awariach, błędach i autoteście (bez obrazów ani nazw plików) są domyślnie włączone, pod dwoma przełącznikami w Ustawieniach (awarie i błędy; autotest); opinia trafia tylko wtedy, gdy ją wysyłasz, a jej zrzut ekranu, domyślnie zaznaczony, pokazuje Twój obraz, jeśli jest na ekranie; odznacz go, aby go pominąć. Szczegóły znajdują się na stronie prywatności."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Pic2Ink jest bezpłatna i dostępna w Google Play dla każdego. Działa bez reklam i bez konta. W aplikacji nie ma nic do kupienia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Pic2Ink made by the frame’s maker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. Pic2Ink jest tworzona przez SciNTech i oparta na DITHR autorstwa redphx (licencja MIT). Nazwy marek należą do ich właścicieli; Pic2Ink nie jest powiązana z żadnym producentem ramek ani przez niego wspierana."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m460">Przejdź do treści</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Główna" data-i18n-aria-label="pic2ink.compatibility.a005">
+      <a class="brand" href="/pl-PL/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m461">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m462"><a class="nav-app" data-app-link="wmr" href="/pl-PL/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/pl-PL/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/pl-PL/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/pl-PL/about/">O nas</a> <a href="/pl-PL/changelog/">Dziennik zmian</a> <a href="/pl-PL/compatibility/">Kompatybilność</a> <a href="/pl-PL/privacy/">Prywatność</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m463">Ciemny motyw</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="pl-PL" dir="ltr">Polski</span></summary><ul><li><a href="/pic2ink/compatibility/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/compatibility/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/compatibility/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/compatibility/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/compatibility/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/compatibility/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/compatibility/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/compatibility/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/compatibility/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/compatibility/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/compatibility/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/compatibility/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/compatibility/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/compatibility/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/compatibility/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/compatibility/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL" aria-current="true">Polski</a></li><li><a href="/pt-BR/pic2ink/compatibility/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/compatibility/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/compatibility/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/compatibility/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/compatibility/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/compatibility/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/compatibility/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/compatibility/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/compatibility/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/compatibility/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.compatibility.a006">
+    <div class="wrap" data-i18n="shared.m464"><a href="/pl-PL/pic2ink/">Strona główna</a> <a href="/pl-PL/pic2ink/how-it-works/">Jak to działa</a> <a href="/pl-PL/pic2ink/compatibility/" aria-current="page">Kompatybilność</a> <a href="/pl-PL/pic2ink/privacy/">Prywatność</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Pobierz w Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Ścieżka nawigacji" data-i18n-aria-label="pic2ink.compatibility.a007"><ol><li data-i18n="shared.m465"><a href="/pl-PL/">SciNTech</a></li><li data-i18n="shared.m466"><a href="/pl-PL/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m467">Kompatybilność</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m468">Kompatybilność i FAQ</span>
+        <h1 data-i18n="pic2ink.compatibility.m002">Które ramki, przetestowane lub nie.</h1>
+        <p class="lede" data-i18n="pic2ink.compatibility.m003">Potrzebujesz telefonu z Androidem, zdjęcia oraz ramki z katalogu lub telewizora w swojej sieci Wi-Fi. Poniżej znajdziesz listę ramek z katalogu. Zaznaczyliśmy na niej dwie już przetestowane.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="facts-title">
+      <div class="wrap">
+        <h2 id="facts-title" data-i18n="pic2ink.compatibility.m004">Szybkie fakty</h2>
+        <div class="table-wrap mt-28">
+          <table>
+            <caption data-i18n="pic2ink.compatibility.m005">Odczytano z kodu źródłowego aplikacji dla wersji <!--app-version:pic2ink-->0.7.3<!--/app-version-->.</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m006">Temat</th><th scope="col" data-i18n="pic2ink.compatibility.m007">Co obowiązuje</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m008">Wersja Androida</th><td data-i18n="pic2ink.compatibility.m009">Android 7.0 (API 24) lub nowszy.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m010">NFC</th><td data-i18n="pic2ink.compatibility.m011">Potrzebne, aby wysłać na ramkę NFC. Niepotrzebne w przypadku ramek Wi-Fi, telewizorów ani eksportu PNG dla urządzenia przyjmującego plik.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m012">Wi-Fi</th><td data-i18n="pic2ink.compatibility.m013">Bigme F7 Pro: skonfiguruj raz za pomocą aplikacji Bigme, w tej samej sieci Wi-Fi 2,4 GHz co telefon; albo, w systemie Android 10 i nowszym, przez własny hotspot ramki. Telewizory i wyświetlacze (Wi-Fi): w tej samej sieci Wi-Fi co telefon.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m014">Obrazy wejściowe</th><td data-i18n="pic2ink.compatibility.m015">Wybierane w selektorze zdjęć Androida lub udostępniane do Pic2Ink z innej aplikacji.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m016">Obrazy wyjściowe</th><td data-i18n="pic2ink.compatibility.m017">Na ramkę przez NFC lub Wi-Fi, na telewizor lub wyświetlacz przez Wi-Fi, albo zapisywane jako PNG w dokładnym rozmiarze urządzenia, w Documents/Pic2Ink.</td></tr>
+              <tr><th scope="row" data-i18n="shared.m469">Uprawnienia</th><td data-i18n="pic2ink.compatibility.m018">Aplikacja korzysta z NFC oraz z uprawnienia do internetu, które umożliwia wysyłanie opinii i raportów automatycznych (w Ustawieniach są dwa przełączniki: jeden dla awarii i błędów, drugi dla autotestu), a także połączenie z ramką Wi-Fi lub telewizorem w Twojej sieci domowej. Uprawnienia Wi-Fi pozwalają znaleźć te urządzenia i połączyć się z hotspotem ramki Bigme. Android w wersjach 10–12 zalicza to do uprawnień lokalizacji. Aplikacja nie odczytuje Twojej lokalizacji. W Androidzie 12 i starszych wersjach dostęp do pamięci służy wyłącznie do zapisu eksportowanych plików. Aplikacja nie przegląda Twojej biblioteki zdjęć.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m019">Połączenie</th><td data-i18n="pic2ink.compatibility.m020">Internet nie jest potrzebny, aby przygotować obraz ani wysłać go na ramkę. Ramki NFC nie potrzebują żadnej sieci; ramki Wi-Fi i telewizory potrzebują Twojego Wi-Fi, a kontakt następuje tylko z adresami w tej sieci. Przesyłanie na urządzenie Google Cast korzysta z oprogramowania Cast Google, które wysyła do Google zdarzenia techniczne.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m021">Konto i cena</th><td data-i18n="pic2ink.compatibility.m022">Bez konta. Aplikacja jest bezpłatna i działa bez reklam. W aplikacji nie ma nic do kupienia.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" aria-labelledby="frames">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="pic2ink.compatibility.m023">Ramki</span><h2 id="frames" data-i18n="pic2ink.compatibility.m024">Przetestowane i obecne w katalogu.</h2></div>
+          <p class="section-intro" data-i18n="pic2ink.compatibility.m025">Katalog pochodzi z DITHR, plus własne profile Pic2Ink dla ramki Tapmora i Bigme F7 Pro, i jest generowany tutaj z własnej listy aplikacji, więc ta tabela i selektor urządzeń aplikacji są zgodne. <strong>Przetestowane</strong> oznacza wysłane na prawdziwą ramkę i potwierdzone na niej za pomocą Pic2Ink. Ramka przechodzi do kategorii Przetestowane tylko z datowanym potwierdzeniem od właściciela lub testera. Telewizory i wyświetlacze (Wi-Fi) są znajdowane w Twoim Wi-Fi, a nie wymieniane na liście; znajdują się w <a href="#faq-tv">pytaniach</a> poniżej.</p>
+        </div>
+        <nav class="jump-links" aria-label="Przejdź do grupy połączeń" data-i18n="pic2ink.compatibility.m026" data-i18n-aria-label="pic2ink.compatibility.a008"><a href="#frames-nfc">NFC · 31</a> <a href="#frames-wifi">Wi-Fi · 1</a> <a href="#frames-file">Eksport plików · 21</a></nav>
+        <div class="table-wrap">
+          <table class="frames">
+            <caption class="sr-only" data-i18n="pic2ink.compatibility.m027">Ramki i wyświetlacze w katalogu Pic2Ink: 31 wpisów NFC, 1 ramka Wi-Fi i 21 urządzeń z eksportem plików; 2 przetestowane z Pic2Ink.</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m028">Marka</th><th scope="col" data-i18n="pic2ink.compatibility.m029">Model</th><th scope="col" data-i18n="pic2ink.compatibility.m030">Atramenty</th><th scope="col" data-i18n="pic2ink.compatibility.m031">Piksele</th><th scope="col" data-i18n="pic2ink.compatibility.m032">Połączenie</th><th scope="col" data-i18n="pic2ink.compatibility.m033">Status</th></tr></thead>
+            <tbody id="frames-nfc">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m034">NFC · 31 wpisów (1 przetestowany, 30 nieprzetestowanych)</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m035">Tapmora</td><td data-i18n="pic2ink.compatibility.m036">2.8&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m037">Spectra 6 (sześć atramentów)</td><td>304&#215;400</td><td data-i18n="pic2ink.compatibility.m038">NFC</td><td data-i18n="pic2ink.compatibility.m039"><strong>Przetestowane</strong></td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m040">DIY</td><td data-i18n="pic2ink.compatibility.m041">Magnetic Eink 3.97&quot; Display</td><td data-i18n="pic2ink.compatibility.m042">Czarny, biały, czerwony, żółty</td><td>528&#215;768</td><td data-i18n="pic2ink.compatibility.m043">NFC</td><td data-i18n="pic2ink.compatibility.m044">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m045">EZ Sign</td><td data-i18n="pic2ink.compatibility.m046">2.13&quot; Display</td><td data-i18n="pic2ink.compatibility.m047">Czarny, biały, czerwony, żółty</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m048">NFC</td><td data-i18n="pic2ink.compatibility.m049">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m050">EZ Sign</td><td data-i18n="pic2ink.compatibility.m051">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m052">Czarny, biały</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m053">NFC</td><td data-i18n="pic2ink.compatibility.m054">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m055">EZ Sign</td><td data-i18n="pic2ink.compatibility.m056">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m057">Czarny, biały, czerwony, żółty</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m058">NFC</td><td data-i18n="pic2ink.compatibility.m059">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m060">EZ Sign</td><td data-i18n="pic2ink.compatibility.m061">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m062">Czarny, biały</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m063">NFC</td><td data-i18n="pic2ink.compatibility.m064">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m065">EZ Sign</td><td data-i18n="pic2ink.compatibility.m066">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m067">Czarny, biały, czerwony, żółty</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m068">NFC</td><td data-i18n="pic2ink.compatibility.m069">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m070">Good Display</td><td data-i18n="pic2ink.compatibility.m071">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m072">Czarny, biały</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m073">NFC</td><td data-i18n="pic2ink.compatibility.m074">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m075">Good Display</td><td data-i18n="pic2ink.compatibility.m076">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m077">Czarny, biały, czerwony, żółty</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m078">NFC</td><td data-i18n="pic2ink.compatibility.m079">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m080">Good Display</td><td data-i18n="pic2ink.compatibility.m081">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m082">Czarny, biały, czerwony, żółty</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m083">NFC</td><td data-i18n="pic2ink.compatibility.m084">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m085">Good Display</td><td data-i18n="pic2ink.compatibility.m086">1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m087">Czarny, biały</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m088">NFC</td><td data-i18n="pic2ink.compatibility.m089">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m090">Good Display</td><td data-i18n="pic2ink.compatibility.m091">Hi-Res 1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m092">Czarny, biały, czerwony, żółty</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m093">NFC</td><td data-i18n="pic2ink.compatibility.m094">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m095">Good Display</td><td data-i18n="pic2ink.compatibility.m096">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m097">Czarny, biały</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m098">NFC</td><td data-i18n="pic2ink.compatibility.m099">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m100">Good Display</td><td data-i18n="pic2ink.compatibility.m101">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m102">Czarny, biały, czerwony, żółty</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m103">NFC</td><td data-i18n="pic2ink.compatibility.m104">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m105">Good Display</td><td data-i18n="pic2ink.compatibility.m106">2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m107">Czarny, biały</td><td>296&#215;152</td><td data-i18n="pic2ink.compatibility.m108">NFC</td><td data-i18n="pic2ink.compatibility.m109">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m110">Good Display</td><td data-i18n="pic2ink.compatibility.m111">Hi-Res 2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m112">Czarny, biały, czerwony, żółty</td><td>360&#215;184</td><td data-i18n="pic2ink.compatibility.m113">NFC</td><td data-i18n="pic2ink.compatibility.m114">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m115">Good Display</td><td data-i18n="pic2ink.compatibility.m116">2.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m117">Czarny, biały</td><td>264&#215;176</td><td data-i18n="pic2ink.compatibility.m118">NFC</td><td data-i18n="pic2ink.compatibility.m119">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m120">Good Display</td><td data-i18n="pic2ink.compatibility.m121">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m122">Czarny, biały</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m123">NFC</td><td data-i18n="pic2ink.compatibility.m124">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m125">Good Display</td><td data-i18n="pic2ink.compatibility.m126">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m127">Czarny, biały, czerwony, żółty</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m128">NFC</td><td data-i18n="pic2ink.compatibility.m129">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m130">Good Display</td><td data-i18n="pic2ink.compatibility.m131">Hi-Res 2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m132">Czarny, biały, czerwony, żółty</td><td>384&#215;168</td><td data-i18n="pic2ink.compatibility.m133">NFC</td><td data-i18n="pic2ink.compatibility.m134">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m135">Good Display</td><td data-i18n="pic2ink.compatibility.m136">3.6&quot; Badge</td><td data-i18n="pic2ink.compatibility.m137">Spectra 6 (sześć atramentów)</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m138">NFC</td><td data-i18n="pic2ink.compatibility.m139">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m140">Good Display</td><td data-i18n="pic2ink.compatibility.m141">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m142">Czarny, biały</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m143">NFC</td><td data-i18n="pic2ink.compatibility.m144">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m145">Good Display</td><td data-i18n="pic2ink.compatibility.m146">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m147">Czarny, biały, czerwony, żółty</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m148">NFC</td><td data-i18n="pic2ink.compatibility.m149">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m150">Good Display</td><td data-i18n="pic2ink.compatibility.m151">4.2&quot; ESL</td><td data-i18n="pic2ink.compatibility.m152">Czarny, biały</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m153">NFC</td><td data-i18n="pic2ink.compatibility.m154">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m155">Good Display</td><td data-i18n="pic2ink.compatibility.m156">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m157">Czarny, biały</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m158">NFC</td><td data-i18n="pic2ink.compatibility.m159">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m160">Good Display</td><td data-i18n="pic2ink.compatibility.m161">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m162">Czarny, biały, czerwony, żółty</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m163">NFC</td><td data-i18n="pic2ink.compatibility.m164">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m165">Hipoink</td><td data-i18n="pic2ink.compatibility.m166">Einky 1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m167">Czarny, biały, czerwony, żółty</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m168">NFC</td><td data-i18n="pic2ink.compatibility.m169">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m170">Hipoink</td><td data-i18n="pic2ink.compatibility.m171">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m172">Czarny, biały, czerwony, żółty</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m173">NFC</td><td data-i18n="pic2ink.compatibility.m174">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m175">Reink</td><td data-i18n="pic2ink.compatibility.m176">iPhone case C1 3.7&quot;</td><td data-i18n="pic2ink.compatibility.m177">Czarny, biały, czerwony, żółty</td><td>240&#215;416</td><td data-i18n="pic2ink.compatibility.m178">NFC</td><td data-i18n="pic2ink.compatibility.m179">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m180">Waveshare</td><td data-i18n="pic2ink.compatibility.m181">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m182">Czarny, biały, czerwony, żółty</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m183">NFC</td><td data-i18n="pic2ink.compatibility.m184">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m185">Xteink</td><td data-i18n="pic2ink.compatibility.m186">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m187">Czarny, biały, czerwony, żółty</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m188">NFC</td><td data-i18n="pic2ink.compatibility.m189">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            </tbody>
+            <tbody id="frames-wifi">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m190">Wi-Fi · 1 wpis (1 przetestowany)</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m191">Bigme</td><td data-i18n="pic2ink.compatibility.m192">F7 Pro 7.5&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m193">Spectra 6 (sześć atramentów)</td><td>600&#215;1024</td><td data-i18n="pic2ink.compatibility.m194">Wi-Fi</td><td data-i18n="pic2ink.compatibility.m195"><strong>Przetestowane</strong></td></tr>
+            </tbody>
+            <tbody id="frames-file">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m196">Eksport plików · 21 wpisów (eksport PNG, nieprzetestowane)</th></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m197">M5Stack</td><td data-i18n="pic2ink.compatibility.m198">Cardputer Adv 1.14&quot;</td><td data-i18n="pic2ink.compatibility.m199">Pełny kolor</td><td>240&#215;135</td><td data-i18n="pic2ink.compatibility.m200">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m201">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m202">M5Stack</td><td data-i18n="pic2ink.compatibility.m203">Cardputer Zero 1.9&quot;</td><td data-i18n="pic2ink.compatibility.m204">Pełny kolor</td><td>320&#215;170</td><td data-i18n="pic2ink.compatibility.m205">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m206">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m207">M5Stack</td><td data-i18n="pic2ink.compatibility.m208">PaperMono 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m209">4 odcienie szarości</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m210">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m211">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m212">M5Stack</td><td data-i18n="pic2ink.compatibility.m213">PaperColor 4&quot;</td><td data-i18n="pic2ink.compatibility.m214">Spectra 6 (sześć atramentów)</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m215">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m216">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m217">M5Stack</td><td data-i18n="pic2ink.compatibility.m218">M5Paper 4.7&quot;</td><td data-i18n="pic2ink.compatibility.m219">16 odcieni szarości</td><td>540&#215;960</td><td data-i18n="pic2ink.compatibility.m220">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m221">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m222">PICPAK</td><td data-i18n="pic2ink.compatibility.m223">Mini E-Ink Album 4.2&quot;</td><td data-i18n="pic2ink.compatibility.m224">Czarny, biały, czerwony, żółty</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m225">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m226">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m227">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m228">Sticky 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m229">4 odcienie szarości</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m230">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m231">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m232">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m233">reTerminal E1002 7.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m234">Spectra 6 (sześć atramentów)</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m235">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m236">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m237">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m238">reTerminal E1001 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m239">16 odcieni szarości</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m240">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m241">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m242">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m243">reTerminal E1003 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m244">16 odcieni szarości</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m245">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m246">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m247">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m248">reTerminal E1004 13.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m249">Spectra 6 (sześć atramentów)</td><td>1200&#215;1600</td><td data-i18n="pic2ink.compatibility.m250">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m251">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m252">TRMNL</td><td data-i18n="pic2ink.compatibility.m253">BWRY 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m254">Czarny, biały, czerwony, żółty</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m255">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m256">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m257">TRMNL</td><td data-i18n="pic2ink.compatibility.m258">OG 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m259">4 odcienie szarości</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m260">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m261">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m262">TRMNL</td><td data-i18n="pic2ink.compatibility.m263">X 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m264">16 odcieni szarości</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m265">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m266">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m267">VidaBay</td><td data-i18n="pic2ink.compatibility.m268">Snap 2.67&quot;</td><td data-i18n="pic2ink.compatibility.m269">Czarny, biały, czerwony, żółty</td><td>400&#215;400</td><td data-i18n="pic2ink.compatibility.m270">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m271">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m272">Waveshare</td><td data-i18n="pic2ink.compatibility.m273">RLCD 4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m274">Czarny, biały</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m275">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m276">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m277">Waveshare</td><td data-i18n="pic2ink.compatibility.m278">ESP32-S3-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m279">Spectra 6 (sześć atramentów)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m280">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m281">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m282">Waveshare</td><td data-i18n="pic2ink.compatibility.m283">PhotoPainter (B) 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m284">Spectra 6 (sześć atramentów)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m285">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m286">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m287">Waveshare</td><td data-i18n="pic2ink.compatibility.m288">Rpi-Zero-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m289">Spectra 6 (sześć atramentów)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m290">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m291">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m292">Xteink</td><td data-i18n="pic2ink.compatibility.m293">X3 3.7&quot; eReader</td><td data-i18n="pic2ink.compatibility.m294">4 odcienie szarości</td><td>528&#215;792</td><td data-i18n="pic2ink.compatibility.m295">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m296">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m297">Xteink</td><td data-i18n="pic2ink.compatibility.m298">X4 4.3&quot; eReader</td><td data-i18n="pic2ink.compatibility.m299">4 odcienie szarości</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m300">Plik (PNG)</td><td data-i18n="pic2ink.compatibility.m301">W katalogu, nieprzetestowane z Pic2Ink</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <div class="narrow">
+        <h2 id="faq" data-i18n="pic2ink.compatibility.m302">Pytania</h2>
+        <div class="faq mt-28">
+          <details id="faq-frame"><summary data-i18n="pic2ink.compatibility.m303">Czy moja ramka działa?</summary><p data-i18n="pic2ink.compatibility.m304">Sprawdź to w tabeli powyżej. Dwie ramki zostały przetestowane z Pic2Ink: Tapmora Spectra 6 przez NFC oraz Bigme F7 Pro przez domowe Wi-Fi. Wysyłanie do Bigme przez jej własny hotspot jest zaimplementowane, ale nie zostało jeszcze odnotowane jako przetestowane. Każdy inny wpis korzysta z profilu i protokołu, które DITHR ma dla niego, i nie został wypróbowany z Pic2Ink. Bigme F7 (nie Pro) nie jest obsługiwana, a Pic2Ink nie jest przeznaczona dla Kindle ani Kobo. Dwa czytniki e-booków Xteink są w katalogu do eksportu PNG i nie zostały przetestowane. Ramka, której nie ma w tabeli, może nadal zostać rozpoznana przez Auto-detect, które jest eksperymentalne.</p></details>
+          <details id="faq-preview"><summary data-i18n="pic2ink.compatibility.m305">Dlaczego ramka wygląda inaczej niż podgląd?</summary><p data-i18n="pic2ink.compatibility.m306">Podgląd pokazuje dokładnie piksele i atramenty, które są wysyłane. Jeśli ramka, którą stukniesz, ma własne zapisane pomiary, zdjęcie jest przygotowywane ponownie dla tej ramki, zanim zostanie wysłane. Jeśli obraz na ramce jest przesunięty, obcięty przy krawędziach lub zniekształcony, obramowanie może ukrywać niektóre piksele (użyj Calibrate screen) albo ramka może potrzebować innego profilu. Calibrate screen mierzy zarówno obramowanie, jak i atramenty. Wyślij opinię z zaznaczonymi dziennikami aplikacji, a dziennik pokazuje każdy krok NFC.</p></details>
+          <details id="faq-confirmed"><summary data-i18n="pic2ink.compatibility.m307">Dlaczego „wysłane, ale niepotwierdzone”?</summary><p data-i18n="pic2ink.compatibility.m308">Przy ramce NFC oznacza to, że aplikacja wysłała obraz, ale nie otrzymała raportu ramki, że jej odświeżenie się zakończyło. Spójrz na ramkę: obraz mógł mimo to dotrzeć. Nic nie jest ponawiane automatycznie, więc wyślij ponownie, jeśli nie dotarł.</p></details>
+          <details id="faq-bezel"><summary data-i18n="pic2ink.compatibility.m309">Do czego służy Calibrate screen?</summary><p data-i18n="pic2ink.compatibility.m310">Wiele ramek ukrywa kilka pikseli krawędzi pod obramowaniem, a egzemplarze się różnią; atramenty również wyglądają inaczej na różnych panelach. Calibrate screen wysyła planszę do ramki. Robisz jedno lub więcej jej zdjęć (do sześciu, przy użyciu Take photo lub selektora), a aplikacja zachowuje najlepszy odczyt tego, ile pikseli ukrywa każda krawędź i jak wyglądają atramenty. Obraz kontroli obramowania na ramce potwierdza liczby, zanim zostaną zapisane dla tej ramki. Przy opcji Use visible area only (domyślnie włączonej) obrazy są następnie umieszczane w części, którą widać; Match this frame korzysta ze zmierzonych atramentów.</p></details>
+          <details id="faq-tv"><summary data-i18n="pic2ink.compatibility.m311">Czy może pokazać obraz na Twoim telewizorze?</summary><p data-i18n="pic2ink.compatibility.m312">Tak. Wybierz telewizor lub inteligentny wyświetlacz w tej samej sieci Wi-Fi w sekcji „TVs and displays (Wi-Fi)” na liście urządzeń. Aplikacja obsługuje Google Cast (Chromecast, Google TV, Nest Hub) i telewizory DLNA. Obsługa Roku i AirPlay jest eksperymentalna. Przesyłanie przez Google Cast sprawdzono na Google Nest Hub i telewizorze Samsung. DLNA sprawdzono tylko z odbiornikiem testowym, a Roku i AirPlay nie sprawdzano na rzeczywistych urządzeniach. Obraz jest wysyłany w proporcjach ekranu jako zdjęcie lub w wersji przypominającej e-ink. Ekran Google Cast po pewnym czasie sam kończy przesyłanie.</p></details>
+          <details id="faq-bigme"><summary data-i18n="pic2ink.compatibility.m313">Moja ramka Bigme wróciła do starszego obrazu.</summary><p data-i18n="pic2ink.compatibility.m314">Dzieje się to po stronie ramki: pochodzi z aplikacji lub chmury Bigme, a nie z Pic2Ink. Aplikacja sprawdza ramkę po wysłaniu i pokazuje powiadomienie, gdy zauważy, że obraz zmienił się z powrotem.</p></details>
+          <details id="faq-offline"><summary data-i18n="pic2ink.compatibility.m315">Czy działa bez internetu?</summary><p data-i18n="pic2ink.compatibility.m316">Tak. Przygotowanie obrazu i wysłanie go przez NFC nie wymagają połączenia; ramki Wi-Fi i telewizory potrzebują Twojego Wi-Fi, ale nie internetu. Przesyłanie na urządzenie Google Cast również korzysta z oprogramowania Cast Google, które wysyła do Google zdarzenia techniczne. Raporty korzystają z internetu: opinia, którą wysyłasz, oraz automatyczne raporty o awariach, błędach i autoteście, które możesz wyłączyć w Ustawieniach (awarie i błędy; autotest). Jeśli telefon jest offline, raport czeka na telefonie i jest wysyłany później.</p></details>
+          <details id="faq-sends"><summary data-i18n="pic2ink.compatibility.m317">Co opuszcza telefon?</summary><p data-i18n="pic2ink.compatibility.m318">Twoje zdjęcie trafia tylko na ramkę lub ekran, na który je wysyłasz. Raporty o awariach, błędach i autotestach (bez zdjęć i nazw plików) są domyślnie włączone, pod dwoma przełącznikami w Ustawieniach (awarie i błędy; autotest); opinia trafia tylko wtedy, gdy ją wyślesz, a jej zrzut ekranu, domyślnie zaznaczony, pokazuje Twoje zdjęcie, jeśli jest na ekranie; odznacz go, aby go pominąć. Szczegóły są na <a href="/pl-PL/pic2ink/privacy/">stronie o prywatności</a>.</p></details>
+          <details id="faq-free"><summary data-i18n="pic2ink.compatibility.m319">Czy jest bezpłatna?</summary><p data-i18n="pic2ink.compatibility.m320">Tak. Pic2Ink jest bezpłatna i dostępna w Google Play dla każdego. Działa bez reklam i bez konta. W aplikacji nie ma nic do kupienia.</p></details>
+          <details id="faq-maker"><summary data-i18n="pic2ink.compatibility.m321">Czy Pic2Ink został stworzony przez producenta ramki?</summary><p data-i18n="pic2ink.compatibility.m322">Nie. Pic2Ink jest tworzona przez SciNTech i oparta na DITHR autorstwa redphx (licencja MIT). Nazwy marek należą do ich właścicieli; Pic2Ink nie jest powiązana z żadnym producentem ramek ani przez niego wspierana.</p></details>
+        </div>
+        <div class="hero-actions mt-40" data-i18n="pic2ink.compatibility.m323"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Pobierz w Google Play <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/pl-PL/pic2ink/privacy/">Szczegóły prywatności</a></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m470">SciNTech</p>
+          <p class="fine" data-i18n="shared.m471">Przydatne narzędzia na Androida, oparte na nauce, działające offline — i mówiące wprost, gdzie mają braki.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m472">Pic2Ink</p>
+          <a href="/pl-PL/pic2ink/how-it-works/" data-i18n="shared.m473">Jak to działa</a>
+          <a href="/pl-PL/pic2ink/compatibility/" data-i18n="shared.m474">Kompatybilność i FAQ</a>
+          <a href="/pl-PL/pic2ink/privacy/" data-i18n="shared.m475">Prywatność</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m476">Pobierz w Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m477">SciNTech</p>
+          <a href="/pl-PL/about/" data-i18n="shared.m478">O nas i wartości</a>
+          <a href="/pl-PL/changelog/" data-i18n="shared.m479">Dziennik zmian</a>
+          <a href="/pl-PL/compatibility/" data-i18n="shared.m480">Kompatybilność</a>
+          <a href="/pl-PL/privacy/" data-i18n="shared.m481">Prywatność</a>
+          <a href="/pl-PL/watermark-remover/" data-i18n="shared.m482">Watermark Remover</a>
+          <a href="/pl-PL/seamless-video-looper/" data-i18n="shared.m483">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m484">Wszystkie aplikacje SciNTech w Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m485">Pytania i raporty przechodzą przez przycisk Send feedback aplikacji. Ta strona nie ustawia plików cookie i nie wczytuje żadnych narzędzi analitycznych.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Położenie suwaka porównania: po lewej zdjęcie ze znakiem wodnym, po prawej zdjęcie po usunięciu znaku", "shared.cmp.zoom": "Powiększenie do 100 %", "shared.ex.clean": "Czyste", "shared.ex.clean_picture": "Czyste {which} zdjęcie", "shared.ex.closer": "Bliższe oryginałom bez znaku", "shared.ex.declined_badge": "Odrzucono — oba zdjęcia pozostały bez zmian.", "shared.ex.further": "Dalsze od oryginałów bez znaku", "shared.ex.heat_map": "Mapa cieplna", "shared.ex.heat_picture": "Mapa cieplna, {which} zdjęcie", "shared.ex.input": "Wejście", "shared.ex.marked_picture": "Oznaczone {which} zdjęcie", "shared.ex.output": "Wyjście", "shared.ex.picture": "Zdjęcie", "shared.ex.repeating_mark": "Powtarzający się znak", "shared.ex.restored": "Przywrócone", "shared.ex.restored_picture": "Przywrócone {which} zdjęcie", "shared.ex.route.file": "plik znaku wodnego", "shared.ex.route.saved": "zapisany znak (nauczony na podstawie 8 zdjęć)", "shared.ex.route.two": "dwa zdjęcia", "shared.ex.show": "Pokaż", "shared.ex.single_mark": "Pojedynczy znak", "shared.ex.synthetic_method": "Syntetyczne. Metoda: {method}.", "shared.ex.watermark_file_alt": "Plik znaku wodnego, pokazany na tle szachownicy"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

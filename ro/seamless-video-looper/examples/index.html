@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ro" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="seamless-video-looper.examples.m001">În interiorul Seamless Video Looper — fluxul de lucru al aplicației Android</title>
+  <meta name="description" content="Ecrane din Seamless Video Looper: selectarea unui clip, compararea punctelor de buclă candidate, modelarea îmbinării, verificarea telefonului și randarea unui MP4." data-i18n-content="seamless-video-looper.examples.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/seamless-video-looper/examples/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/seamless-video-looper/examples/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="În interiorul Seamless Video Looper — fluxul de lucru al aplicației Android" data-i18n-content="seamless-video-looper.examples.a002">
+  <meta property="og:description" content="Ecrane din Seamless Video Looper: selectarea unui clip, compararea punctelor de buclă candidate, modelarea îmbinării, verificarea telefonului și randarea unui MP4." data-i18n-content="seamless-video-looper.examples.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ro/seamless-video-looper/examples/">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/looper/og-looper.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Seamless Video Looper: Transformă un clip într-o buclă fără cusur, cu redare înainte, offline pe Android." data-i18n-content="seamless-video-looper.examples.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="seamless-video-looper.examples.j001">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scintech-dev.github.io/seamless-video-looper/examples/#webpage",
+      "url": "https://scintech-dev.github.io/seamless-video-looper/examples/",
+      "name": "Inside Seamless Video Looper — Android App Workflow",
+      "description": "Ecrane din Seamless Video Looper: selectarea unui clip, compararea punctelor de buclă candidate, modelarea îmbinării, verificarea telefonului și randarea unui MP4.",
+      "isPartOf": {
+        "@id": "https://scintech-dev.github.io/#website"
+      },
+      "about": {
+        "@id": "https://scintech-dev.github.io/seamless-video-looper/#app"
+      },
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Seamless Video Looper",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Examples",
+          "item": "https://scintech-dev.github.io/seamless-video-looper/examples/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="looper">
+  <a class="skip-link" href="#main" data-i18n="shared.m187">Sari la conținut</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Principală" data-i18n-aria-label="seamless-video-looper.examples.a005">
+      <a class="brand" href="/ro/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m188">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m189"><a class="nav-app" data-app-link="wmr" href="/ro/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ro/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ro/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ro/about/">Despre</a> <a href="/ro/changelog/">Jurnal de modificări</a> <a href="/ro/compatibility/">Compatibilitate</a> <a href="/ro/privacy/">Confidențialitate</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m190">Temă întunecată</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ro" dir="ltr">Română</span></summary><ul><li><a href="/seamless-video-looper/examples/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/seamless-video-looper/examples/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/seamless-video-looper/examples/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/seamless-video-looper/examples/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/seamless-video-looper/examples/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/seamless-video-looper/examples/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/seamless-video-looper/examples/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/seamless-video-looper/examples/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/seamless-video-looper/examples/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/seamless-video-looper/examples/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/seamless-video-looper/examples/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/seamless-video-looper/examples/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/seamless-video-looper/examples/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/seamless-video-looper/examples/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/seamless-video-looper/examples/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/seamless-video-looper/examples/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/seamless-video-looper/examples/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/seamless-video-looper/examples/" lang="ro" hreflang="ro" data-lang-link="ro" aria-current="true">Română</a></li><li><a href="/ru-RU/seamless-video-looper/examples/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/seamless-video-looper/examples/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/seamless-video-looper/examples/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/seamless-video-looper/examples/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/seamless-video-looper/examples/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/seamless-video-looper/examples/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/seamless-video-looper/examples/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/seamless-video-looper/examples/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Seamless Video Looper" data-app="looper" data-i18n-aria-label="seamless-video-looper.examples.a006">
+    <div class="wrap" data-i18n="shared.m191"><a href="/ro/seamless-video-looper/">Acasă</a> <a href="/ro/seamless-video-looper/how-it-works/">Cum funcționează</a> <a href="/ro/seamless-video-looper/examples/" aria-current="page">Exemple</a> <a href="/ro/seamless-video-looper/compatibility/">Compatibilitate</a> <a href="/ro/seamless-video-looper/privacy/">Confidențialitate</a> <a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Descarcă din Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Fir de navigare" data-i18n-aria-label="seamless-video-looper.examples.a007"><ol><li data-i18n="shared.m192"><a href="/ro/">SciNTech</a></li><li data-i18n="shared.m193"><a href="/ro/seamless-video-looper/">Seamless Video Looper</a></li><li aria-current="page" data-i18n="shared.m194">Exemple</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m195">O privire mai atentă</span>
+        <h1 data-i18n="shared.m196">De la clip la moment continuu.</h1>
+        <p class="lede" data-i18n="shared.m197">Ecrane reale din aplicația curentă: fluxul în doi pași al Modului simplu, controalele de tăiere, îmbinare și randare ale Modului avansat, raportul Testului hardware și un videoclip alăturat cu o repetare brută față de exportul fără cusur al aplicației.</p>
+        <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m002">Modul simplu</span><h2 data-i18n="seamless-video-looper.examples.m003">Alege un clip. Obține o buclă cu scor.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m004">Modul simplu caută și randează automat variante de buclă cu scor. Ecranul său cu rezultate evaluează cea mai bună buclă — aici, Loop quality Good la 87%, netezită cu AI — și oferă Salvează în galerie și Share, cu o evaluare cu stele pentru rezultat.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-entry.webp" width="540" height="1200" alt="Ecranul de intrare al Modului simplu: „Select a video to create a seamless loop” cu un buton Select Video." decoding="async" data-i18n-alt="seamless-video-looper.examples.a008"><figcaption data-i18n="seamless-video-looper.examples.m005"><strong>Selectează un videoclip.</strong> Modul simplu pornește de la o singură alegere — fără setări de configurat înainte.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-easy-results.webp" width="540" height="1200" alt="Ecranul cu rezultate al Modului simplu: o buclă „Best overall” evaluată Loop quality Good, 87%, 5,0 secunde și netezită cu AI, cu un rând de evaluare cu stele și butoanele Save to gallery și Share." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a009"><figcaption data-i18n="seamless-video-looper.examples.m006"><strong>Salvează cea mai bună buclă.</strong> Rezultatul de top are scor și este gata de salvat în galeria ta sau de distribuit, iar îl poți evalua cu rândul de stele.</figcaption></figure>
+        </div>
+        <figure class="loop-demo">
+          <video autoplay loop muted playsinline preload="metadata" width="640" height="320" poster="/assets/img/looper/loop-demo-2-compare-poster.jpg" aria-label="Videoclip alăturat: în stânga, clipul sursă pur și simplu repetat, cu o tăietură directă la îmbinare; în dreapta, bucla fără cusur exportată de aplicație din același clip." data-i18n-aria-label="seamless-video-looper.examples.a010">
+            <source src="/assets/img/looper/loop-demo-2-compare.webm" type="video/webm">
+            <source src="/assets/img/looper/loop-demo-2-compare.mp4" type="video/mp4">
+          </video>
+          <figcaption data-i18n="seamless-video-looper.examples.m007"><strong>Repetare brută vs. buclă fără cusur.</strong> Stânga: clipul sursă pur și simplu repetat — fii atent la tăietura directă de la îmbinare. Dreapta: bucla exportată de aplicație din același clip. Ambele jumătăți sunt filmări reale: sursa și rezultatul randat chiar de aplicație.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m008">Controale avansate</span><h2 data-i18n="seamless-video-looper.examples.m009">Modelează îmbinarea chiar tu.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m010">Modul avansat expune întregul flux de lucru: alege un clip și un preset, caută puncte de buclă, compară candidații cu scor sau stabilește o tăietură personalizată, alege dintre cinci metode de îmbinare și opțiunile de stabilizare, apoi randează.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-entry.webp" width="540" height="1200" alt="Ecranul de intrare al Modului avansat, care arată cardul cu metadatele clipului selectat — 5,0 secunde, 1280 pe 1280, 24 de cadre pe secundă — cu un meniu derulant Preset și butoanele Change Video și Next." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a011"><figcaption data-i18n="seamless-video-looper.examples.m011"><strong>Alege un clip.</strong> Verifică-i durata, rezoluția și rata de cadre și alege un preset înainte de a începe.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-cut.webp" width="540" height="1200" alt="Setările Find Loop Points din Modul avansat: Search Mode setat la At Edges, un selector de metrică a calității, un control Start window și un buton Start Search." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a012"><figcaption data-i18n="seamless-video-looper.examples.m012"><strong>Stabilește căutarea.</strong> Alege unde și cum caută aplicația punctele de buclă.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-candidates.webp" width="540" height="1200" alt="Punctele de buclă candidate din Modul avansat: „3 candidates found”, fiecare cu un scor de continuitate și intervale de cadre A/B, plus o opțiune Custom cut." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a013"><figcaption data-i18n="seamless-video-looper.examples.m013"><strong>Compară candidații.</strong> Previzualizează tăieturile cu scor sau definește o tăietură personalizată proprie.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-synthesis.webp" width="540" height="1200" alt="Setările Synthesis din Modul avansat: opțiunea Blend method are valoarea AI Interpolation, Blend Frames 14 și opțiuni de stabilizare a îmbinării pentru mod, margini și urmărirea mișcării." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a014"><figcaption data-i18n="seamless-video-looper.examples.m014"><strong>Amestecă și aliniază.</strong> Ajustează metoda și cadrele de amestecare și modul în care este stabilizată îmbinarea.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-advanced-render.webp" width="540" height="1200" alt="Ecranul de randare finalizată din Modul avansat, derulat la acțiunile sale: Share, Save to gallery, New Loop și Save as Preset, cu un rând de evaluare cu stele." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a015"><figcaption data-i18n="seamless-video-looper.examples.m015"><strong>Privește rezultatul.</strong> Inspectează bucla finalizată, apoi salveaz-o în galerie, distribuie-o sau stochează setările ca preset.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m016">Test hardware</span><h2 data-i18n="seamless-video-looper.examples.m017">Adaptează lucrul la dispozitiv.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m018">Testul hardware evaluează dispozitivul și listează ce backend-uri de mișcare și interpolare funcționează pe el, astfel încât aplicația să poată alege setări pe care hardware-ul le poate rula cu adevărat.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test.webp" width="540" height="1200" alt="Ecranul cu rezultatele Testului hardware din versiunea 1.10.0 a aplicației (build 35): nivel de performanță Amber, scor 75 din 100, cu timpi de scalare, decodare și codare. Modelul de dispozitiv afișat este sdk_gphone64_x86_64, un emulator Android." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a016"><figcaption data-i18n="seamless-video-looper.examples.m019"><strong>Rezumatul.</strong> Un nivel de performanță și un scor, cu timpi pentru fiecare componentă.</figcaption></figure>
+          <figure class="shot"><img src="/assets/img/looper/shot-hardware-test-backends.webp" width="540" height="1200" alt="Ecranul Test hardware derulat la tabelul ML Backends: rândurile RIFE și NeuFlow cu intrări ncnn GPU, NNAPI, ORT CPU și MNN CPU, timpi de inițializare și inferență și marcaje Skipped." loading="lazy" decoding="async" data-i18n-alt="seamless-video-looper.examples.a017"><figcaption data-i18n="seamless-video-looper.examples.m020"><strong>Backend-urile.</strong> Ce backend-uri de interpolare s-au inițializat, cât de repede rulează și care au fost omise.</figcaption></figure>
+        </div>
+        <p class="section-intro mt-24" data-i18n="seamless-video-looper.examples.m021">Aceste două capturi provin dintr-un emulator Android — raportul numește modelul emulatorului, sdk_gphone64_x86_64 — așa că citește-le ca ilustrații ale ecranului. Pe telefonul tău, același raport numește dispozitivul tău.</p>
+      </div>
+    </section>
+
+    <section class="section sand">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="seamless-video-looper.examples.m022">Ghid de filmare</span><h2 data-i18n="seamless-video-looper.examples.m023">Începe acolo unde mișcarea poate continua.</h2></div>
+          <p class="section-intro" data-i18n="seamless-video-looper.examples.m024">O buclă bună este deja latentă în scenă. Aplicația te ajută să o găsești și să o finalizezi.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m025">ÎNCEPUT BUN</span><h3 data-i18n="seamless-video-looper.examples.m026">Apă, foc, nori, frunziș</h3><p data-i18n="seamless-video-looper.examples.m027">Mișcarea organică continuă îi dă îmbinării loc să dispară.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m028">ÎNCEARCĂ CÂTEVA TĂIETURI</span><h3 data-i18n="seamless-video-looper.examples.m029">Derivă și zoom lent</h3><p data-i18n="seamless-video-looper.examples.m030">Alinierea poate ajuta atunci când camera se mișcă ușor prin cadru.</p></article>
+          <article class="card"><span class="kicker" data-i18n="seamless-video-looper.examples.m031">MAI DIFICIL</span><h3 data-i18n="seamless-video-looper.examples.m032">Încrucișări și ocluzie</h3><p data-i18n="seamless-video-looper.examples.m033">O persoană sau un obiect care traversează îmbinarea se poate dubla, îndoi sau dezvălui tranziția.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="narrow">
+        <span class="eyebrow" data-i18n="seamless-video-looper.examples.m034">Un ritm util</span>
+        <h2 data-i18n="seamless-video-looper.examples.m035">Previzualizează mai mult de un răspuns.</h2>
+        <p class="lede" data-i18n="seamless-video-looper.examples.m036">Un scor mare este un punct de plecare solid, dar bucla potrivită depinde de scenă. Privește mișcarea, ascultă sunetul și alege candidatul care pare natural.</p>
+        <p class="mt-24" data-i18n="seamless-video-looper.examples.m037"><a class="button primary" data-cta="looper" href="https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Descarcă din Google Play <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m198">SciNTech</p>
+          <p class="fine" data-i18n="shared.m199">Instrumente Android utile, construite pe știință, care funcționează offline — și spun deschis unde nu reușesc.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m200">Aplicații</p>
+          <a href="/ro/watermark-remover/" data-i18n="shared.m201">Watermark Remover</a>
+          <a href="/ro/seamless-video-looper/" data-i18n="shared.m202">Seamless Video Looper</a>
+          <a href="/ro/pic2ink/" data-i18n="shared.m203">Pic2Ink</a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m204">SciNTech</p>
+          <a href="/ro/about/" data-i18n="shared.m205">Despre și valori</a>
+          <a href="/ro/changelog/" data-i18n="shared.m206">Jurnal de modificări</a>
+          <a href="/ro/compatibility/" data-i18n="shared.m207">Compatibilitate</a>
+          <a href="/ro/privacy/" data-i18n="shared.m208">Confidențialitate</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m209">Toate aplicațiile SciNTech pe Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m210">Întrebările și rapoartele trec prin butonul Send Feedback al aplicației, din colțul din dreapta jos al ecranului. Acest site nu setează cookie-uri și nu încarcă instrumente de analiză.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Poziția separatorului: intrarea în stânga, restaurată în dreapta", "shared.cmp.zoom": "Zoom la 100 %", "shared.ex.clean": "Curată", "shared.ex.clean_picture": "Imaginea {which} curată", "shared.ex.closer": "Mai aproape de imaginile reale", "shared.ex.declined_badge": "Refuzat — ambele imagini au rămas nemodificate.", "shared.ex.further": "Mai departe de imaginile reale", "shared.ex.heat_map": "Hartă termică", "shared.ex.heat_picture": "Hartă termică, imaginea {which}", "shared.ex.input": "Intrare", "shared.ex.marked_picture": "Imaginea {which} marcată", "shared.ex.output": "Ieșire", "shared.ex.picture": "Imagine", "shared.ex.repeating_mark": "Semn repetitiv", "shared.ex.restored": "Restaurată", "shared.ex.restored_picture": "Imaginea {which} restaurată", "shared.ex.route.file": "fișier de filigran", "shared.ex.route.saved": "semn salvat (învățat din 8 fotografii)", "shared.ex.route.two": "două fotografii", "shared.ex.show": "Arată", "shared.ex.single_mark": "Semn unic", "shared.ex.synthetic_method": "Sintetic. Metoda: {method}.", "shared.ex.watermark_file_alt": "Fișierul de filigran, afișat peste un fundal în carouri"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

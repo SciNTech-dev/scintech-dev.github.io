@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.compatibility.m001">Pic2Ink 相容性——相框、需求與常見問題</title>
+  <meta name="description" content="Pic2Ink 的 53 款相框目錄（已測試與未測試）、電視投放、Android 7.0+ 需求、NFC 與 Wi-Fi 設定，以及常見問題。" data-i18n-content="pic2ink.compatibility.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/zh-TW/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Pic2Ink 相容性——相框、需求與常見問題" data-i18n-content="pic2ink.compatibility.a002">
+  <meta property="og:description" content="Pic2Ink 的 53 款相框目錄（已測試與未測試）、電視投放、Android 7.0+ 需求、NFC 與 Wi-Fi 設定，以及常見問題。" data-i18n-content="pic2ink.compatibility.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/zh-TW/pic2ink/compatibility/">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink：將照片傳送到 NFC 與 Wi-Fi 電子紙相框，像素精準且可離線使用。" data-i18n-content="pic2ink.compatibility.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="pic2ink.compatibility.j001,pic2ink.compatibility.j002,pic2ink.compatibility.j003,pic2ink.compatibility.j004,pic2ink.compatibility.j005,pic2ink.compatibility.j006,pic2ink.compatibility.j007,pic2ink.compatibility.j008,pic2ink.compatibility.j009,pic2ink.compatibility.j010">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pic2Ink",
+          "item": "https://scintech-dev.github.io/pic2ink/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compatibility",
+          "item": "https://scintech-dev.github.io/pic2ink/compatibility/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my frame work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "請查看上方的表格。已用 Pic2Ink 測試過兩款相框：透過 NFC 的 Tapmora Spectra 6，以及透過家庭 Wi-Fi 的 Bigme F7 Pro。透過 Bigme 自身熱點傳送的功能已建置，但尚未記錄為已測試。其他每個項目都使用 DITHR 為其提供的設定檔與通訊協定，且尚未以 Pic2Ink 試用過。Bigme F7（非 Pro）不受支援，Pic2Ink 也不適用於 Kindle 或 Kobo。目錄中有兩款 Xteink 電子書閱讀器可供 PNG 匯出，且尚未經過測試。不在表格中的相框仍可能被 Auto-detect 識別，但該功能為實驗性。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the frame look different from the preview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "預覽顯示的正是要傳送的像素與墨水。如果你輕觸的相框有自己已儲存的量測值，照片會在傳送前針對該相框重新準備。如果相框上的照片偏移、邊緣被切掉或亂碼，邊框可能遮住了部分像素（請使用 Calibrate screen），或者相框可能需要不同的設定檔。Calibrate screen 會同時量測邊框與墨水。傳送意見回饋時勾選 App logs，記錄會顯示每個 NFC 步驟。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why “sent, not confirmed”?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "對於 NFC 相框，這表示應用程式已傳送圖像，但沒有收到相框表示其畫面更新已完成的回報。看看相框：照片可能還是已經送達。系統不會自動重試，所以如果沒有送達，請再傳送一次。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Calibrate screen for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "許多相框會把幾個邊緣像素藏在邊框下，而且每台裝置都不同；墨水在不同面板上的呈現也不同。Calibrate screen 會將一張測試圖傳送到相框。你拍一張或多張它的照片（最多六張，使用 Take photo 或挑選器），應用程式會保留最佳判讀結果：每條邊緣遮住多少像素，以及墨水的呈現效果。在這些數值為該相框儲存前，一張邊框檢查圖會在相框上確認它們。啟用 Use visible area only（預設開啟）後，照片會被放置在你看得到的區域；Match this frame 會使用量測到的墨水。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it show a picture on my TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，在同一個 Wi-Fi 上的電視或智慧顯示器上：在裝置清單的「TVs and displays (Wi-Fi)」下選擇它。支援 Google Cast（Chromecast、Google TV、Nest Hub）與 DLNA 電視；Roku 與 AirPlay 為實驗性功能。目前已試用：一台 Google Nest Hub 與一台 Samsung 電視，透過 Google Cast。DLNA 僅對測試接收器試用過，Roku 與 AirPlay 尚未在實體裝置上試用。照片會以螢幕的形狀傳送，呈現為照片或帶有電子紙外觀。Google Cast 螢幕會在一段時間後自行結束投放。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My Bigme frame went back to an older picture.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "這發生在相框那一端：它來自 Bigme 的應用程式或雲端，不是 Pic2Ink。應用程式在傳送後會檢查相框，當它看到照片變回去時會顯示通知。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。準備照片並透過 NFC 傳送不需要連線；Wi-Fi 相框與電視需要你的 Wi-Fi，但不需要網際網路。投放到 Google Cast 裝置也會使用 Google 的 Cast 軟體，它會向 Google 傳送技術事件資料。回報會使用網際網路：你傳送的意見回饋，以及自動的當機、失敗與自我測試回報，你可以在「設定」中關閉它們（當機與失敗；自我測試）。如果手機離線，回報會留在手機上，稍後再傳送。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What leaves the phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "你的照片只會傳送到你傳送給它的相框或螢幕。當機、失敗與自我測試回報（不含照片或檔案名稱）預設開啟，在「設定」中有兩個開關（當機與失敗；自我測試）；意見回饋只有在你傳送時才會送出，其螢幕截圖（預設勾選）若你的照片正在畫面上，會顯示它；取消勾選即可不附上。詳情請見隱私頁面。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的，Pic2Ink 免費——無廣告、不需要帳號，也沒有任何東西要買——而且它在 Google Play 上向所有人提供。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Pic2Ink made by the frame’s maker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。Pic2Ink 由 SciNTech 製作，以 redphx 的 DITHR 為基礎（MIT 授權）。品牌名稱屬於其各自所有者；Pic2Ink 與任何相框製造商均無關聯，也未獲其背書。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m460">跳至內容</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="主要" data-i18n-aria-label="pic2ink.compatibility.a005">
+      <a class="brand" href="/zh-TW/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m461">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m462"><a class="nav-app" data-app-link="wmr" href="/zh-TW/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/zh-TW/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/zh-TW/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/zh-TW/about/">關於</a> <a href="/zh-TW/changelog/">更新紀錄</a> <a href="/zh-TW/compatibility/">相容性</a> <a href="/zh-TW/privacy/">隱私權</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m463">深色主題</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="zh-TW" dir="ltr">繁體中文 (台灣)</span></summary><ul><li><a href="/pic2ink/compatibility/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/compatibility/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/compatibility/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/compatibility/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/compatibility/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/compatibility/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/compatibility/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/compatibility/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/compatibility/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/compatibility/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/compatibility/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/compatibility/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/compatibility/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/compatibility/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/compatibility/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/compatibility/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/compatibility/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/compatibility/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/compatibility/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/compatibility/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/compatibility/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/compatibility/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/compatibility/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/compatibility/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/compatibility/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/compatibility/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW" aria-current="true">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.compatibility.a006">
+    <div class="wrap" data-i18n="shared.m464"><a href="/zh-TW/pic2ink/">首頁</a> <a href="/zh-TW/pic2ink/how-it-works/">運作方式</a> <a href="/zh-TW/pic2ink/compatibility/" aria-current="page">相容性</a> <a href="/zh-TW/pic2ink/privacy/">隱私權</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">在 Google Play 取得 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="麵包屑導覽" data-i18n-aria-label="pic2ink.compatibility.a007"><ol><li data-i18n="shared.m465"><a href="/zh-TW/">SciNTech</a></li><li data-i18n="shared.m466"><a href="/zh-TW/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m467">相容性</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m468">相容性與常見問題</span>
+        <h1 data-i18n="pic2ink.compatibility.m002">哪些相框，已測試還是未測試。</h1>
+        <p class="lede" data-i18n="pic2ink.compatibility.m003">一支 Android 手機、目錄中的一款相框或你 Wi-Fi 上的一台電視，以及一張照片。哪些相框在目錄中，以及已測試的兩款，都在下方。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="facts-title">
+      <div class="wrap">
+        <h2 id="facts-title" data-i18n="pic2ink.compatibility.m004">重點摘要</h2>
+        <div class="table-wrap mt-28">
+          <table>
+            <caption data-i18n="pic2ink.compatibility.m005">取自應用程式版本 <!--app-version:pic2ink-->0.7.3<!--/app-version--> 的原始碼。</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m006">主題</th><th scope="col" data-i18n="pic2ink.compatibility.m007">實際情況</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m008">Android 版本</th><td data-i18n="pic2ink.compatibility.m009">Android 7.0（API 24）或更新版本。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m010">NFC</th><td data-i18n="pic2ink.compatibility.m011">傳送到 NFC 相框時需要。用於 Wi-Fi 相框、電視，或為接受檔案的裝置匯出 PNG 時不需要。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m012">Wi-Fi</th><td data-i18n="pic2ink.compatibility.m013">Bigme F7 Pro：用 Bigme 的應用程式設定一次，與手機連上同一個 2.4 GHz Wi-Fi；或者，在 Android 10 及更新版本上，透過相框自身的熱點。TVs and displays (Wi-Fi)：與手機連上同一個 Wi-Fi。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m014">輸入的照片</th><td data-i18n="pic2ink.compatibility.m015">在 Android 的照片挑選器中選擇，或從其他應用程式分享到 Pic2Ink。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m016">輸出的照片</th><td data-i18n="pic2ink.compatibility.m017">透過 NFC 或 Wi-Fi 傳送到相框，透過 Wi-Fi 傳送到電視或顯示器，或以裝置的精確大小儲存為 PNG，存放在 Documents/Pic2Ink。</td></tr>
+              <tr><th scope="row" data-i18n="shared.m469">權限</th><td data-i18n="pic2ink.compatibility.m018">NFC；網際網路，用於傳送你提交的意見回饋與自動的當機、失敗與自我測試回報（「設定」中有兩個開關：當機與失敗；自我測試），以及連上你家庭網路上的一款 Wi-Fi 相框或一台電視；Wi-Fi 權限，用於找到它們並加入 Bigme 相框自身的熱點（在 Android 10 到 12 上，Android 將此計為位置權限；應用程式不會讀取你的位置）；Android 12 及更舊版本上的儲存空間，僅用於儲存匯出檔案。應用程式不會瀏覽你的照片圖庫。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m019">連線</th><td data-i18n="pic2ink.compatibility.m020">準備照片或將其傳送到相框不需要網際網路。NFC 相框完全不需要網路；Wi-Fi 相框與電視需要你的 Wi-Fi，且只會連線到該網路上的位址。投放到 Google Cast 裝置會使用 Google 的 Cast 軟體，它會向 Google 傳送技術事件資料。</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m021">帳號與價格</th><td data-i18n="pic2ink.compatibility.m022">不需要帳號。免費、無廣告，也沒有任何東西要買。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" aria-labelledby="frames">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="pic2ink.compatibility.m023">相框</span><h2 id="frames" data-i18n="pic2ink.compatibility.m024">已測試，且在目錄中。</h2></div>
+          <p class="section-intro" data-i18n="pic2ink.compatibility.m025">目錄來自 DITHR，加上 Pic2Ink 為 Tapmora 相框與 Bigme F7 Pro 提供的自有設定檔，並在此由應用程式自身的清單產生，因此這張表格與應用程式的裝置挑選器一致。<strong>已測試</strong>表示已使用 Pic2Ink 傳送到實體相框並獲確認。一款相框只有在獲得擁有者或測試人員附日期的確認後，才會移至已測試。TVs and displays (Wi-Fi)是在你的 Wi-Fi 上找到的，而不是列出的；它們在下方的<a href="#faq-tv">問題</a>中。</p>
+        </div>
+        <nav class="jump-links" aria-label="跳到連線群組" data-i18n="pic2ink.compatibility.m026" data-i18n-aria-label="pic2ink.compatibility.a008"><a href="#frames-nfc">NFC · 31</a> <a href="#frames-wifi">Wi-Fi · 1</a> <a href="#frames-file">檔案匯出 · 21</a></nav>
+        <div class="table-wrap">
+          <table class="frames">
+            <caption class="sr-only" data-i18n="pic2ink.compatibility.m027">Pic2Ink 目錄中的相框與顯示器：31 個 NFC 項目、1 款 Wi-Fi 相框與 21 款檔案匯出裝置；2 款已用 Pic2Ink 測試。</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m028">品牌</th><th scope="col" data-i18n="pic2ink.compatibility.m029">型號</th><th scope="col" data-i18n="pic2ink.compatibility.m030">墨水</th><th scope="col" data-i18n="pic2ink.compatibility.m031">像素</th><th scope="col" data-i18n="pic2ink.compatibility.m032">連線</th><th scope="col" data-i18n="pic2ink.compatibility.m033">狀態</th></tr></thead>
+            <tbody id="frames-nfc">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m034">NFC · 31 個項目（1 個已測試，30 個未測試）</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m035">Tapmora</td><td data-i18n="pic2ink.compatibility.m036">2.8&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m037">Spectra 6（六種墨水）</td><td>304&#215;400</td><td data-i18n="pic2ink.compatibility.m038">NFC</td><td data-i18n="pic2ink.compatibility.m039"><strong>已測試</strong></td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m040">DIY</td><td data-i18n="pic2ink.compatibility.m041">Magnetic Eink 3.97&quot; Display</td><td data-i18n="pic2ink.compatibility.m042">黑、白、紅、黃</td><td>528&#215;768</td><td data-i18n="pic2ink.compatibility.m043">NFC</td><td data-i18n="pic2ink.compatibility.m044">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m045">EZ Sign</td><td data-i18n="pic2ink.compatibility.m046">2.13&quot; Display</td><td data-i18n="pic2ink.compatibility.m047">黑、白、紅、黃</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m048">NFC</td><td data-i18n="pic2ink.compatibility.m049">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m050">EZ Sign</td><td data-i18n="pic2ink.compatibility.m051">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m052">黑、白</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m053">NFC</td><td data-i18n="pic2ink.compatibility.m054">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m055">EZ Sign</td><td data-i18n="pic2ink.compatibility.m056">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m057">黑、白、紅、黃</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m058">NFC</td><td data-i18n="pic2ink.compatibility.m059">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m060">EZ Sign</td><td data-i18n="pic2ink.compatibility.m061">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m062">黑、白</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m063">NFC</td><td data-i18n="pic2ink.compatibility.m064">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m065">EZ Sign</td><td data-i18n="pic2ink.compatibility.m066">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m067">黑、白、紅、黃</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m068">NFC</td><td data-i18n="pic2ink.compatibility.m069">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m070">Good Display</td><td data-i18n="pic2ink.compatibility.m071">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m072">黑、白</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m073">NFC</td><td data-i18n="pic2ink.compatibility.m074">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m075">Good Display</td><td data-i18n="pic2ink.compatibility.m076">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m077">黑、白、紅、黃</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m078">NFC</td><td data-i18n="pic2ink.compatibility.m079">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m080">Good Display</td><td data-i18n="pic2ink.compatibility.m081">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m082">黑、白、紅、黃</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m083">NFC</td><td data-i18n="pic2ink.compatibility.m084">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m085">Good Display</td><td data-i18n="pic2ink.compatibility.m086">1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m087">黑、白</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m088">NFC</td><td data-i18n="pic2ink.compatibility.m089">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m090">Good Display</td><td data-i18n="pic2ink.compatibility.m091">Hi-Res 1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m092">黑、白、紅、黃</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m093">NFC</td><td data-i18n="pic2ink.compatibility.m094">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m095">Good Display</td><td data-i18n="pic2ink.compatibility.m096">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m097">黑、白</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m098">NFC</td><td data-i18n="pic2ink.compatibility.m099">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m100">Good Display</td><td data-i18n="pic2ink.compatibility.m101">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m102">黑、白、紅、黃</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m103">NFC</td><td data-i18n="pic2ink.compatibility.m104">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m105">Good Display</td><td data-i18n="pic2ink.compatibility.m106">2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m107">黑、白</td><td>296&#215;152</td><td data-i18n="pic2ink.compatibility.m108">NFC</td><td data-i18n="pic2ink.compatibility.m109">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m110">Good Display</td><td data-i18n="pic2ink.compatibility.m111">Hi-Res 2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m112">黑、白、紅、黃</td><td>360&#215;184</td><td data-i18n="pic2ink.compatibility.m113">NFC</td><td data-i18n="pic2ink.compatibility.m114">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m115">Good Display</td><td data-i18n="pic2ink.compatibility.m116">2.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m117">黑、白</td><td>264&#215;176</td><td data-i18n="pic2ink.compatibility.m118">NFC</td><td data-i18n="pic2ink.compatibility.m119">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m120">Good Display</td><td data-i18n="pic2ink.compatibility.m121">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m122">黑、白</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m123">NFC</td><td data-i18n="pic2ink.compatibility.m124">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m125">Good Display</td><td data-i18n="pic2ink.compatibility.m126">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m127">黑、白、紅、黃</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m128">NFC</td><td data-i18n="pic2ink.compatibility.m129">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m130">Good Display</td><td data-i18n="pic2ink.compatibility.m131">Hi-Res 2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m132">黑、白、紅、黃</td><td>384&#215;168</td><td data-i18n="pic2ink.compatibility.m133">NFC</td><td data-i18n="pic2ink.compatibility.m134">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m135">Good Display</td><td data-i18n="pic2ink.compatibility.m136">3.6&quot; Badge</td><td data-i18n="pic2ink.compatibility.m137">Spectra 6（六種墨水）</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m138">NFC</td><td data-i18n="pic2ink.compatibility.m139">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m140">Good Display</td><td data-i18n="pic2ink.compatibility.m141">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m142">黑、白</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m143">NFC</td><td data-i18n="pic2ink.compatibility.m144">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m145">Good Display</td><td data-i18n="pic2ink.compatibility.m146">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m147">黑、白、紅、黃</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m148">NFC</td><td data-i18n="pic2ink.compatibility.m149">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m150">Good Display</td><td data-i18n="pic2ink.compatibility.m151">4.2&quot; ESL</td><td data-i18n="pic2ink.compatibility.m152">黑、白</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m153">NFC</td><td data-i18n="pic2ink.compatibility.m154">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m155">Good Display</td><td data-i18n="pic2ink.compatibility.m156">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m157">黑、白</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m158">NFC</td><td data-i18n="pic2ink.compatibility.m159">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m160">Good Display</td><td data-i18n="pic2ink.compatibility.m161">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m162">黑、白、紅、黃</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m163">NFC</td><td data-i18n="pic2ink.compatibility.m164">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m165">Hipoink</td><td data-i18n="pic2ink.compatibility.m166">Einky 1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m167">黑、白、紅、黃</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m168">NFC</td><td data-i18n="pic2ink.compatibility.m169">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m170">Hipoink</td><td data-i18n="pic2ink.compatibility.m171">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m172">黑、白、紅、黃</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m173">NFC</td><td data-i18n="pic2ink.compatibility.m174">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m175">Reink</td><td data-i18n="pic2ink.compatibility.m176">iPhone case C1 3.7&quot;</td><td data-i18n="pic2ink.compatibility.m177">黑、白、紅、黃</td><td>240&#215;416</td><td data-i18n="pic2ink.compatibility.m178">NFC</td><td data-i18n="pic2ink.compatibility.m179">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m180">Waveshare</td><td data-i18n="pic2ink.compatibility.m181">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m182">黑、白、紅、黃</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m183">NFC</td><td data-i18n="pic2ink.compatibility.m184">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m185">Xteink</td><td data-i18n="pic2ink.compatibility.m186">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m187">黑、白、紅、黃</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m188">NFC</td><td data-i18n="pic2ink.compatibility.m189">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            </tbody>
+            <tbody id="frames-wifi">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m190">Wi-Fi · 1 個項目（1 個已測試）</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m191">Bigme</td><td data-i18n="pic2ink.compatibility.m192">F7 Pro 7.5&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m193">Spectra 6（六種墨水）</td><td>600&#215;1024</td><td data-i18n="pic2ink.compatibility.m194">Wi-Fi</td><td data-i18n="pic2ink.compatibility.m195"><strong>已測試</strong></td></tr>
+            </tbody>
+            <tbody id="frames-file">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m196">檔案匯出 · 21 個項目（PNG 匯出，未測試）</th></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m197">M5Stack</td><td data-i18n="pic2ink.compatibility.m198">Cardputer Adv 1.14&quot;</td><td data-i18n="pic2ink.compatibility.m199">全彩</td><td>240&#215;135</td><td data-i18n="pic2ink.compatibility.m200">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m201">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m202">M5Stack</td><td data-i18n="pic2ink.compatibility.m203">Cardputer Zero 1.9&quot;</td><td data-i18n="pic2ink.compatibility.m204">全彩</td><td>320&#215;170</td><td data-i18n="pic2ink.compatibility.m205">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m206">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m207">M5Stack</td><td data-i18n="pic2ink.compatibility.m208">PaperMono 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m209">4 階灰階</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m210">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m211">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m212">M5Stack</td><td data-i18n="pic2ink.compatibility.m213">PaperColor 4&quot;</td><td data-i18n="pic2ink.compatibility.m214">Spectra 6（六種墨水）</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m215">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m216">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m217">M5Stack</td><td data-i18n="pic2ink.compatibility.m218">M5Paper 4.7&quot;</td><td data-i18n="pic2ink.compatibility.m219">16 階灰階</td><td>540&#215;960</td><td data-i18n="pic2ink.compatibility.m220">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m221">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m222">PICPAK</td><td data-i18n="pic2ink.compatibility.m223">Mini E-Ink Album 4.2&quot;</td><td data-i18n="pic2ink.compatibility.m224">黑、白、紅、黃</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m225">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m226">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m227">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m228">Sticky 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m229">4 階灰階</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m230">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m231">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m232">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m233">reTerminal E1002 7.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m234">Spectra 6（六種墨水）</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m235">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m236">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m237">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m238">reTerminal E1001 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m239">16 階灰階</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m240">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m241">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m242">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m243">reTerminal E1003 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m244">16 階灰階</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m245">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m246">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m247">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m248">reTerminal E1004 13.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m249">Spectra 6（六種墨水）</td><td>1200&#215;1600</td><td data-i18n="pic2ink.compatibility.m250">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m251">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m252">TRMNL</td><td data-i18n="pic2ink.compatibility.m253">BWRY 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m254">黑、白、紅、黃</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m255">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m256">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m257">TRMNL</td><td data-i18n="pic2ink.compatibility.m258">OG 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m259">4 階灰階</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m260">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m261">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m262">TRMNL</td><td data-i18n="pic2ink.compatibility.m263">X 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m264">16 階灰階</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m265">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m266">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m267">VidaBay</td><td data-i18n="pic2ink.compatibility.m268">Snap 2.67&quot;</td><td data-i18n="pic2ink.compatibility.m269">黑、白、紅、黃</td><td>400&#215;400</td><td data-i18n="pic2ink.compatibility.m270">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m271">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m272">Waveshare</td><td data-i18n="pic2ink.compatibility.m273">RLCD 4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m274">黑、白</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m275">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m276">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m277">Waveshare</td><td data-i18n="pic2ink.compatibility.m278">ESP32-S3-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m279">Spectra 6（六種墨水）</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m280">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m281">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m282">Waveshare</td><td data-i18n="pic2ink.compatibility.m283">PhotoPainter (B) 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m284">Spectra 6（六種墨水）</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m285">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m286">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m287">Waveshare</td><td data-i18n="pic2ink.compatibility.m288">Rpi-Zero-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m289">Spectra 6（六種墨水）</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m290">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m291">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m292">Xteink</td><td data-i18n="pic2ink.compatibility.m293">X3 3.7&quot; eReader</td><td data-i18n="pic2ink.compatibility.m294">4 階灰階</td><td>528&#215;792</td><td data-i18n="pic2ink.compatibility.m295">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m296">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m297">Xteink</td><td data-i18n="pic2ink.compatibility.m298">X4 4.3&quot; eReader</td><td data-i18n="pic2ink.compatibility.m299">4 階灰階</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m300">檔案（PNG）</td><td data-i18n="pic2ink.compatibility.m301">已收錄於目錄，尚未以 Pic2Ink 測試</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <div class="narrow">
+        <h2 id="faq" data-i18n="pic2ink.compatibility.m302">問題</h2>
+        <div class="faq mt-28">
+          <details id="faq-frame"><summary data-i18n="pic2ink.compatibility.m303">我的相框可以用嗎？</summary><p data-i18n="pic2ink.compatibility.m304">請查看上方的表格。已用 Pic2Ink 測試過兩款相框：透過 NFC 的 Tapmora Spectra 6，以及透過家庭 Wi-Fi 的 Bigme F7 Pro。透過 Bigme 自身熱點傳送的功能已建置，但尚未記錄為已測試。其他每個項目都使用 DITHR 為其提供的設定檔與通訊協定，且尚未以 Pic2Ink 試用過。Bigme F7（非 Pro）不受支援，Pic2Ink 也不適用於 Kindle 或 Kobo。目錄中有兩款 Xteink 電子書閱讀器可供 PNG 匯出，且尚未經過測試。不在表格中的相框仍可能被 Auto-detect 識別，但該功能為實驗性。</p></details>
+          <details id="faq-preview"><summary data-i18n="pic2ink.compatibility.m305">為什麼相框看起來與預覽不同？</summary><p data-i18n="pic2ink.compatibility.m306">預覽顯示的正是要傳送的像素與墨水。如果你輕觸的相框有自己已儲存的量測值，照片會在傳送前針對該相框重新準備。如果相框上的照片偏移、邊緣被切掉或亂碼，邊框可能遮住了部分像素（請使用 Calibrate screen），或者相框可能需要不同的設定檔。Calibrate screen 會同時量測邊框與墨水。傳送意見回饋時勾選 App logs，記錄會顯示每個 NFC 步驟。</p></details>
+          <details id="faq-confirmed"><summary data-i18n="pic2ink.compatibility.m307">為什麼是「已送出，但未獲確認」？</summary><p data-i18n="pic2ink.compatibility.m308">對於 NFC 相框，這表示應用程式已傳送圖像，但沒有收到相框表示其畫面更新已完成的回報。看看相框：照片可能還是已經送達。系統不會自動重試，所以如果沒有送達，請再傳送一次。</p></details>
+          <details id="faq-bezel"><summary data-i18n="pic2ink.compatibility.m309">Calibrate screen 是做什麼用的？</summary><p data-i18n="pic2ink.compatibility.m310">許多相框會把幾個邊緣像素藏在邊框下，而且每台裝置都不同；墨水在不同面板上的呈現也不同。Calibrate screen 會將一張測試圖傳送到相框。你拍一張或多張它的照片（最多六張，使用 Take photo 或挑選器），應用程式會保留最佳判讀結果：每條邊緣遮住多少像素，以及墨水的呈現效果。在這些數值為該相框儲存前，一張邊框檢查圖會在相框上確認它們。啟用 Use visible area only（預設開啟）後，照片會被放置在你看得到的區域；Match this frame 會使用量測到的墨水。</p></details>
+          <details id="faq-tv"><summary data-i18n="pic2ink.compatibility.m311">它能在我的電視上顯示照片嗎？</summary><p data-i18n="pic2ink.compatibility.m312">可以，在同一個 Wi-Fi 上的電視或智慧顯示器上：在裝置清單的「TVs and displays (Wi-Fi)」下選擇它。支援 Google Cast（Chromecast、Google TV、Nest Hub）與 DLNA 電視；Roku 與 AirPlay 為實驗性功能。目前已試用：一台 Google Nest Hub 與一台 Samsung 電視，透過 Google Cast。DLNA 僅對測試接收器試用過，Roku 與 AirPlay 尚未在實體裝置上試用。照片會以螢幕的形狀傳送，呈現為照片或帶有電子紙外觀。Google Cast 螢幕會在一段時間後自行結束投放。</p></details>
+          <details id="faq-bigme"><summary data-i18n="pic2ink.compatibility.m313">我的 Bigme 相框變回了一張較舊的照片。</summary><p data-i18n="pic2ink.compatibility.m314">這發生在相框那一端：它來自 Bigme 的應用程式或雲端，不是 Pic2Ink。應用程式在傳送後會檢查相框，當它看到照片變回去時會顯示通知。</p></details>
+          <details id="faq-offline"><summary data-i18n="pic2ink.compatibility.m315">沒有網路也能運作嗎？</summary><p data-i18n="pic2ink.compatibility.m316">可以。準備照片並透過 NFC 傳送不需要連線；Wi-Fi 相框與電視需要你的 Wi-Fi，但不需要網際網路。投放到 Google Cast 裝置也會使用 Google 的 Cast 軟體，它會向 Google 傳送技術事件資料。回報會使用網際網路：你傳送的意見回饋，以及自動的當機、失敗與自我測試回報，你可以在「設定」中關閉它們（當機與失敗；自我測試）。如果手機離線，回報會留在手機上，稍後再傳送。</p></details>
+          <details id="faq-sends"><summary data-i18n="pic2ink.compatibility.m317">哪些東西會離開手機？</summary><p data-i18n="pic2ink.compatibility.m318">你的照片只會傳送到你送往的相框或螢幕。當機、失敗與自我測試回報（不含照片或檔案名稱）預設為開啟，受「設定」中的兩個開關控制（當機與失敗；自我測試）；意見回饋只有在你送出時才會傳送，其螢幕截圖預設為勾選，若照片正顯示在畫面上便會被截入；不想附上，請取消勾選。詳情請見<a href="/zh-TW/pic2ink/privacy/">隱私權頁面</a>。</p></details>
+          <details id="faq-free"><summary data-i18n="pic2ink.compatibility.m319">它是免費的嗎？</summary><p data-i18n="pic2ink.compatibility.m320">是的，Pic2Ink 免費——無廣告、不需要帳號，也沒有任何東西要買——而且它在 Google Play 上向所有人提供。</p></details>
+          <details id="faq-maker"><summary data-i18n="pic2ink.compatibility.m321">Pic2Ink 是相框製造商製作的嗎？</summary><p data-i18n="pic2ink.compatibility.m322">不是。Pic2Ink 由 SciNTech 製作，以 redphx 的 DITHR 為基礎（MIT 授權）。品牌名稱屬於其各自所有者；Pic2Ink 與任何相框製造商均無關聯，也未獲其背書。</p></details>
+        </div>
+        <div class="hero-actions mt-40" data-i18n="pic2ink.compatibility.m323"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">在 Google Play 取得 <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/zh-TW/pic2ink/privacy/">隱私權詳情</a></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m470">SciNTech</p>
+          <p class="fine" data-i18n="shared.m471">實用的 Android 工具，以科學為基礎，可離線運作——並坦白說明其不足之處。</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m472">Pic2Ink</p>
+          <a href="/zh-TW/pic2ink/how-it-works/" data-i18n="shared.m473">運作方式</a>
+          <a href="/zh-TW/pic2ink/compatibility/" data-i18n="shared.m474">相容性與常見問題</a>
+          <a href="/zh-TW/pic2ink/privacy/" data-i18n="shared.m475">隱私權</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m476">在 Google Play 取得 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m477">SciNTech</p>
+          <a href="/zh-TW/about/" data-i18n="shared.m478">關於與價值觀</a>
+          <a href="/zh-TW/changelog/" data-i18n="shared.m479">更新紀錄</a>
+          <a href="/zh-TW/compatibility/" data-i18n="shared.m480">相容性</a>
+          <a href="/zh-TW/privacy/" data-i18n="shared.m481">隱私權</a>
+          <a href="/zh-TW/watermark-remover/" data-i18n="shared.m482">Watermark Remover</a>
+          <a href="/zh-TW/seamless-video-looper/" data-i18n="shared.m483">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m484">Google Play 上的所有 SciNTech 應用程式 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m485">問題與回報請透過應用程式的傳送意見回饋按鈕。本網站不設定 cookie，也不載入任何分析工具。</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "分隔線位置：左側為輸入，右側為還原結果", "shared.cmp.zoom": "縮放至 100 %", "shared.ex.clean": "乾淨", "shared.ex.clean_picture": "乾淨的 {which} 圖片", "shared.ex.closer": "更接近真正的圖片", "shared.ex.declined_badge": "已拒絕——兩張圖片均保持不變。", "shared.ex.further": "與真正的圖片差距更大", "shared.ex.heat_map": "熱圖", "shared.ex.heat_picture": "熱圖，{which} 圖片", "shared.ex.input": "輸入", "shared.ex.marked_picture": "有標記的 {which} 圖片", "shared.ex.output": "輸出", "shared.ex.picture": "圖片", "shared.ex.repeating_mark": "重複標記", "shared.ex.restored": "已還原", "shared.ex.restored_picture": "已還原的 {which} 圖片", "shared.ex.route.file": "浮水印檔案", "shared.ex.route.saved": "已儲存的標記（從 8 張照片學得）", "shared.ex.route.two": "兩張照片", "shared.ex.show": "顯示", "shared.ex.single_mark": "單一標記", "shared.ex.synthetic_method": "合成。方法：{method}。", "shared.ex.watermark_file_alt": "浮水印檔案，顯示於棋盤格背景上"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ko-KR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.compatibility.m001">Pic2Ink 호환성 — 액자, 요구 사항, FAQ</title>
+  <meta name="description" content="Pic2Ink의 53개 액자 카탈로그(테스트 완료와 미테스트 구분), TV 전송, Android 7.0 이상 요구 사항, NFC 및 Wi-Fi 설정, FAQ." data-i18n-content="pic2ink.compatibility.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/ko-KR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/compatibility/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/compatibility/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Pic2Ink 호환성 — 액자, 요구 사항, FAQ" data-i18n-content="pic2ink.compatibility.a002">
+  <meta property="og:description" content="Pic2Ink의 53개 액자 카탈로그(테스트 완료와 미테스트 구분), TV 전송, Android 7.0 이상 요구 사항, NFC 및 Wi-Fi 설정, FAQ." data-i18n-content="pic2ink.compatibility.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/ko-KR/pic2ink/compatibility/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink: NFC 및 Wi-Fi 전자잉크 액자로 사진을 전송합니다. 픽셀 단위까지 정확하고 오프라인으로 작동합니다." data-i18n-content="pic2ink.compatibility.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json" data-i18n-jsonld="pic2ink.compatibility.j001,pic2ink.compatibility.j002,pic2ink.compatibility.j003,pic2ink.compatibility.j004,pic2ink.compatibility.j005,pic2ink.compatibility.j006,pic2ink.compatibility.j007,pic2ink.compatibility.j008,pic2ink.compatibility.j009,pic2ink.compatibility.j010">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scintech-dev.github.io/#organization",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "logo": "https://scintech-dev.github.io/assets/img/scintech-mark-512.png",
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=SciNTech",
+        "https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android",
+        "https://play.google.com/store/apps/details?id=com.watermarkremover.android",
+        "https://play.google.com/store/apps/details?id=com.scintech.pic2ink"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scintech-dev.github.io/#website",
+      "name": "SciNTech",
+      "url": "https://scintech-dev.github.io/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://scintech-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SciNTech",
+          "item": "https://scintech-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pic2Ink",
+          "item": "https://scintech-dev.github.io/pic2ink/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compatibility",
+          "item": "https://scintech-dev.github.io/pic2ink/compatibility/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my frame work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "위 표에서 확인하세요. Pic2Ink로 테스트된 액자는 두 가지입니다: NFC를 통한 Tapmora Spectra 6와 홈 Wi-Fi를 통한 Bigme F7 Pro입니다. Bigme에 자체 핫스팟을 통해 전송하는 기능은 구현되어 있지만, 아직 테스트된 것으로 기록되지는 않았습니다. 그 밖의 모든 항목은 DITHR가 제공하는 프로필과 프로토콜을 사용하며, Pic2Ink로 사용해 본 적이 없습니다. Bigme F7(Pro가 아닌)은 지원되지 않으며, Pic2Ink는 Kindle이나 Kobo용이 아닙니다. 두 개의 Xteink 전자책 리더기가 PNG 내보내기용으로 카탈로그에 있으며 테스트되지 않았습니다. 표에 없는 액자도 Auto-detect로 인식될 수 있지만, 이는 실험적인 기능입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the frame look different from the preview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "미리보기는 전송되는 픽셀과 잉크를 정확히 보여줍니다. 탭한 액자에 자체 저장된 측정값이 있으면, 전송 전에 그 액자에 맞게 사진을 다시 준비합니다. 액자의 사진이 이동해 있거나, 가장자리에서 잘리거나, 깨져 보이면 베젤이 일부 픽셀을 가리고 있을 수 있으니(Calibrate screen 사용) 액자에 다른 프로필이 필요할 수 있습니다. Calibrate screen은 베젤과 잉크를 모두 측정합니다. App logs를 선택하여 피드백을 보내면, 로그에 각 NFC 단계가 표시됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why “sent, not confirmed”?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NFC 액자의 경우, 앱이 이미지를 전송했지만 액자로부터 갱신이 끝났다는 보고를 받지 못했다는 뜻입니다. 액자를 확인하세요. 사진이 그래도 도착했을 수 있습니다. 자동으로 다시 시도하지 않으므로, 도착하지 않았다면 다시 전송하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Calibrate screen for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "많은 액자가 베젤 아래에 가장자리 픽셀 몇 개를 숨기며, 기기마다 다릅니다. 잉크도 패널마다 다르게 보입니다. Calibrate screen은 액자로 차트를 전송합니다. Take photo나 선택기로 그 사진을 한 장 이상(최대 여섯 장) 찍으면, 앱이 각 가장자리가 몇 픽셀을 가리는지와 잉크가 어떻게 보이는지에 대한 가장 좋은 측정값을 유지합니다. 액자에 표시되는 베젤 확인 이미지가, 해당 액자에 대해 저장되기 전에 수치를 확인해 줍니다. Use visible area only(기본값: 켜짐)를 사용하면 사진은 이후 보이는 부분에 배치되며, Match this frame은 측정된 잉크를 사용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it show a picture on my TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 같은 Wi-Fi에 있는 TV나 스마트 디스플레이에서 가능합니다. 기기 목록에서 “TVs and displays (Wi-Fi)” 아래에서 선택하세요. Google Cast(Chromecast, Google TV, Nest Hub)와 DLNA TV가 지원되며, Roku와 AirPlay는 실험적입니다. 지금까지 시도한 것: Google Cast를 통한 Google Nest Hub와 Samsung TV. DLNA는 테스트 수신기에 대해서만 시도했고, Roku와 AirPlay는 실제 기기에서 시도하지 않았습니다. 사진은 사진으로, 또는 전자잉크 느낌으로, 화면의 형태에 맞게 전송됩니다. Google Cast 화면은 시간이 지나면 저절로 전송을 종료합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My Bigme frame went back to an older picture.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이는 액자 쪽에서 일어나는 일입니다. Pic2Ink가 아니라 Bigme의 앱이나 클라우드에서 비롯됩니다. 앱은 전송 후 액자를 확인하고, 사진이 되돌아간 것을 발견하면 알림을 표시합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 사진을 준비하고 NFC로 전송하는 데는 연결이 필요 없습니다. Wi-Fi 액자와 TV에는 사용자의 Wi-Fi가 필요하지만 인터넷은 필요 없습니다. Google Cast 기기로 전송할 때는 Google의 Cast 소프트웨어도 사용되며, 이 소프트웨어는 Google에 기술 이벤트를 전송합니다. 보고서는 인터넷을 사용합니다: 사용자가 보내는 피드백과 자동 충돌, 실패, 자가 테스트 보고서이며, 설정에서 끌 수 있습니다(충돌 및 실패; 자가 테스트). 휴대폰이 오프라인이면 보고서는 휴대폰에 대기했다가 나중에 전송됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What leaves the phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사진은 사용자가 전송하는 액자나 화면으로만 전달됩니다. 충돌, 실패, 자가 테스트 보고서(사진이나 파일 이름 없음)는 기본적으로 켜져 있으며, 설정의 두 스위치(충돌 및 실패; 자가 테스트) 아래에 있습니다. 피드백은 사용자가 보낼 때만 전달되며, 기본으로 선택되어 있는 그 스크린샷은 화면에 사진이 있으면 사진을 보여줍니다. 포함하지 않으려면 선택을 해제하세요. 자세한 내용은 개인정보 페이지에 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, Pic2Ink는 무료입니다. 광고도, 계정도, 구매할 것도 없으며, Google Play에서 누구나 이용할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Pic2Ink made by the frame’s maker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. Pic2Ink는 SciNTech가 만들었으며 redphx의 DITHR(MIT 라이선스)를 기반으로 합니다. 브랜드 이름은 각 소유자에게 속합니다. Pic2Ink는 어떤 액자 제조사와도 제휴하거나 그 보증을 받지 않습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m460">콘텐츠로 건너뛰기</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주 메뉴" data-i18n-aria-label="pic2ink.compatibility.a005">
+      <a class="brand" href="/ko-KR/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m461">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m462"><a class="nav-app" data-app-link="wmr" href="/ko-KR/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/ko-KR/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/ko-KR/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/ko-KR/about/">소개</a> <a href="/ko-KR/changelog/">변경 내역</a> <a href="/ko-KR/compatibility/">호환성</a> <a href="/ko-KR/privacy/">개인정보</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m463">다크 테마</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="ko-KR" dir="ltr">한국어</span></summary><ul><li><a href="/pic2ink/compatibility/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/compatibility/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/compatibility/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/compatibility/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/compatibility/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/compatibility/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/compatibility/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/compatibility/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/compatibility/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/compatibility/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/compatibility/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/compatibility/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/compatibility/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/compatibility/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR" aria-current="true">한국어</a></li><li><a href="/ms/pic2ink/compatibility/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/compatibility/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/compatibility/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/compatibility/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/compatibility/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/compatibility/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/compatibility/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/compatibility/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/compatibility/" lang="uk" hreflang="uk" data-lang-link="uk">Українська</a></li><li><a href="/ur/pic2ink/compatibility/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/compatibility/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/compatibility/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.compatibility.a006">
+    <div class="wrap" data-i18n="shared.m464"><a href="/ko-KR/pic2ink/">홈</a> <a href="/ko-KR/pic2ink/how-it-works/">작동 방식</a> <a href="/ko-KR/pic2ink/compatibility/" aria-current="page">호환성</a> <a href="/ko-KR/pic2ink/privacy/">개인정보</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="탐색 경로" data-i18n-aria-label="pic2ink.compatibility.a007"><ol><li data-i18n="shared.m465"><a href="/ko-KR/">SciNTech</a></li><li data-i18n="shared.m466"><a href="/ko-KR/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m467">호환성</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m468">호환성 및 FAQ</span>
+        <h1 data-i18n="pic2ink.compatibility.m002">어떤 액자가, 테스트되었든 아니든.</h1>
+        <p class="lede" data-i18n="pic2ink.compatibility.m003">Android 휴대폰, 카탈로그에 있는 액자나 Wi-Fi에 있는 TV, 그리고 사진 한 장. 어떤 액자가 카탈로그에 있는지, 그리고 테스트된 두 액자는 아래에 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="facts-title">
+      <div class="wrap">
+        <h2 id="facts-title" data-i18n="pic2ink.compatibility.m004">빠른 정보</h2>
+        <div class="table-wrap mt-28">
+          <table>
+            <caption data-i18n="pic2ink.compatibility.m005">버전 <!--app-version:pic2ink-->0.7.3<!--/app-version-->에 대해 앱의 소스 코드에서 읽어 온 정보입니다.</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m006">항목</th><th scope="col" data-i18n="pic2ink.compatibility.m007">해당 내용</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m008">Android 버전</th><td data-i18n="pic2ink.compatibility.m009">Android 7.0(API 24) 이상.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m010">NFC</th><td data-i18n="pic2ink.compatibility.m011">NFC 액자로 전송하려면 필요합니다. Wi-Fi 액자, TV, 또는 파일을 받는 기기를 위한 PNG 내보내기에는 필요하지 않습니다.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m012">Wi-Fi</th><td data-i18n="pic2ink.compatibility.m013">Bigme F7 Pro: Bigme 앱으로 한 번 설정하고, 휴대폰과 같은 2.4 GHz Wi-Fi에 연결합니다. 또는 Android 10 이상에서는 액자 자체의 핫스팟을 통해 연결합니다. “TVs and displays (Wi-Fi)”: 휴대폰과 같은 Wi-Fi에 연결합니다.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m014">사진 입력</th><td data-i18n="pic2ink.compatibility.m015">Android 사진 선택기에서 선택하거나, 다른 앱에서 Pic2Ink로 공유합니다.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m016">사진 출력</th><td data-i18n="pic2ink.compatibility.m017">NFC나 Wi-Fi로 액자에, Wi-Fi로 TV나 디스플레이에 전송하거나, 기기의 정확한 크기의 PNG로 Documents/Pic2Ink에 저장합니다.</td></tr>
+              <tr><th scope="row" data-i18n="shared.m469">권한</th><td data-i18n="pic2ink.compatibility.m018">NFC; 인터넷 — 사용자가 제출하는 피드백과 자동 충돌, 실패, 자가 테스트 보고서를 보내기 위해(설정의 스위치 두 개: 충돌 및 실패; 자가 테스트), 그리고 홈 네트워크의 Wi-Fi 액자나 TV에 연결하기 위해; Wi-Fi 권한 — 이들을 찾고 Bigme 액자 자체의 핫스팟에 연결하기 위해(Android 10부터 12까지는 Android가 이를 위치 권한으로 셉니다. 앱은 사용자의 위치를 읽지 않습니다); Android 12 이하의 저장 공간 — 내보낸 파일을 저장하기 위해서만. 앱은 사진 보관함을 탐색하지 않습니다.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m019">연결</th><td data-i18n="pic2ink.compatibility.m020">사진을 준비하거나 액자로 전송하는 데 인터넷이 필요 없습니다. NFC 액자는 네트워크가 전혀 필요 없고, Wi-Fi 액자와 TV에는 사용자의 Wi-Fi가 필요하며, 그 네트워크의 주소에만 연결합니다. Google Cast 기기로 전송할 때는 Google의 Cast 소프트웨어가 사용되며, 이 소프트웨어는 Google에 기술 이벤트를 전송합니다.</td></tr>
+              <tr><th scope="row" data-i18n="pic2ink.compatibility.m021">계정 및 가격</th><td data-i18n="pic2ink.compatibility.m022">계정 없음. 무료이며, 광고가 없고 구매할 것도 없습니다.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section panel" aria-labelledby="frames">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="eyebrow" data-i18n="pic2ink.compatibility.m023">액자</span><h2 id="frames" data-i18n="pic2ink.compatibility.m024">테스트 완료, 그리고 카탈로그에 있음.</h2></div>
+          <p class="section-intro" data-i18n="pic2ink.compatibility.m025">이 카탈로그는 DITHR에서 가져온 것에 Tapmora 액자와 Bigme F7 Pro에 대한 Pic2Ink 자체 프로필을 더한 것이며, 앱 자체의 목록에서 이곳에 생성되므로 이 표와 앱의 기기 선택기가 일치합니다. <strong>테스트 완료</strong>란 Pic2Ink로 실제 액자에 전송하여 확인했다는 뜻입니다. 액자는 소유자나 테스터의 날짜가 있는 확인이 있을 때만 테스트 완료로 이동합니다. “TVs and displays (Wi-Fi)”는 목록에 있는 것이 아니라 사용자의 Wi-Fi에서 찾으며, 아래 <a href="#faq-tv">질문</a>에 있습니다.</p>
+        </div>
+        <nav class="jump-links" aria-label="연결 그룹으로 이동" data-i18n="pic2ink.compatibility.m026" data-i18n-aria-label="pic2ink.compatibility.a008"><a href="#frames-nfc">NFC · 31</a> <a href="#frames-wifi">Wi-Fi · 1</a> <a href="#frames-file">파일 내보내기 · 21</a></nav>
+        <div class="table-wrap">
+          <table class="frames">
+            <caption class="sr-only" data-i18n="pic2ink.compatibility.m027">Pic2Ink 카탈로그의 액자와 디스플레이: NFC 항목 31개, Wi-Fi 액자 1개, 파일 내보내기 기기 21개. Pic2Ink로 테스트된 것은 2개입니다.</caption>
+            <thead><tr><th scope="col" data-i18n="pic2ink.compatibility.m028">브랜드</th><th scope="col" data-i18n="pic2ink.compatibility.m029">모델</th><th scope="col" data-i18n="pic2ink.compatibility.m030">잉크</th><th scope="col" data-i18n="pic2ink.compatibility.m031">픽셀</th><th scope="col" data-i18n="pic2ink.compatibility.m032">연결</th><th scope="col" data-i18n="pic2ink.compatibility.m033">상태</th></tr></thead>
+            <tbody id="frames-nfc">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m034">NFC · 31개 항목(테스트 완료 1개, 미테스트 30개)</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m035">Tapmora</td><td data-i18n="pic2ink.compatibility.m036">2.8&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m037">Spectra 6(잉크 6색)</td><td>304&#215;400</td><td data-i18n="pic2ink.compatibility.m038">NFC</td><td data-i18n="pic2ink.compatibility.m039"><strong>테스트 완료</strong></td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m040">DIY</td><td data-i18n="pic2ink.compatibility.m041">Magnetic Eink 3.97&quot; Display</td><td data-i18n="pic2ink.compatibility.m042">검은색, 흰색, 빨간색, 노란색</td><td>528&#215;768</td><td data-i18n="pic2ink.compatibility.m043">NFC</td><td data-i18n="pic2ink.compatibility.m044">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m045">EZ Sign</td><td data-i18n="pic2ink.compatibility.m046">2.13&quot; Display</td><td data-i18n="pic2ink.compatibility.m047">검은색, 흰색, 빨간색, 노란색</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m048">NFC</td><td data-i18n="pic2ink.compatibility.m049">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m050">EZ Sign</td><td data-i18n="pic2ink.compatibility.m051">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m052">검은색, 흰색</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m053">NFC</td><td data-i18n="pic2ink.compatibility.m054">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m055">EZ Sign</td><td data-i18n="pic2ink.compatibility.m056">2.9&quot; Display</td><td data-i18n="pic2ink.compatibility.m057">검은색, 흰색, 빨간색, 노란색</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m058">NFC</td><td data-i18n="pic2ink.compatibility.m059">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m060">EZ Sign</td><td data-i18n="pic2ink.compatibility.m061">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m062">검은색, 흰색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m063">NFC</td><td data-i18n="pic2ink.compatibility.m064">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m065">EZ Sign</td><td data-i18n="pic2ink.compatibility.m066">4.2&quot; Display</td><td data-i18n="pic2ink.compatibility.m067">검은색, 흰색, 빨간색, 노란색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m068">NFC</td><td data-i18n="pic2ink.compatibility.m069">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m070">Good Display</td><td data-i18n="pic2ink.compatibility.m071">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m072">검은색, 흰색</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m073">NFC</td><td data-i18n="pic2ink.compatibility.m074">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m075">Good Display</td><td data-i18n="pic2ink.compatibility.m076">0.97&quot; Screen</td><td data-i18n="pic2ink.compatibility.m077">검은색, 흰색, 빨간색, 노란색</td><td>184&#215;88</td><td data-i18n="pic2ink.compatibility.m078">NFC</td><td data-i18n="pic2ink.compatibility.m079">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m080">Good Display</td><td data-i18n="pic2ink.compatibility.m081">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m082">검은색, 흰색, 빨간색, 노란색</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m083">NFC</td><td data-i18n="pic2ink.compatibility.m084">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m085">Good Display</td><td data-i18n="pic2ink.compatibility.m086">1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m087">검은색, 흰색</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m088">NFC</td><td data-i18n="pic2ink.compatibility.m089">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m090">Good Display</td><td data-i18n="pic2ink.compatibility.m091">Hi-Res 1.54&quot; Screen</td><td data-i18n="pic2ink.compatibility.m092">검은색, 흰색, 빨간색, 노란색</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m093">NFC</td><td data-i18n="pic2ink.compatibility.m094">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m095">Good Display</td><td data-i18n="pic2ink.compatibility.m096">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m097">검은색, 흰색</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m098">NFC</td><td data-i18n="pic2ink.compatibility.m099">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m100">Good Display</td><td data-i18n="pic2ink.compatibility.m101">2.13&quot; Screen</td><td data-i18n="pic2ink.compatibility.m102">검은색, 흰색, 빨간색, 노란색</td><td>250&#215;122</td><td data-i18n="pic2ink.compatibility.m103">NFC</td><td data-i18n="pic2ink.compatibility.m104">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m105">Good Display</td><td data-i18n="pic2ink.compatibility.m106">2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m107">검은색, 흰색</td><td>296&#215;152</td><td data-i18n="pic2ink.compatibility.m108">NFC</td><td data-i18n="pic2ink.compatibility.m109">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m110">Good Display</td><td data-i18n="pic2ink.compatibility.m111">Hi-Res 2.66&quot; Screen</td><td data-i18n="pic2ink.compatibility.m112">검은색, 흰색, 빨간색, 노란색</td><td>360&#215;184</td><td data-i18n="pic2ink.compatibility.m113">NFC</td><td data-i18n="pic2ink.compatibility.m114">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m115">Good Display</td><td data-i18n="pic2ink.compatibility.m116">2.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m117">검은색, 흰색</td><td>264&#215;176</td><td data-i18n="pic2ink.compatibility.m118">NFC</td><td data-i18n="pic2ink.compatibility.m119">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m120">Good Display</td><td data-i18n="pic2ink.compatibility.m121">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m122">검은색, 흰색</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m123">NFC</td><td data-i18n="pic2ink.compatibility.m124">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m125">Good Display</td><td data-i18n="pic2ink.compatibility.m126">2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m127">검은색, 흰색, 빨간색, 노란색</td><td>296&#215;128</td><td data-i18n="pic2ink.compatibility.m128">NFC</td><td data-i18n="pic2ink.compatibility.m129">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m130">Good Display</td><td data-i18n="pic2ink.compatibility.m131">Hi-Res 2.9&quot; Screen</td><td data-i18n="pic2ink.compatibility.m132">검은색, 흰색, 빨간색, 노란색</td><td>384&#215;168</td><td data-i18n="pic2ink.compatibility.m133">NFC</td><td data-i18n="pic2ink.compatibility.m134">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m135">Good Display</td><td data-i18n="pic2ink.compatibility.m136">3.6&quot; Badge</td><td data-i18n="pic2ink.compatibility.m137">Spectra 6(잉크 6색)</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m138">NFC</td><td data-i18n="pic2ink.compatibility.m139">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m140">Good Display</td><td data-i18n="pic2ink.compatibility.m141">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m142">검은색, 흰색</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m143">NFC</td><td data-i18n="pic2ink.compatibility.m144">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m145">Good Display</td><td data-i18n="pic2ink.compatibility.m146">3.7&quot; Screen</td><td data-i18n="pic2ink.compatibility.m147">검은색, 흰색, 빨간색, 노란색</td><td>416&#215;240</td><td data-i18n="pic2ink.compatibility.m148">NFC</td><td data-i18n="pic2ink.compatibility.m149">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m150">Good Display</td><td data-i18n="pic2ink.compatibility.m151">4.2&quot; ESL</td><td data-i18n="pic2ink.compatibility.m152">검은색, 흰색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m153">NFC</td><td data-i18n="pic2ink.compatibility.m154">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m155">Good Display</td><td data-i18n="pic2ink.compatibility.m156">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m157">검은색, 흰색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m158">NFC</td><td data-i18n="pic2ink.compatibility.m159">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m160">Good Display</td><td data-i18n="pic2ink.compatibility.m161">4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m162">검은색, 흰색, 빨간색, 노란색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m163">NFC</td><td data-i18n="pic2ink.compatibility.m164">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m165">Hipoink</td><td data-i18n="pic2ink.compatibility.m166">Einky 1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m167">검은색, 흰색, 빨간색, 노란색</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m168">NFC</td><td data-i18n="pic2ink.compatibility.m169">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m170">Hipoink</td><td data-i18n="pic2ink.compatibility.m171">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m172">검은색, 흰색, 빨간색, 노란색</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m173">NFC</td><td data-i18n="pic2ink.compatibility.m174">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m175">Reink</td><td data-i18n="pic2ink.compatibility.m176">iPhone case C1 3.7&quot;</td><td data-i18n="pic2ink.compatibility.m177">검은색, 흰색, 빨간색, 노란색</td><td>240&#215;416</td><td data-i18n="pic2ink.compatibility.m178">NFC</td><td data-i18n="pic2ink.compatibility.m179">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m180">Waveshare</td><td data-i18n="pic2ink.compatibility.m181">1.54&quot; Keychain</td><td data-i18n="pic2ink.compatibility.m182">검은색, 흰색, 빨간색, 노란색</td><td>200&#215;200</td><td data-i18n="pic2ink.compatibility.m183">NFC</td><td data-i18n="pic2ink.compatibility.m184">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m185">Xteink</td><td data-i18n="pic2ink.compatibility.m186">Tong Card 2.53&quot;</td><td data-i18n="pic2ink.compatibility.m187">검은색, 흰색, 빨간색, 노란색</td><td>428&#215;428</td><td data-i18n="pic2ink.compatibility.m188">NFC</td><td data-i18n="pic2ink.compatibility.m189">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            </tbody>
+            <tbody id="frames-wifi">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m190">Wi-Fi · 1개 항목(테스트 완료 1개)</th></tr>
+            <tr class="row-tested"><td data-i18n="pic2ink.compatibility.m191">Bigme</td><td data-i18n="pic2ink.compatibility.m192">F7 Pro 7.5&quot; Photoframe</td><td data-i18n="pic2ink.compatibility.m193">Spectra 6(잉크 6색)</td><td>600&#215;1024</td><td data-i18n="pic2ink.compatibility.m194">Wi-Fi</td><td data-i18n="pic2ink.compatibility.m195"><strong>테스트 완료</strong></td></tr>
+            </tbody>
+            <tbody id="frames-file">
+            <tr><th scope="colgroup" colspan="6" data-i18n="pic2ink.compatibility.m196">파일 내보내기 · 21개 항목(PNG 내보내기, 미테스트)</th></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m197">M5Stack</td><td data-i18n="pic2ink.compatibility.m198">Cardputer Adv 1.14&quot;</td><td data-i18n="pic2ink.compatibility.m199">풀 컬러</td><td>240&#215;135</td><td data-i18n="pic2ink.compatibility.m200">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m201">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m202">M5Stack</td><td data-i18n="pic2ink.compatibility.m203">Cardputer Zero 1.9&quot;</td><td data-i18n="pic2ink.compatibility.m204">풀 컬러</td><td>320&#215;170</td><td data-i18n="pic2ink.compatibility.m205">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m206">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m207">M5Stack</td><td data-i18n="pic2ink.compatibility.m208">PaperMono 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m209">회색 4단계</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m210">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m211">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m212">M5Stack</td><td data-i18n="pic2ink.compatibility.m213">PaperColor 4&quot;</td><td data-i18n="pic2ink.compatibility.m214">Spectra 6(잉크 6색)</td><td>400&#215;600</td><td data-i18n="pic2ink.compatibility.m215">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m216">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m217">M5Stack</td><td data-i18n="pic2ink.compatibility.m218">M5Paper 4.7&quot;</td><td data-i18n="pic2ink.compatibility.m219">회색 16단계</td><td>540&#215;960</td><td data-i18n="pic2ink.compatibility.m220">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m221">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m222">PICPAK</td><td data-i18n="pic2ink.compatibility.m223">Mini E-Ink Album 4.2&quot;</td><td data-i18n="pic2ink.compatibility.m224">검은색, 흰색, 빨간색, 노란색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m225">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m226">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m227">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m228">Sticky 3.97&quot;</td><td data-i18n="pic2ink.compatibility.m229">회색 4단계</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m230">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m231">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m232">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m233">reTerminal E1002 7.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m234">Spectra 6(잉크 6색)</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m235">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m236">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m237">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m238">reTerminal E1001 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m239">회색 16단계</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m240">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m241">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m242">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m243">reTerminal E1003 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m244">회색 16단계</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m245">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m246">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m247">Seeed Studio</td><td data-i18n="pic2ink.compatibility.m248">reTerminal E1004 13.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m249">Spectra 6(잉크 6색)</td><td>1200&#215;1600</td><td data-i18n="pic2ink.compatibility.m250">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m251">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m252">TRMNL</td><td data-i18n="pic2ink.compatibility.m253">BWRY 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m254">검은색, 흰색, 빨간색, 노란색</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m255">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m256">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m257">TRMNL</td><td data-i18n="pic2ink.compatibility.m258">OG 7.5&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m259">회색 4단계</td><td>800&#215;480</td><td data-i18n="pic2ink.compatibility.m260">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m261">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m262">TRMNL</td><td data-i18n="pic2ink.compatibility.m263">X 10.3&quot; Dashboard</td><td data-i18n="pic2ink.compatibility.m264">회색 16단계</td><td>1872&#215;1404</td><td data-i18n="pic2ink.compatibility.m265">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m266">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m267">VidaBay</td><td data-i18n="pic2ink.compatibility.m268">Snap 2.67&quot;</td><td data-i18n="pic2ink.compatibility.m269">검은색, 흰색, 빨간색, 노란색</td><td>400&#215;400</td><td data-i18n="pic2ink.compatibility.m270">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m271">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m272">Waveshare</td><td data-i18n="pic2ink.compatibility.m273">RLCD 4.2&quot; Screen</td><td data-i18n="pic2ink.compatibility.m274">검은색, 흰색</td><td>400&#215;300</td><td data-i18n="pic2ink.compatibility.m275">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m276">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m277">Waveshare</td><td data-i18n="pic2ink.compatibility.m278">ESP32-S3-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m279">Spectra 6(잉크 6색)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m280">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m281">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m282">Waveshare</td><td data-i18n="pic2ink.compatibility.m283">PhotoPainter (B) 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m284">Spectra 6(잉크 6색)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m285">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m286">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m287">Waveshare</td><td data-i18n="pic2ink.compatibility.m288">Rpi-Zero-PhotoPainter 7.3&quot;</td><td data-i18n="pic2ink.compatibility.m289">Spectra 6(잉크 6색)</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m290">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m291">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m292">Xteink</td><td data-i18n="pic2ink.compatibility.m293">X3 3.7&quot; eReader</td><td data-i18n="pic2ink.compatibility.m294">회색 4단계</td><td>528&#215;792</td><td data-i18n="pic2ink.compatibility.m295">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m296">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            <tr><td data-i18n="pic2ink.compatibility.m297">Xteink</td><td data-i18n="pic2ink.compatibility.m298">X4 4.3&quot; eReader</td><td data-i18n="pic2ink.compatibility.m299">회색 4단계</td><td>480&#215;800</td><td data-i18n="pic2ink.compatibility.m300">파일(PNG)</td><td data-i18n="pic2ink.compatibility.m301">카탈로그에 있음, Pic2Ink로 테스트되지 않음</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <div class="narrow">
+        <h2 id="faq" data-i18n="pic2ink.compatibility.m302">질문</h2>
+        <div class="faq mt-28">
+          <details id="faq-frame"><summary data-i18n="pic2ink.compatibility.m303">내 액자가 작동합니까?</summary><p data-i18n="pic2ink.compatibility.m304">위 표에서 확인하세요. Pic2Ink로 테스트된 액자는 두 가지입니다: NFC를 통한 Tapmora Spectra 6와 홈 Wi-Fi를 통한 Bigme F7 Pro입니다. Bigme에 자체 핫스팟을 통해 전송하는 기능은 구현되어 있지만, 아직 테스트된 것으로 기록되지는 않았습니다. 그 밖의 모든 항목은 DITHR가 제공하는 프로필과 프로토콜을 사용하며, Pic2Ink로 사용해 본 적이 없습니다. Bigme F7(Pro가 아닌)은 지원되지 않으며, Pic2Ink는 Kindle이나 Kobo용이 아닙니다. 두 개의 Xteink 전자책 리더기가 PNG 내보내기용으로 카탈로그에 있으며 테스트되지 않았습니다. 표에 없는 액자도 Auto-detect로 인식될 수 있지만, 이는 실험적인 기능입니다.</p></details>
+          <details id="faq-preview"><summary data-i18n="pic2ink.compatibility.m305">액자가 미리보기와 다르게 보이는 이유는 무엇입니까?</summary><p data-i18n="pic2ink.compatibility.m306">미리보기는 전송되는 픽셀과 잉크를 정확히 보여줍니다. 탭한 액자에 자체 저장된 측정값이 있으면, 전송 전에 그 액자에 맞게 사진을 다시 준비합니다. 액자의 사진이 이동해 있거나, 가장자리에서 잘리거나, 깨져 보이면 베젤이 일부 픽셀을 가리고 있을 수 있으니(Calibrate screen 사용) 액자에 다른 프로필이 필요할 수 있습니다. Calibrate screen은 베젤과 잉크를 모두 측정합니다. App logs를 선택하여 피드백을 보내면, 로그에 각 NFC 단계가 표시됩니다.</p></details>
+          <details id="faq-confirmed"><summary data-i18n="pic2ink.compatibility.m307">왜 “전송됨, 확인 안 됨”입니까?</summary><p data-i18n="pic2ink.compatibility.m308">NFC 액자의 경우, 앱이 이미지를 전송했지만 액자로부터 갱신이 끝났다는 보고를 받지 못했다는 뜻입니다. 액자를 확인하세요. 사진이 그래도 도착했을 수 있습니다. 자동으로 다시 시도하지 않으므로, 도착하지 않았다면 다시 전송하세요.</p></details>
+          <details id="faq-bezel"><summary data-i18n="pic2ink.compatibility.m309">Calibrate screen은 어떤 기능입니까?</summary><p data-i18n="pic2ink.compatibility.m310">많은 액자가 베젤 아래에 가장자리 픽셀 몇 개를 숨기며, 기기마다 다릅니다. 잉크도 패널마다 다르게 보입니다. Calibrate screen은 액자로 차트를 전송합니다. Take photo나 선택기로 그 사진을 한 장 이상(최대 여섯 장) 찍으면, 앱이 각 가장자리가 몇 픽셀을 가리는지와 잉크가 어떻게 보이는지에 대한 가장 좋은 측정값을 유지합니다. 액자에 표시되는 베젤 확인 이미지가, 해당 액자에 대해 저장되기 전에 수치를 확인해 줍니다. Use visible area only(기본값: 켜짐)를 사용하면 사진은 이후 보이는 부분에 배치되며, Match this frame은 측정된 잉크를 사용합니다.</p></details>
+          <details id="faq-tv"><summary data-i18n="pic2ink.compatibility.m311">TV에 사진을 표시할 수 있습니까?</summary><p data-i18n="pic2ink.compatibility.m312">네, 같은 Wi-Fi에 있는 TV나 스마트 디스플레이에서 가능합니다. 기기 목록에서 “TVs and displays (Wi-Fi)” 아래에서 선택하세요. Google Cast(Chromecast, Google TV, Nest Hub)와 DLNA TV가 지원되며, Roku와 AirPlay는 실험적입니다. 지금까지 시도한 것: Google Cast를 통한 Google Nest Hub와 Samsung TV. DLNA는 테스트 수신기에 대해서만 시도했고, Roku와 AirPlay는 실제 기기에서 시도하지 않았습니다. 사진은 사진으로, 또는 전자잉크 느낌으로, 화면의 형태에 맞게 전송됩니다. Google Cast 화면은 시간이 지나면 저절로 전송을 종료합니다.</p></details>
+          <details id="faq-bigme"><summary data-i18n="pic2ink.compatibility.m313">Bigme 액자가 이전 사진으로 돌아갔습니다.</summary><p data-i18n="pic2ink.compatibility.m314">이는 액자 쪽에서 일어나는 일입니다. Pic2Ink가 아니라 Bigme의 앱이나 클라우드에서 비롯됩니다. 앱은 전송 후 액자를 확인하고, 사진이 되돌아간 것을 발견하면 알림을 표시합니다.</p></details>
+          <details id="faq-offline"><summary data-i18n="pic2ink.compatibility.m315">인터넷 없이도 작동합니까?</summary><p data-i18n="pic2ink.compatibility.m316">네. 사진을 준비하고 NFC로 전송하는 데는 연결이 필요 없습니다. Wi-Fi 액자와 TV에는 사용자의 Wi-Fi가 필요하지만 인터넷은 필요 없습니다. Google Cast 기기로 전송할 때는 Google의 Cast 소프트웨어도 사용되며, 이 소프트웨어는 Google에 기술 이벤트를 전송합니다. 보고서는 인터넷을 사용합니다: 사용자가 보내는 피드백과 자동 충돌, 실패, 자가 테스트 보고서이며, 설정에서 끌 수 있습니다(충돌 및 실패; 자가 테스트). 휴대폰이 오프라인이면 보고서는 휴대폰에 대기했다가 나중에 전송됩니다.</p></details>
+          <details id="faq-sends"><summary data-i18n="pic2ink.compatibility.m317">휴대폰 밖으로 나가는 것은 무엇입니까?</summary><p data-i18n="pic2ink.compatibility.m318">사진은 사용자가 보내는 액자나 화면으로만 전송됩니다. 충돌, 실패, 자가 테스트 보고서(사진이나 파일 이름 없음)는 기본적으로 켜져 있으며, 설정의 두 스위치(충돌 및 실패, 자가 테스트)로 제어됩니다. 피드백은 사용자가 보낼 때만 전송되며, 기본적으로 체크된 스크린샷에는 화면에 표시된 경우 사용자의 사진이 나타날 수 있습니다. 제외하려면 체크를 해제하세요. 자세한 내용은 <a href="/ko-KR/pic2ink/privacy/">개인정보 보호 페이지</a>에 있습니다.</p></details>
+          <details id="faq-free"><summary data-i18n="pic2ink.compatibility.m319">무료입니까?</summary><p data-i18n="pic2ink.compatibility.m320">네, Pic2Ink는 무료입니다. 광고도, 계정도, 구매할 것도 없으며, Google Play에서 누구나 이용할 수 있습니다.</p></details>
+          <details id="faq-maker"><summary data-i18n="pic2ink.compatibility.m321">Pic2Ink는 액자 제조사가 만든 앱입니까?</summary><p data-i18n="pic2ink.compatibility.m322">아니요. Pic2Ink는 SciNTech가 만들었으며 redphx의 DITHR(MIT 라이선스)를 기반으로 합니다. 브랜드 이름은 각 소유자에게 속합니다. Pic2Ink는 어떤 액자 제조사와도 제휴하거나 그 보증을 받지 않습니다.</p></details>
+        </div>
+        <div class="hero-actions mt-40" data-i18n="pic2ink.compatibility.m323"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/ko-KR/pic2ink/privacy/">개인정보 보호 세부 정보</a></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m470">SciNTech</p>
+          <p class="fine" data-i18n="shared.m471">과학을 바탕으로 만들어져 오프라인으로 작동하고, 부족한 부분을 솔직하게 말하는 유용한 Android 도구입니다.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m472">Pic2Ink</p>
+          <a href="/ko-KR/pic2ink/how-it-works/" data-i18n="shared.m473">작동 방식</a>
+          <a href="/ko-KR/pic2ink/compatibility/" data-i18n="shared.m474">호환성 및 FAQ</a>
+          <a href="/ko-KR/pic2ink/privacy/" data-i18n="shared.m475">개인정보</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m476">Google Play에서 다운로드 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m477">SciNTech</p>
+          <a href="/ko-KR/about/" data-i18n="shared.m478">소개 및 가치</a>
+          <a href="/ko-KR/changelog/" data-i18n="shared.m479">변경 내역</a>
+          <a href="/ko-KR/compatibility/" data-i18n="shared.m480">호환성</a>
+          <a href="/ko-KR/privacy/" data-i18n="shared.m481">개인정보</a>
+          <a href="/ko-KR/watermark-remover/" data-i18n="shared.m482">Watermark Remover</a>
+          <a href="/ko-KR/seamless-video-looper/" data-i18n="shared.m483">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m484">Google Play의 모든 SciNTech 앱 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m485">질문과 보고서는 앱의 피드백 보내기 버튼을 통해 전달됩니다. 이 사이트는 쿠키를 설정하지 않으며 분석 도구를 불러오지 않습니다.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "구분선 위치: 왼쪽은 입력, 오른쪽은 복원된 결과", "shared.cmp.zoom": "100%로 확대", "shared.ex.clean": "깨끗한 이미지", "shared.ex.clean_picture": "깨끗한 {which} 사진", "shared.ex.closer": "실제 사진에 더 가까움", "shared.ex.declined_badge": "거부됨 — 두 사진 모두 변경되지 않았습니다.", "shared.ex.further": "실제 사진에서 더 멀어짐", "shared.ex.heat_map": "히트맵", "shared.ex.heat_picture": "히트맵, {which} 사진", "shared.ex.input": "입력", "shared.ex.marked_picture": "표시된 {which} 사진", "shared.ex.output": "출력", "shared.ex.picture": "사진", "shared.ex.repeating_mark": "반복 마크", "shared.ex.restored": "복원됨", "shared.ex.restored_picture": "복원된 {which} 사진", "shared.ex.route.file": "워터마크 파일", "shared.ex.route.saved": "저장된 마크(사진 8장에서 학습)", "shared.ex.route.two": "사진 두 장", "shared.ex.show": "표시", "shared.ex.single_mark": "단일 마크", "shared.ex.synthetic_method": "합성. 방법: {method}.", "shared.ex.watermark_file_alt": "체커보드 위에 표시된 워터마크 파일"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

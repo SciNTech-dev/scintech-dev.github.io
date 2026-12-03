@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="uk" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pic2ink.how-it-works.m001">Як працює Pic2Ink — дизеринг, NFC, Wi-Fi, трансляція та калібрування</title>
+  <meta name="description" content="Як Pic2Ink застосовує дизеринг до фото для пікселів і чорнил e-ink-панелі, надсилає через NFC або Wi-Fi, транслює на телевізори та калібрує обідки." data-i18n-content="pic2ink.how-it-works.a001">
+  <link rel="canonical" href="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="en" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ar" href="https://scintech-dev.github.io/ar/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="bn" href="https://scintech-dev.github.io/bn-BD/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="de" href="https://scintech-dev.github.io/de-DE/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="es" href="https://scintech-dev.github.io/es-419/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fa" href="https://scintech-dev.github.io/fa/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tl" href="https://scintech-dev.github.io/fil/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="fr" href="https://scintech-dev.github.io/fr-FR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="hi" href="https://scintech-dev.github.io/hi-IN/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="id" href="https://scintech-dev.github.io/id/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="it" href="https://scintech-dev.github.io/it-IT/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="he-IL" href="https://scintech-dev.github.io/iw-IL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ja" href="https://scintech-dev.github.io/ja-JP/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ko" href="https://scintech-dev.github.io/ko-KR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ms" href="https://scintech-dev.github.io/ms/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pl" href="https://scintech-dev.github.io/pl-PL/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="pt" href="https://scintech-dev.github.io/pt-BR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ro" href="https://scintech-dev.github.io/ro/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ru" href="https://scintech-dev.github.io/ru-RU/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="sw" href="https://scintech-dev.github.io/sw/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="th" href="https://scintech-dev.github.io/th/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="tr" href="https://scintech-dev.github.io/tr-TR/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="uk" href="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="ur" href="https://scintech-dev.github.io/ur/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="vi" href="https://scintech-dev.github.io/vi/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="zh-TW" href="https://scintech-dev.github.io/zh-TW/pic2ink/how-it-works/">
+  <link rel="alternate" hreflang="x-default" href="https://scintech-dev.github.io/pic2ink/how-it-works/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ef">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15161a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SciNTech">
+  <meta property="og:title" content="Як працює Pic2Ink — дизеринг, NFC, Wi-Fi, трансляція та калібрування" data-i18n-content="pic2ink.how-it-works.a002">
+  <meta property="og:description" content="Як Pic2Ink застосовує дизеринг до фото для пікселів і чорнил e-ink-панелі, надсилає через NFC або Wi-Fi, транслює на телевізори та калібрує обідки." data-i18n-content="pic2ink.how-it-works.a003">
+  <meta property="og:url" content="https://scintech-dev.github.io/uk/pic2ink/how-it-works/">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:image" content="https://scintech-dev.github.io/assets/img/pic2ink/og-pic2ink.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pic2Ink: фото на e-ink-рамки через NFC і Wi-Fi, точно за пікселями й офлайн." data-i18n-content="pic2ink.how-it-works.a004">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/scintech-mark-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/scintech-mark-180.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="/assets/site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://scintech-dev.github.io/#organization","name":"SciNTech","url":"https://scintech-dev.github.io/","logo":"https://scintech-dev.github.io/assets/img/scintech-mark-512.png","sameAs":["https://play.google.com/store/apps/developer?id=SciNTech","https://play.google.com/store/apps/details?id=com.seamlessvideolooper.android","https://play.google.com/store/apps/details?id=com.watermarkremover.android","https://play.google.com/store/apps/details?id=com.scintech.pic2ink"]},{"@type":"WebSite","@id":"https://scintech-dev.github.io/#website","name":"SciNTech","url":"https://scintech-dev.github.io/","inLanguage":"uk","publisher":{"@id":"https://scintech-dev.github.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SciNTech","item":"https://scintech-dev.github.io/"},{"@type":"ListItem","position":2,"name":"Pic2Ink","item":"https://scintech-dev.github.io/pic2ink/"},{"@type":"ListItem","position":3,"name":"How it works","item":"https://scintech-dev.github.io/pic2ink/how-it-works/"}]}]}</script>
+</head>
+<body data-app="pic2ink">
+  <a class="skip-link" href="#main" data-i18n="shared.m435">Перейти до вмісту</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Основна" data-i18n-aria-label="pic2ink.how-it-works.a005">
+      <a class="brand" href="/uk/"><img src="/assets/img/scintech-mark-64.png" width="32" height="32" alt="" decoding="async"><span data-i18n="shared.m436">SciNTech</span></a>
+      <div class="nav-links" data-i18n="shared.m437"><a class="nav-app" data-app-link="wmr" href="/uk/watermark-remover/">Watermark Remover</a> <a class="nav-app" data-app-link="looper" href="/uk/seamless-video-looper/">Seamless Video Looper</a> <a class="nav-app" data-app-link="pic2ink" href="/uk/pic2ink/">Pic2Ink</a> <span class="nav-sep" aria-hidden="true"></span> <a href="/uk/about/">Про нас</a> <a href="/uk/changelog/">Журнал змін</a> <a href="/uk/compatibility/">Сумісність</a> <a href="/uk/privacy/">Конфіденційність</a></div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only" data-i18n="shared.m438">Темна тема</span></button>
+    <details class="lang-switch"><summary aria-label="Language"><span lang="uk" dir="ltr">Українська</span></summary><ul><li><a href="/pic2ink/how-it-works/" lang="en-US" hreflang="en" data-lang-link="en-US">English (United States)</a></li><li><a href="/ar/pic2ink/how-it-works/" lang="ar" hreflang="ar" data-lang-link="ar">العربية</a></li><li><a href="/bn-BD/pic2ink/how-it-works/" lang="bn-BD" hreflang="bn" data-lang-link="bn-BD">বাংলা (বাংলাদেশ)</a></li><li><a href="/de-DE/pic2ink/how-it-works/" lang="de-DE" hreflang="de" data-lang-link="de-DE">Deutsch</a></li><li><a href="/es-419/pic2ink/how-it-works/" lang="es-419" hreflang="es" data-lang-link="es-419">Español (Latinoamérica)</a></li><li><a href="/fa/pic2ink/how-it-works/" lang="fa" hreflang="fa" data-lang-link="fa">فارسی</a></li><li><a href="/fil/pic2ink/how-it-works/" lang="fil" hreflang="tl" data-lang-link="fil">Filipino</a></li><li><a href="/fr-FR/pic2ink/how-it-works/" lang="fr-FR" hreflang="fr" data-lang-link="fr-FR">Français</a></li><li><a href="/hi-IN/pic2ink/how-it-works/" lang="hi-IN" hreflang="hi" data-lang-link="hi-IN">हिन्दी (भारत)</a></li><li><a href="/id/pic2ink/how-it-works/" lang="id" hreflang="id" data-lang-link="id">Bahasa Indonesia</a></li><li><a href="/it-IT/pic2ink/how-it-works/" lang="it-IT" hreflang="it" data-lang-link="it-IT">Italiano</a></li><li><a href="/iw-IL/pic2ink/how-it-works/" lang="he-IL" hreflang="he-IL" data-lang-link="iw-IL">עברית</a></li><li><a href="/ja-JP/pic2ink/how-it-works/" lang="ja-JP" hreflang="ja" data-lang-link="ja-JP">日本語</a></li><li><a href="/ko-KR/pic2ink/how-it-works/" lang="ko-KR" hreflang="ko" data-lang-link="ko-KR">한국어</a></li><li><a href="/ms/pic2ink/how-it-works/" lang="ms" hreflang="ms" data-lang-link="ms">Bahasa Melayu</a></li><li><a href="/pl-PL/pic2ink/how-it-works/" lang="pl-PL" hreflang="pl" data-lang-link="pl-PL">Polski</a></li><li><a href="/pt-BR/pic2ink/how-it-works/" lang="pt-BR" hreflang="pt" data-lang-link="pt-BR">Português (Brasil)</a></li><li><a href="/ro/pic2ink/how-it-works/" lang="ro" hreflang="ro" data-lang-link="ro">Română</a></li><li><a href="/ru-RU/pic2ink/how-it-works/" lang="ru-RU" hreflang="ru" data-lang-link="ru-RU">Русский</a></li><li><a href="/sw/pic2ink/how-it-works/" lang="sw" hreflang="sw" data-lang-link="sw">Kiswahili</a></li><li><a href="/th/pic2ink/how-it-works/" lang="th" hreflang="th" data-lang-link="th">ไทย</a></li><li><a href="/tr-TR/pic2ink/how-it-works/" lang="tr-TR" hreflang="tr" data-lang-link="tr-TR">Türkçe</a></li><li><a href="/uk/pic2ink/how-it-works/" lang="uk" hreflang="uk" data-lang-link="uk" aria-current="true">Українська</a></li><li><a href="/ur/pic2ink/how-it-works/" lang="ur" hreflang="ur" data-lang-link="ur">اردو</a></li><li><a href="/vi/pic2ink/how-it-works/" lang="vi" hreflang="vi" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/zh-TW/pic2ink/how-it-works/" lang="zh-TW" hreflang="zh-TW" data-lang-link="zh-TW">繁體中文 (台灣)</a></li></ul></details></nav>
+  </header>
+  <nav class="app-nav" aria-label="Pic2Ink" data-i18n-aria-label="pic2ink.how-it-works.a006">
+    <div class="wrap" data-i18n="shared.m439"><a href="/uk/pic2ink/">Головна</a> <a href="/uk/pic2ink/how-it-works/" aria-current="page">Як це працює</a> <a href="/uk/pic2ink/compatibility/">Сумісність</a> <a href="/uk/pic2ink/privacy/">Конфіденційність</a> <a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Завантажте в Google Play <span aria-hidden="true">↗</span></a></div>
+  </nav>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Навігаційний ланцюжок" data-i18n-aria-label="pic2ink.how-it-works.a007"><ol><li data-i18n="shared.m440"><a href="/uk/">SciNTech</a></li><li data-i18n="shared.m441"><a href="/uk/pic2ink/">Pic2Ink</a></li><li aria-current="page" data-i18n="shared.m442">Як це працює</li></ol></nav>
+        <span class="eyebrow" data-i18n="shared.m443">Як це працює</span>
+        <h1 data-i18n="pic2ink.how-it-works.m002">Кілька чорнил, пораховано кожен піксель.</h1>
+        <p class="lede" data-i18n="pic2ink.how-it-works.m003">E-ink-рамка має фіксовану сітку пікселів і жменьку чорнил. Pic2Ink готує фото точно для цієї сітки й цих чорнил, надсилає його у власному протоколі рамки через NFC або Wi-Fi (або транслює на телевізори) і може виміряти, що ховає обідок рамки та як її чорнила виглядають насправді. Чотири ідеї, без формул.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ideas-title">
+      <div class="wrap">
+        <h2 id="ideas-title" class="sr-only" data-i18n="pic2ink.how-it-works.m004">Чотири ідеї</h2>
+        <ol class="steps">
+          <li>
+            <div class="card"><span class="step-num">1</span><h3 data-i18n="pic2ink.how-it-works.m005">Кілька чорнил, багато пікселів</h3><p data-i18n="pic2ink.how-it-works.m006">Панель Spectra 6, як-от у Tapmora, має шість чорнил: чорне, біле, червоне, жовте, зелене та синє. Рамка перелічує їх у власній відповіді.</p><p data-i18n="pic2ink.how-it-works.m007">Дифузія помилки обирає найближче чорнило для кожного пікселя й передає помилку округлення сусіднім пікселям, тож візерунки чорнил сприймаються як проміжні кольори. Pic2Ink використовує методи DITHR: Floyd–Steinberg, Atkinson, Jarvis, Ostromoukhov або жоден. За замовчуванням — власний метод DITHR Natural, гібрид Atkinson і Jarvis, зі стилями Natural, Soft, Crisp, Vivid, Flat і Custom.</p><p data-i18n="pic2ink.how-it-works.m008">У Розширеному режимі екран Dithering показує результат достатньо великим, щоб оцінити його: щипком — масштаб, перетягуванням — панорама. Різкість, Сила дизерингу, Розмір точки (Fine/Coarse), Яскравість, Контраст, Колір і Gamma налаштовують зображення перед надсиланням.</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-03-dithering.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-03-dithering.jpg" width="540" height="1170" alt="Екран Dithering із великим переглядом після дизерингу, кнопками Inspect pixels і Show ink colors, мітками стилів і методом Natural (Atkinson + Jarvis)." loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a008"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m009">Екран Dithering у Розширеному режимі.</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">2</span><h3 data-i18n="pic2ink.how-it-works.m010">Точний буфер</h3><p data-i18n="pic2ink.how-it-works.m011">Зображення готується у власному розмірі панелі — 304×400 пікселів для Tapmora — і містить лише чорнила панелі.</p><p data-i18n="pic2ink.how-it-works.m012">Перегляд — це той самий буфер, збільшений із квадратними пікселями; він ніколи не впливає на нього назад. Якщо рамка, якої ви торкаєтеся, має власні збережені вимірювання, зображення готується знову для цієї рамки перед надсиланням. Export PNG зберігає точно те, що було б надіслано (і є головною кнопкою Простого режиму для файлових дисплеїв).</p><p data-i18n="pic2ink.how-it-works.m013">Фото, орієнтація яких відрізняється від рамки, автоматично повертаються на 90°. Як фото заповнює сітку — ваш вибір: Обрізання (за замовчуванням, із перетягуванням і щипковим масштабуванням), Fit із білими чи чорними полями, Розтягування або 1:1, де один піксель зображення — один піксель панелі й нічого не масштабується. Зображення, яке вже має розмір панелі, починається як 1:1.</p></div>
+            <figure class="diagram"><picture><source srcset="/assets/img/pic2ink/shot-060-02-rotated.webp" type="image/webp"><img src="/assets/img/pic2ink/shot-060-02-rotated.jpg" width="540" height="1170" alt="Простий режим із рамкою, повернутою на 90°: підготовлене зображення, 400×304, під ним кнопки Change picture, 90° і Fit, а частково за кнопкою Send via NFC — рядок Photo 1280×1280 → 400×304." loading="lazy" decoding="async" style="margin-inline:auto;max-height:520px;width:auto" data-i18n-alt="pic2ink.how-it-works.a009"></picture><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m014">Фото 1280×1280, підготовлене як 400×304 для рамки Tapmora, повернутої на 90°.</figcaption></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">3</span><h3 data-i18n="pic2ink.how-it-works.m015">NFC, Wi-Fi або трансляція на телевізор</h3><p data-i18n="pic2ink.how-it-works.m016">Телефон спілкується з NFC-рамкою за протоколом, який DITHR реалізує для цього сімейства рамок; безбатарейна рамка, як-от Tapmora, також отримує живлення від телефона. З Tapmora застосунок спершу зчитує конфігурацію рамки, потім надсилає упаковане зображення — стиснене, оскільки рамка повідомляє, що може його розпакувати, — і чекає завершення оновлення.</p><p data-i18n="pic2ink.how-it-works.m017">Лише коли рамка повідомляє, що завершила, надсилання називається «підтвердженим»; інакше це «надіслано, але не підтверджено». Рамці Tapmora, відповідь якої не відповідає її профілю (розмір, кількість чорнил, які саме чорнила), нічого взагалі не надсилається. У Розширеному режимі Діагностика показує кожну команду.</p><p data-i18n="pic2ink.how-it-works.m018">З рамкою Bigme F7 Pro телефон натомість з’єднується через Wi-Fi. Застосунок запитує кожну адресу у власній Wi-Fi-мережі телефона, доки рамка не відповість, тож адресу вводити не потрібно, і він звертається лише до приватних адрес домашньої мережі. Якщо рамку там не знайдено, застосунок для надсилання може приєднатися до власної точки доступу рамки (Android 10 і новіші). Надсилання вважається завершеним, коли рамка підтверджує успішне отримання зображення; потім панель перемальовується приблизно від 15 до 30 секунд.</p><p data-i18n="pic2ink.how-it-works.m019">Телевізор або розумний дисплей (у розділі «TVs and displays (Wi-Fi)») отримує зображення як JPEG з пропорціями екрана: як фото або з виглядом e-ink після дизерингу чорнилами останньої рамки. Воно йде з телефона на екран через ваш Wi-Fi.</p></div>
+            <figure class="diagram"><svg viewBox="0 0 320 200" role="img" aria-labelledby="dg-nfc-t dg-nfc-d"><title id="dg-nfc-t">One send over NFC</title><desc id="dg-nfc-d">A phone on the left and an e-ink frame on the right. Three arrows run between them in order: the phone asks for the frame's configuration and the frame answers; the phone sends the packed image; the frame reports when its refresh is done.</desc>
+<rect class="dg-edge" x="16" y="30" width="62" height="130" rx="10"/><rect class="dg-soft" x="24" y="44" width="46" height="96" rx="4"/>
+<rect class="dg-edge" x="236" y="40" width="70" height="110" rx="4"/><rect class="dg-soft" x="246" y="50" width="50" height="90"/>
+<path class="dg-line" d="M90 62 H224 M214 54 l10 8 -10 8"/><path class="dg-dash" d="M224 82 H90"/><path class="dg-line" d="M100 74 l-10 8 10 8" />
+<path class="dg-line" d="M90 112 H224 M214 104 l10 8 -10 8"/><path class="dg-dash" d="M224 140 H90"/><path class="dg-line" d="M100 132 l-10 8 10 8"/>
+<text class="dg-ink" x="157" y="56" text-anchor="middle" font-size="11">configuration?</text><text class="dg-ink" x="157" y="100" text-anchor="middle" font-size="11">size, inks</text>
+<text class="dg-ink" x="157" y="128" text-anchor="middle" font-size="11">image</text><text class="dg-ink" x="157" y="158" text-anchor="middle" font-size="11">refresh done</text>
+<text class="dg-ink" x="47" y="180" text-anchor="middle" font-size="11">phone</text><text class="dg-ink" x="271" y="170" text-anchor="middle" font-size="11">frame</text></svg></figure>
+          </li>
+          <li>
+            <div class="card"><span class="step-num">4</span><h3 data-i18n="pic2ink.how-it-works.m020">Калібрування екрана за фото</h3><p data-i18n="pic2ink.how-it-works.m021">Багато рамок ховають кілька крайніх пікселів під обідком, і кожен пристрій відрізняється. Чорнила панелі також виглядають інакше, ніж їхні назви. Calibrate screen надсилає на рамку таблицю: лінійку країв на кожному краї (смуга <em>k</em> охоплює пікселі від 0 до <em>k</em>), кольорові ділянки, підписану шкалу сірого та назву рамки.</p><p data-i18n="pic2ink.how-it-works.m022">Ви робите одне чи кілька фото рамки (до шести, за допомогою Take photo або засобу вибору). Для кожного застосунок знаходить таблицю, відображає фото на сітку панелі (гомографія), зчитує, де зникає кожна смуга лінійки, і зчитує чорнила з ділянок. Він зберігає найкраще зчитування кожної частини з усіх фото, повідомляє, коли край невизначений, і відхиляє фото іншої таблиці замість вгадування.</p><p data-i18n="pic2ink.how-it-works.m023">Check on the frame надсилає перевірочне зображення обідка, яке позначає виміряні краї, із прикладами правильного й неправильного результату. Якщо виглядає правильно, числа зберігаються для цієї рамки; якщо ні, ви вказуєте, які сторони неправильні. Після цього Use visible area only розміщує зображення лише в частині, яку ви бачите, а Match this frame використовує виміряні чорнила, щоб зберігати деталі в темних і світлих зонах.</p></div>
+            <figure class="diagram"><img class="pixelated" src="/assets/img/pic2ink/edge-ruler-304x400.png" width="304" height="400" alt="Лінійка країв: пронумеровані смуги від 0 до 19 уздовж кожного краю чорним і синім на білому, а посередині — вказівка знайти найменше число, смуга якого показує хоч трохи чорнила." loading="lazy" decoding="async" style="margin-inline:auto" data-i18n-alt="pic2ink.how-it-works.a010"><figcaption class="fine mt-10" data-i18n="pic2ink.how-it-works.m024">Лінійка країв для панелі 304×400, згенерована застосунком, — не фото. Її смуги є частиною калібрувальної таблиці.</figcaption></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="wrap">
+        <div class="callout">
+          <span class="eyebrow" data-i18n="pic2ink.how-it-works.m025">Експериментально</span>
+          <h2 data-i18n="pic2ink.how-it-works.m026">Auto-detect для рамки, якої каталог не називає.</h2>
+          <p data-i18n="pic2ink.how-it-works.m027">У Розширеному режимі сканування лише для читання визначає сімейство протоколів невідомої рамки з її власної відповіді. Для деяких рамок тест за згодою користувача потім надсилає калібрувальне зображення в різних кодуваннях, запитує, що ви бачите, і зберігає те, що працює.</p>
+          <div class="hero-actions" data-i18n="pic2ink.how-it-works.m028"><a class="button primary" data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta">Завантажте в Google Play <span aria-hidden="true">↗</span></a> <a class="button secondary" href="/uk/pic2ink/compatibility/">Які рамки працюють</a> <a class="button secondary" href="/uk/pic2ink/compatibility/#faq">Запитання та відповіді</a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-i18n="shared.m444">SciNTech</p>
+          <p class="fine" data-i18n="shared.m445">Корисні інструменти для Android, побудовані на науці, які працюють офлайн — і прямо кажуть, де їм бракує.</p>
+          <div class="facet-strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m446">Pic2Ink</p>
+          <a href="/uk/pic2ink/how-it-works/" data-i18n="shared.m447">Як це працює</a>
+          <a href="/uk/pic2ink/compatibility/" data-i18n="shared.m448">Сумісність і поширені запитання</a>
+          <a href="/uk/pic2ink/privacy/" data-i18n="shared.m449">Конфіденційність</a>
+          <a data-cta="pic2ink" href="https://play.google.com/store/apps/details?id=com.scintech.pic2ink&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-cta" data-i18n="shared.m450">Завантажте в Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-links">
+          <p class="footer-head" data-i18n="shared.m451">SciNTech</p>
+          <a href="/uk/about/" data-i18n="shared.m452">Про нас і цінності</a>
+          <a href="/uk/changelog/" data-i18n="shared.m453">Журнал змін</a>
+          <a href="/uk/compatibility/" data-i18n="shared.m454">Сумісність</a>
+          <a href="/uk/privacy/" data-i18n="shared.m455">Конфіденційність</a>
+          <a href="/uk/watermark-remover/" data-i18n="shared.m456">Watermark Remover</a>
+          <a href="/uk/seamless-video-looper/" data-i18n="shared.m457">Seamless Video Looper</a>
+          <a href="https://play.google.com/store/apps/developer?id=SciNTech" data-i18n="shared.m458">Усі застосунки SciNTech у Google Play <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p class="fine" data-i18n="shared.m459">Питання та звіти надходять через кнопку Send feedback застосунку. Цей сайт не встановлює файлів cookie та не завантажує аналітику.</p>
+      </div>
+    </div>
+  </footer>
+<script type="application/json" data-i18n-messages>{"shared.cmp.divider_label": "Положення роздільника: вхідне ліворуч, відновлене праворуч", "shared.cmp.zoom": "Збільшити до 100 %", "shared.ex.clean": "Чисте", "shared.ex.clean_picture": "Чисте зображення {which}", "shared.ex.closer": "Ближче до справжніх зображень", "shared.ex.declined_badge": "Відхилено — обидва зображення залишено без змін.", "shared.ex.further": "Далі від справжніх зображень", "shared.ex.heat_map": "Теплова карта", "shared.ex.heat_picture": "Теплова карта, зображення {which}", "shared.ex.input": "Вхідне", "shared.ex.marked_picture": "Позначене зображення {which}", "shared.ex.output": "Вихідне", "shared.ex.picture": "Зображення", "shared.ex.repeating_mark": "Повторюваний знак", "shared.ex.restored": "Відновлене", "shared.ex.restored_picture": "Відновлене зображення {which}", "shared.ex.route.file": "файл водяного знака", "shared.ex.route.saved": "збережений знак (вивчений з 8 фото)", "shared.ex.route.two": "два фото", "shared.ex.show": "Показати", "shared.ex.single_mark": "Одиничний знак", "shared.ex.synthetic_method": "Синтетичне. Метод: {method}.", "shared.ex.watermark_file_alt": "Файл водяного знака, показаний поверх шахівниці"}</script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>
